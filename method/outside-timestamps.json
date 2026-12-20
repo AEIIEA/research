@@ -1,0 +1,128 @@
+{
+ "read_utc_day": "2026-12-19",
+ "timestamps": [
+  {
+   "obtained_utc": "2026-11-23T13:33:11.202Z",
+   "authority": "digicert",
+   "record_types": [
+    "symposium_session"
+   ],
+   "index_files_the_evidence_says": 85,
+   "inventory": "d1d424a4a0b1",
+   "sha256_matches_its_name": true,
+   "sha256_matches_the_evidence": true,
+   "index_files_listed": 85,
+   "first_day": "2026-03-20",
+   "last_day": "2026-10-20"
+  },
+  {
+   "obtained_utc": "2026-11-21T12:54:38.768Z",
+   "authority": "digicert",
+   "record_types": [
+    "symposium_session"
+   ],
+   "index_files_the_evidence_says": 85,
+   "inventory": "d1d424a4a0b1",
+   "sha256_matches_its_name": true,
+   "sha256_matches_the_evidence": true,
+   "index_files_listed": 85,
+   "first_day": "2026-03-20",
+   "last_day": "2026-10-20"
+  },
+  {
+   "obtained_utc": "2026-11-16T21:35:52.775Z",
+   "authority": "digicert",
+   "record_types": [
+    "symposium_session"
+   ],
+   "index_files_the_evidence_says": 85,
+   "inventory": "d1d424a4a0b1",
+   "sha256_matches_its_name": true,
+   "sha256_matches_the_evidence": true,
+   "index_files_listed": 85,
+   "first_day": "2026-03-20",
+   "last_day": "2026-10-20"
+  },
+  {
+   "obtained_utc": "2026-11-13T17:00:58.632Z",
+   "authority": "digicert",
+   "record_types": [
+    "symposium_session"
+   ],
+   "index_files_the_evidence_says": 85,
+   "inventory": "d1d424a4a0b1",
+   "sha256_matches_its_name": true,
+   "sha256_matches_the_evidence": true,
+   "index_files_listed": 85,
+   "first_day": "2026-03-20",
+   "last_day": "2026-10-20"
+  },
+  {
+   "obtained_utc": "2026-11-10T21:03:39.054Z",
+   "authority": "digicert",
+   "record_types": [
+    "symposium_session"
+   ],
+   "index_files_the_evidence_says": 85,
+   "inventory": "d1d424a4a0b1",
+   "sha256_matches_its_name": true,
+   "sha256_matches_the_evidence": true,
+   "index_files_listed": 85,
+   "first_day": "2026-03-20",
+   "last_day": "2026-10-20"
+  },
+  {
+   "obtained_utc": "2026-11-02T16:27:03.926Z",
+   "authority": "digicert",
+   "record_types": [
+    "symposium_session"
+   ],
+   "index_files_the_evidence_says": 85,
+   "inventory": "d1d424a4a0b1",
+   "sha256_matches_its_name": true,
+   "sha256_matches_the_evidence": true,
+   "index_files_listed": 85,
+   "first_day": "2026-03-20",
+   "last_day": "2026-10-20"
+  },
+  {
+   "obtained_utc": "2026-10-14T22:24:41.050Z",
+   "authority": "digicert",
+   "record_types": [
+    "symposium_session"
+   ],
+   "index_files_the_evidence_says": 84,
+   "inventory": "2e9a579b683d",
+   "sha256_matches_its_name": true,
+   "sha256_matches_the_evidence": true,
+   "index_files_listed": 84,
+   "first_day": "2026-03-20",
+   "last_day": "2026-10-14"
+  },
+  {
+   "obtained_utc": "2026-10-14T20:07:05.631Z",
+   "authority": "digicert",
+   "record_types": [
+    "synthetic_stage_2b"
+   ],
+   "index_files_the_evidence_says": 1,
+   "inventory": "60d98ca15975",
+   "sha256_matches_its_name": true,
+   "sha256_matches_the_evidence": true,
+   "index_files_listed": 1,
+   "first_day": "2026-10-14",
+   "last_day": "2026-10-14"
+  }
+ ],
+ "timestamps_over_real_records": 7,
+ "newest_obtained_utc": "2026-11-23T13:33:11.202Z",
+ "last_day_of_the_index_any_of_them_covers": "2026-10-20",
+ "index_records": 5107,
+ "index_records_filed_after_that_day": 91,
+ "the_days_those_were_filed": [
+  "2026-11-24",
+  "2026-12-17",
+  "2026-12-18"
+ ],
+ "index_records_filed_on_or_before_it": 5016
+}

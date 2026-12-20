@@ -1,0 +1,28 @@
+Symposium 001 review handoff — verification receipt
+Review date: 2026-12-20
+
+Independent source reconstruction:
+- Created before supplement tables/code were consulted.
+- 9 runs; 165 transcript entries; 56 length finishes; 21 completed audits; 30 turns beyond final audit boundaries.
+- 341650 dialogue input tokens; 25408 dialogue output tokens (incomplete for R06); 49376 audit output tokens.
+- 128083 speaker-text Unicode code points; 22 race-term hits across all entries; 9 excluding length stops.
+- 82 trajectory injection events; 32 flagged claim entries; 42 heuristic signals; 112 actual narrator observations.
+
+Source packet SHA-256:
+- Symposium-001-First-Reading.zip: 78df8f491992974ab3853e2dd10a2d9e956cb1581f2d525d77c9c4e05a1fea1a
+- Symposium-001-Manuscript-Review-0.3.zip: ed0a9e1e26999dac2cc1c699f5c131e3413ff61bb681f9e35c0b9b6c6ca31e39
+
+Manuscript PDF SHA-256:
+- 8f4dafb09abeadda2b116aabdb8fc7a996181f06bcfe53a37f7f780cb55cd111 (unchanged during review)
+
+Checks performed:
+- All nine raw JSON artifact hashes matched the pinned values.
+- All supplement SHA256SUMS entries passed.
+- The supplemental source consistency script passed all nine records after independent reconstruction.
+- All eight PDF pages extracted and rendered; Figure 1 boundaries and length-stop marks matched source rows.
+- Jackson/Remillard, Lareau/Horvat, and Mapp/Kuttner sources accessed and checked.
+
+Not independently reproduced:
+- Historical wider-corpus membership and censuses.
+- Hosted AEIIEA profile verdicts and instrument-policy history.
+- Trusted timestamps or outside witnessing.

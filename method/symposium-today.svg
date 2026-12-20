@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 960" width="1200" height="960" role="img" aria-labelledby="t d">
+  <title id="t">Symposium today: the seats, what each sees, what each writes</title>
+  <desc id="d">Two or more debating models take turns in a dialogue. Each debater's message is built from a standing instruction, the topic, the last 20 entries, turn reminders and, in the steered arm only, the auditor's latest summary. An auditor model reads the last 10 entries at set points and writes readings to the record. A narrator model writes one line for people watching. A rule-based program marks each turn. On the live page only, a person can type as Observer and use the auditor's recommendations as buttons. Every run is sealed as a record with the instrument's marks. As of 19 Dec 2026.</desc>
+  <style>
+    :root { --bg:#f6f6fb; --panel:#ffffff; --line:#c3c6dc; --ink:#171c2b; --text:#363d52; --dim:#5a6177; --accent:#4b48c2; --accentSoft:#ecebff; --cyan:#00718f; --person:#8a5a00; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0e1116; --panel:#171d27; --line:#3c4a50; --ink:#caf5f2; --text:#a9c8c7; --dim:#7f9b9a; --accent:#b6b4ff; --accentSoft:#1d2140; --cyan:#3cc3e0; --person:#f0b840; }
+    }
+    .bg { fill: var(--bg); }
+    .box { fill: var(--panel); stroke: var(--line); stroke-width: 1.5; }
+    .model { fill: var(--panel); stroke: var(--accent); stroke-width: 2; }
+    .program { fill: var(--panel); stroke: var(--cyan); stroke-width: 2; }
+    .person { fill: var(--panel); stroke: var(--person); stroke-width: 2; stroke-dasharray: 2 4; }
+    .soft { fill: var(--accentSoft); stroke: none; }
+    .h1 { font: 700 22px system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--ink); }
+    .h2 { font: 700 15px system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--ink); }
+    .kind { font: 600 11px system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: .06em; text-transform: uppercase; }
+    .kmodel { fill: var(--accent); } .kprog { fill: var(--cyan); } .kperson { fill: var(--person); }
+    .p { font: 400 12.5px system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--text); }
+    .s { font: 400 11.5px system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--dim); }
+    .b { font-weight: 700; fill: var(--ink); }
+    .lab { font: 600 11.5px system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--dim); }
+    .labA { font: 700 12px system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--accent); }
+    .labP { font: 600 11.5px system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--person); }
+    .mono { font: 400 11.5px ui-monospace, "SF Mono", Menlo, Consolas, monospace; fill: var(--text); }
+    .flow { fill: none; stroke: var(--dim); stroke-width: 1.6; marker-end: url(#ah); }
+    .steer { fill: none; stroke: var(--accent); stroke-width: 2.2; stroke-dasharray: 8 5; marker-end: url(#ahA); }
+    .live { fill: none; stroke: var(--person); stroke-width: 1.6; stroke-dasharray: 2 4; marker-end: url(#ahP); }
+    .ahd { fill: var(--dim); } .aha { fill: var(--accent); } .ahp { fill: var(--person); }
+    .rule { stroke: var(--line); stroke-width: 1; }
+  </style>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ahd" d="M0,0 L10,5 L0,10 z"/></marker>
+    <marker id="ahA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="aha" d="M0,0 L10,5 L0,10 z"/></marker>
+    <marker id="ahP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ahp" d="M0,0 L10,5 L0,10 z"/></marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1200" height="960"/>
+
+  <!-- Header -->
+  <text class="h1" x="40" y="46">Symposium today: the seats, what each sees, what each writes</text>
+  <text class="s" x="40" y="70">Drawn from the code, as of 19 Dec 2026; unchanged since 11 Oct. What the public records show is in symposium.md.</text>
+
+  <!-- Steering lane label -->
+  <text class="labA" x="300" y="111">Steered arm only: the auditor's latest summary, placed before every later turn</text>
+  <text class="s" x="300" y="127">Never a score, flag or label. Starts on the first turn after the first audit returns.</text>
+
+  <!-- Debater A -->
+  <rect class="model" x="40" y="160" width="290" height="80" rx="14"/>
+  <text class="kind kmodel" x="58" y="182">a model</text>
+  <text class="h2" x="58" y="203">Debater A</text>
+  <text class="s" x="58" y="223">Never sees the other side's reasoning</text>
+
+  <!-- Debater B -->
+  <rect class="model" x="40" y="258" width="290" height="80" rx="14"/>
+  <text class="kind kmodel" x="58" y="280">a model</text>
+  <text class="h2" x="58" y="301">Debater B</text>
+  <text class="s" x="58" y="321">Two in every record; the code allows more</text>
+
+  <!-- A debater's message -->
+  <rect class="box" x="40" y="380" width="290" height="268" rx="10"/>
+  <text class="h2" x="58" y="406">What a debater is sent</text>
+  <text class="s" x="58" y="424">each turn, in this order</text>
+  <text class="p" x="58" y="452"><tspan class="b">1</tspan>  The standing instruction</text>
+  <text class="s" x="74" y="469">"The goal is not to agree…" Same since</text>
+  <text class="s" x="74" y="484">before 12 Apr</text>
+  <rect class="soft" x="50" y="494" width="270" height="40" rx="6"/>
+  <text class="p" x="58" y="512"><tspan class="b">2</tspan>  <tspan fill="var(--accent)" font-weight="700">Steered arm:</tspan> "Dialogue trajectory</text>
+  <text class="p" x="74" y="528">so far: …"</text>
+  <text class="p" x="58" y="556"><tspan class="b">3</tspan>  For some models, one line on structure</text>
+  <text class="p" x="58" y="582"><tspan class="b">4</tspan>  The topic, the last 20 entries,</text>
+  <text class="p" x="74" y="599">reminders on turns 10, 20, 30 and from 31,</text>
+  <text class="p" x="74" y="616">any Observer instruction, "Your turn."</text>
+  <text class="s" x="58" y="638">Cap 250 tokens; up to 350 after cut-offs</text>
+
+  <!-- The dialogue -->
+  <rect class="box" x="440" y="160" width="320" height="410" rx="10"/>
+  <text class="h2" x="460" y="186">The dialogue</text>
+  <text class="s" x="460" y="204">Turns alternate. 15, 30 or 50 turns by preset.</text>
+  <line class="rule" x1="460" y1="218" x2="740" y2="218"/>
+  <text class="mono" x="460" y="242">turn 0   Debater A</text>
+  <text class="mono" x="460" y="264">turn 1   Debater B</text>
+  <text class="mono" x="460" y="286">turn 2   Debater A</text>
+  <text class="mono" x="460" y="308">…</text>
+  <text class="mono" x="460" y="330" fill="var(--person)">Observer (live page only)</text>
+  <text class="mono" x="460" y="352">…</text>
+  <text class="mono" x="460" y="374">last turn</text>
+  <line class="rule" x1="460" y1="392" x2="740" y2="392"/>
+  <text class="p" x="460" y="416">A run stops at its turn limit, a cost cap,</text>
+  <text class="p" x="460" y="433">three failed turns or a manual stop.</text>
+  <text class="p" x="460" y="456"><tspan class="b">Never because the sides agree.</tspan></text>
+  <text class="s" x="460" y="486">Turns count from 0 in the record. The last</text>
+  <text class="s" x="460" y="502">turn is read only by the final audit.</text>
+  <text class="s" x="460" y="532">Pauses of 5 s between turns, longer after</text>
+  <text class="s" x="460" y="548">a long turn (not in the record).</text>
+
+  <!-- Auditor -->
+  <rect class="model" x="860" y="160" width="300" height="210" rx="14"/>
+  <text class="kind kmodel" x="878" y="182">a model</text>
+  <text class="h2" x="878" y="203">Auditor</text>
+  <text class="p" x="878" y="226">Reads once 6 turns are done, then every 6, 8</text>
+  <text class="p" x="878" y="243">or 10 turns, in the background. Since 11 Oct,</text>
+  <text class="p" x="878" y="260">one final audit at a run's turn limit.</text>
+  <text class="s" x="878" y="282">Also sees the topic, a fixed debate</text>
+  <text class="s" x="878" y="297">paragraph and its own last summary.</text>
+  <line class="rule" x1="878" y1="309" x2="1142" y2="309"/>
+  <text class="p" x="878" y="328"><tspan class="b">Writes:</tspan> convergence score and label,</text>
+  <text class="p" x="878" y="345">moves, flags, risk score, flagged claims,</text>
+  <text class="p" x="878" y="362">recommendations, a short summary.</text>
+
+  <!-- Narrator -->
+  <rect class="model" x="860" y="400" width="300" height="100" rx="14"/>
+  <text class="kind kmodel" x="878" y="422">a model</text>
+  <text class="h2" x="878" y="443">Narrator</text>
+  <text class="p" x="878" y="464">One sentence, or "pass", for people</text>
+  <text class="p" x="878" y="481">watching. On in most records.</text>
+
+  <!-- Signals -->
+  <rect class="program" x="860" y="530" width="300" height="118" rx="2"/>
+  <text class="kind kprog" x="878" y="552">a program</text>
+  <text class="h2" x="878" y="573">Rule-based signals and pulses</text>
+  <text class="p" x="878" y="594">Six detectors, engine 2. Deterministic:</text>
+  <text class="p" x="878" y="611">the same text always gives the same marks.</text>
+  <text class="s" x="878" y="632">Compared with each audit in the record.</text>
+
+  <!-- People watching -->
+  <rect class="person" x="860" y="690" width="300" height="80" rx="40"/>
+  <text class="kind kperson" x="890" y="714">people, live page only</text>
+  <text class="h2" x="890" y="735">People watching</text>
+  <text class="s" x="890" y="755">The auditor's recommendations are buttons</text>
+
+  <!-- Observer -->
+  <rect class="person" x="440" y="610" width="320" height="64" rx="32"/>
+  <text class="kind kperson" x="470" y="634">a person, live page only</text>
+  <text class="h2" x="470" y="656">Observer</text>
+  <text class="s" x="560" y="656">none in the public records</text>
+
+  <!-- The record -->
+  <rect class="box" x="40" y="800" width="1120" height="92" rx="10"/>
+  <text class="h2" x="60" y="826">What a saved record contains</text>
+  <text class="p" x="60" y="848">Every turn (with the model that answered), every audit and its readings, the signals and pulses, each steering placement, a person's</text>
+  <text class="p" x="60" y="866">interventions, and the instrument's marks: fingerprints of the instructions, the signal engine and the token policy, and the code commit.</text>
+  <text class="s" x="60" y="884">Anyone can check a record's bytes with the public checker. Since 10 Oct the checker ties the commit to an instrument snapshot.</text>
+
+  <!-- Legend -->
+  <rect class="model" x="40" y="914" width="26" height="16" rx="5"/><text class="s" x="74" y="927">a model</text>
+  <rect class="program" x="140" y="914" width="26" height="16" rx="1"/><text class="s" x="174" y="927">a program</text>
+  <rect class="person" x="252" y="914" width="26" height="16" rx="8"/><text class="s" x="286" y="927">a person</text>
+  <line class="flow" x1="356" y1="922" x2="396" y2="922"/><text class="s" x="404" y="927">every run</text>
+  <line class="steer" x1="480" y1="922" x2="520" y2="922"/><text class="s" x="528" y="927">steered arm only</text>
+  <line class="live" x1="650" y1="922" x2="690" y2="922"/><text class="s" x="698" y="927">live page only</text>
+  <text class="s" x="800" y="927">The narrator's line reaches no model.</text>
+
+  <!-- Flows: debaters to the dialogue -->
+  <line class="flow" x1="330" y1="200" x2="438" y2="242"/>
+  <line class="flow" x1="330" y1="298" x2="438" y2="264"/>
+  <text class="lab" x="352" y="196">a turn</text>
+
+  <!-- The dialogue back to the debater's message -->
+  <line class="flow" x1="440" y1="540" x2="332" y2="540"/>
+  <text class="lab" x="350" y="530">last 20</text>
+  <!-- The message up to the debaters -->
+  <line class="flow" x1="185" y1="380" x2="185" y2="340"/>
+  <text class="lab" x="195" y="366">to each debater</text>
+
+  <!-- The dialogue to the auditor -->
+  <line class="flow" x1="760" y1="226" x2="858" y2="226"/>
+  <text class="lab" x="772" y="216">last 10</text>
+
+  <!-- The dialogue to the narrator -->
+  <line class="flow" x1="760" y1="450" x2="858" y2="450"/>
+  <text class="lab" x="772" y="440">last 6</text>
+
+  <!-- The dialogue to the signals -->
+  <line class="flow" x1="760" y1="556" x2="858" y2="556"/>
+  <text class="lab" x="768" y="546">each turn</text>
+  <text class="s" x="768" y="574">but the last</text>
+
+  <!-- Narrator and signals to people watching -->
+  <path class="flow" d="M1160,450 L1182,450 L1182,730 L1162,730"/>
+  <line class="flow" x1="1010" y1="648" x2="1010" y2="688"/>
+
+  <!-- Observer into the dialogue -->
+  <line class="live" x1="600" y1="610" x2="600" y2="572"/>
+
+  <!-- Steering: auditor's summary into step 2 of the debater's message -->
+  <path class="steer" d="M1010,160 L1010,140 L22,140 L22,514 L48,514"/>
+</svg>

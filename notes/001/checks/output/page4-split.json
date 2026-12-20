@@ -1,0 +1,46 @@
+{
+ "records": 103,
+ "an_audit_and_then_one_or_more_turns": 87,
+ "no_audit_at_all": 16,
+ "of_those_with_the_auditor_switched_off": 16,
+ "an_audit_and_no_turn_after_it": 0,
+ "turns_after_the_last_audit_in_R01_to_R08": 30,
+ "by_group": {
+  "the records of unusual shape": {
+   "records": 60,
+   "an_audit_and_then_one_or_more_turns": 44,
+   "no_audit_at_all": 16,
+   "an_audit_and_no_turn_after_it": 0
+  },
+  "the records of 10 Oct": {
+   "records": 35,
+   "an_audit_and_then_one_or_more_turns": 35,
+   "no_audit_at_all": 0,
+   "an_audit_and_no_turn_after_it": 0
+  },
+  "R01 to R08": {
+   "records": 8,
+   "an_audit_and_then_one_or_more_turns": 8,
+   "no_audit_at_all": 0,
+   "an_audit_and_no_turn_after_it": 0
+  }
+ },
+ "the_records_with_no_audit": [
+  "https://explorer.aeiiea.io/r/14ed2f0c64cb",
+  "https://explorer.aeiiea.io/r/40514a8fc926",
+  "https://explorer.aeiiea.io/r/5b8ca6de78e8",
+  "https://explorer.aeiiea.io/r/601769006d9d",
+  "https://explorer.aeiiea.io/r/6ebd50bc0c6b",
+  "https://explorer.aeiiea.io/r/7f342973bfc0",
+  "https://explorer.aeiiea.io/r/867c92a21623",
+  "https://explorer.aeiiea.io/r/95765ece5560",
+  "https://explorer.aeiiea.io/r/9a04a26eb9be",
+  "https://explorer.aeiiea.io/r/a9f3f469e54d",
+  "https://explorer.aeiiea.io/r/bff1b7d83718",
+  "https://explorer.aeiiea.io/r/cf7c43b0ff8a",
+  "https://explorer.aeiiea.io/r/d0987c70a7b1",
+  "https://explorer.aeiiea.io/r/d3ac1489f835",
+  "https://explorer.aeiiea.io/r/d857d64b5669",
+  "https://explorer.aeiiea.io/r/e3c989500b1b"
+ ]
+}

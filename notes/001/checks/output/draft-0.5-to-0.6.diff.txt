@@ -1,0 +1,24 @@
+links: 191 in the old, 191 in the new; the same, in the same order
+lines of words that differ (- old, + new):
+-Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 01
++Exploratory draft · v0.6 · 19 Dec 2026Family engagement / 01
+-Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 02
++Exploratory draft · v0.6 · 19 Dec 2026Family engagement / 02
+-Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 03
++Exploratory draft · v0.6 · 19 Dec 2026Family engagement / 03
+-Through 10 October 2026, Symposium audited at set intervals and stopped at the turn limit without a final audit. The lab checked 103 earlier records that reached their turn limit, including R01–08. Each had at least one turn after the last audit. The rest of the earlier archive was outside this check. Here the gap covers 30 of 165 turns across eight runs, including both 30-turn conversations. The lab says its September census identified the gap. Older records retain it.
++Through 10 October 2026, Symposium audited at set intervals and stopped at the turn limit without a final audit. The lab checked 103 earlier records that reached their turn limit, including R01–08. In 87, at least one turn followed the last recorded audit. In the other 16, auditing was switched off. The rest of the earlier archive was outside this check. Here the gap covers 30 of 165 turns across eight runs, including both 30-turn conversations. The lab says its September census identified the gap. Older records retain it.
+-Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 04
++Exploratory draft · v0.6 · 19 Dec 2026Family engagement / 04
+-Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 05
++Exploratory draft · v0.6 · 19 Dec 2026Family engagement / 05
+-Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 06
++Exploratory draft · v0.6 · 19 Dec 2026Family engagement / 06
+-Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 07
++Exploratory draft · v0.6 · 19 Dec 2026Family engagement / 07
+-Drafting. An OpenAI model wrote drafts 0.1, 0.2, 0.3 and 0.4 in one ChatGPT conversation. It identified itself as “Codex (GPT-6)”. Pitman’s screen showed “ChatGPT 6.3 Astra”. OpenAI models spoke in R07 and R08 (GPT-OSS) and R09 (GPT-5.4 mini).
++Drafting. An OpenAI model wrote every draft, 0.1 to 0.6, in one ChatGPT conversation. It identified itself as “Codex (GPT-6)”. Pitman’s screen showed “ChatGPT 6.3 Astra”. OpenAI models spoke in R07 and R08 (GPT-OSS) and R09 (GPT-5.4 mini).
+-Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 08
++Exploratory draft · v0.6 · 19 Dec 2026Family engagement / 08
+-Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 09
++Exploratory draft · v0.6 · 19 Dec 2026Family engagement / 09

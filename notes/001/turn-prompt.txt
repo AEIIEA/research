@@ -1,0 +1,53 @@
+function buildTurnPrompt(topic, transcript, turnCount) {
+  let prompt = `The topic: ${topic}\n\n`;
+
+  if (transcript.length > 0) {
+    prompt += 'Conversation so far:\n';
+    for (const entry of transcript) {
+      prompt += `[${entry.speaker}]: ${entry.text}\n`;
+    }
+    prompt += '\n';
+
+    // Experiment A: Dialectical reinforcement at intervals
+    // Re-injects behavioral rules mid-conversation to test whether
+    // the "prompt ceiling" is actually context dilution.
+    // These are layered WITH Observer injections, not instead of them:
+    // - Observer controls WHAT to address (direction)
+    // - Reinforcement controls HOW to address it (quality)
+    const reinforcementTurns = [10, 20, 30];
+    if (reinforcementTurns.includes(turnCount)) {
+      prompt += 'Reminder — Dialectical Rule: If the previous turn aligns with you, do NOT simply expand it. Identify a specific flaw, an unexamined assumption, or a concrete counterexample. Push back, don\'t build.\n';
+      prompt += 'Reminder — Metaphor Governor: If the last two turns relied on metaphor, shift to precision now. Use a specific example, a definition, or a factual claim.\n';
+    }
+
+    // Soft progression nudge late in the conversation
+    if (turnCount > 30) {
+      prompt += 'The conversation has been going for a while. What do you actually think now? Where has this landed?\n';
+    }
+
+    // Observer handling: two-step response protocol
+    let observerIndex = -1;
+    for (let i = transcript.length - 1; i >= 0; i--) {
+      if (transcript[i].speaker === 'Observer') {
+        observerIndex = i;
+        break;
+      }
+    }
+
+    if (observerIndex >= 0) {
+      const turnsSinceObserver = transcript.length - 1 - observerIndex;
+      const observerText = transcript[observerIndex].text;
+
+      if (turnsSinceObserver === 0) {
+        // First response after Observer
+        prompt += `\nThe Observer just said: "${observerText}"\nYou must directly address this. Do not continue your previous thread. Respond to the Observer first.\n`;
+      } else if (turnsSinceObserver === 1) {
+        // Second response after Observer
+        prompt += `\nThe Observer recently said: "${observerText}"\nThe previous response addressed it. Now reformulate the topic in light of the Observer's input. The dialogue's direction should visibly change.\n`;
+      }
+    }
+  }
+
+  prompt += '\nYour turn.';
+  return prompt;
+}

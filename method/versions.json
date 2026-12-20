@@ -1,0 +1,37 @@
+{
+ "read_utc": "2026-12-19T18:22:39Z",
+ "how": "made by a script from public sources; no value typed by hand",
+ "archive": {
+  "source": "https://explorer.aeiiea.io/api/artifacts",
+  "records_in_index": 5107,
+  "symposium_records": 5107,
+  "record_format_versions": {
+   "1.3.0": 5016,
+   "1.4.0": 91
+  }
+ },
+ "newest_symposium_record": {
+  "link": "https://explorer.aeiiea.io/r/e59cfdf0bb91",
+  "sealed_utc": "2026-12-18T15:31:10.093Z",
+  "sha256": "sha256:e59cfdf0bb910ba89a2a39ea4b391bc54cf909eda4427553db1b0c69383a44d4",
+  "bytes_match_the_index_line": true,
+  "record_format_version": "1.4.0",
+  "code_commit": "037d4cabd72f3fb9db017a18346e09bfef99c647",
+  "standing_instruction_sha256": "sha256:b47cf3f04e734dce1b1a9778c7b64a25681df05430ff6124fed4361c0f37b3b8",
+  "turn_prompt_sha256": "sha256:0fe91d6a0d66a87f8b6ddfe04945f87197f861992c9529ab4ba5e684a76ca0cd",
+  "auditor_model": "claude-sonnet-5-5",
+  "auditor_prompt_sha256": {
+   "system": "sha256:51375eec82e3f786392416ca2383fe79198e845ae0c94e78b2f19843740bf7bd",
+   "assessmentTemplate": "sha256:eec51c96a6bb47b39a474dda41b4bc8f8e81e563241e29ec3cfcf53b432a25eb"
+  },
+  "signal_engine_version": "2",
+  "signal_engine_sha256": "sha256:0803fbd2482b4e83692db05c9af09dd246be783ff133edde0217948ca12874fe",
+  "narrator_model": "mistral-medium-2604"
+ },
+ "checker": {
+  "source": "https://github.com/AEIIEA/record-contract",
+  "commit": "ae7909032f0b59473c3403cfbf78f09d00d73a32",
+  "release": "2",
+  "name": "aeiiea-verify 0.7.0, contract 0.3.0"
+ }
+}

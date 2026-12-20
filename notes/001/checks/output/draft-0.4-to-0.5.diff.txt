@@ -1,0 +1,26 @@
+links: 191 in the old, 191 in the new; the same, in the same order
+lines of words that differ (- old, + new):
+-Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 01
++Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 01
+-Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 02
++Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 02
+-Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 03
++Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 03
+-Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 04
++Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 04
+-Token limits. The instruction asked for fewer than 150 tokens, but length stops follow each turn’s logged limit, which started at 150 in the first run and rose in some runs to 200, 250, 300 or 350.
++Token limits. The instruction asked for fewer than 150 tokens, but length stops follow each turn’s logged limit, which started at 150 in eight runs (R01–08) and at 250 in R09, and rose in some runs to 200, 250, 300 or 350.
+-Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 05
++Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 05
+-Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 06
++Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 06
+-Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 07
++Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 07
+-DeMar Pitman is the author of record. He decided all 36 points raised about the drafts and decides whether to publish. The lab recorded his decisions and gives this account of the work.
++DeMar Pitman is the author of record. He decided each point raised about the drafts and decides whether to publish. The lab recorded his decisions and gives this account of the work.
+-Anthropic. Pitman’s screen showed Claude Fable 5.2 for each of two separate conversations. One kept the files as received, recounted every figure from the public records with its own scripts and logged objections for Pitman. It wrote no part of the note and decided no claim. The other checked drafts 0.1 and 0.3 against the lab’s private code and checked for disclosure of private material. Claude Sonnet 5.5 audited R07, R08 and R09. No Claude model spoke in the nine runs.
+-Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 08
++Anthropic. Pitman’s screen showed Claude Fable 5.2 for each of two separate conversations. One kept the files as received, recounted every figure that can be counted from the nine records and the public index with its own scripts and logged objections for Pitman. It wrote no part of the note and decided no claim. The other checked drafts 0.1 and 0.3 against the lab’s private code and checked for disclosure of private material. Claude Sonnet 5.5 audited R07, R08 and R09. No Claude model spoke in the nine runs.
++Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 08
+-Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 09
++Exploratory draft · v0.5 · 19 Dec 2026Family engagement / 09

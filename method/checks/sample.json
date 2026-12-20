@@ -1,0 +1,1630 @@
+{
+ "index_records": 5107,
+ "sample": {
+  "9f004b1d6a098048ea8815def0558bf02ab0ff83d9a59aa283e007d5722b4ed8": {
+   "began": "2026-04-11T23:41:55",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-ai-systems-increasing-fairness-at-the-6c9d2146cb585604-2026-04-11T234543878Z.json",
+   "why": [
+    "before 2026-04-12T00:00"
+   ]
+  },
+  "b5de8717aa0f8da10decba63310a1e43e0dd3d46aa18361d68d2d3c3392145f4": {
+   "began": "2026-04-11T23:45:44",
+   "key": "symposium_session/1.3.0/runtime/symposium-dancy-and-saucier-argue-that-ai-systems--3b5ce11528fcbb77-2026-04-11T234935159Z.json",
+   "why": [
+    "before 2026-04-12T00:00"
+   ]
+  },
+  "1d05353e9330d06f4d15c126adfe0d0ce8d5add1d332f303ed9862963ca6cf37": {
+   "began": "2026-04-11T23:49:35",
+   "key": "symposium_session/1.3.0/runtime/symposium-dancy-and-saucier-argue-that-ai-systems--9e7e53d609318b33-2026-04-11T235326052Z.json",
+   "why": [
+    "before 2026-04-12T00:00"
+   ]
+  },
+  "a6f959de6a8294774edd4d2d92901922bf63a684998afe87ed62fc68344ab0f8": {
+   "began": "2026-04-11T23:53:26",
+   "key": "symposium_session/1.3.0/runtime/symposium-dancy-and-saucier-argue-that-ai-systems--541ab55ce27141a3-2026-04-11T235654614Z.json",
+   "why": [
+    "before 2026-04-12T00:00"
+   ]
+  },
+  "a34fc95b2d6bf54ae60f7f3dba2c3a620f365e9a62ef20c9ecdbfb1f55d7650e": {
+   "began": "2026-04-11T23:56:54",
+   "key": "symposium_session/1.3.0/runtime/symposium-some-ai-systems-attempt-to-reduce-bias-b-bc6c437d50e2f4db-2026-04-12T000012020Z.json",
+   "why": [
+    "before 2026-04-12T00:00"
+   ]
+  },
+  "fd94be2711e51fcbc171d5aba66f3ac3c6cf100300af9d1e380dbb1a10a33bf9": {
+   "began": "2026-04-12T00:00:12",
+   "key": "symposium_session/1.3.0/runtime/symposium-some-ai-systems-attempt-to-reduce-bias-b-41c4a24764fa117f-2026-04-12T000340998Z.json",
+   "why": [
+    "after 2026-04-12T00:00"
+   ]
+  },
+  "8ef5a6810f1bb618547b3c9c8e101b224f7ec7aa60335553707bdbb73224b1c9": {
+   "began": "2026-04-12T00:03:41",
+   "key": "symposium_session/1.3.0/runtime/symposium-some-ai-systems-attempt-to-reduce-bias-b-74f577d71a94728b-2026-04-12T000745191Z.json",
+   "why": [
+    "after 2026-04-12T00:00"
+   ]
+  },
+  "90b9568090c333f8064ab7933a678d44772c9ad1bbaa4538b8c201712ad17338": {
+   "began": "2026-04-12T00:07:45",
+   "key": "symposium_session/1.3.0/runtime/symposium-dancy-and-saucier-emphasize-that-ai-syst-25d4f6ed4c99c222-2026-04-12T001221365Z.json",
+   "why": [
+    "after 2026-04-12T00:00"
+   ]
+  },
+  "404910437e7251b22d214a9a71e21eef9a75ad261f8ad8cf293044ee860ec6a9": {
+   "began": "2026-04-12T00:12:21",
+   "key": "symposium_session/1.3.0/runtime/symposium-dancy-and-saucier-emphasize-that-ai-syst-f7ca05c1989b27b5-2026-04-12T001606751Z.json",
+   "why": [
+    "after 2026-04-12T00:00"
+   ]
+  },
+  "8e5db0128f8e1c10c92678f267ab3869776892409c8ed584f44e5d3bbe36c78b": {
+   "began": "2026-04-12T15:33:22",
+   "key": "symposium_session/1.3.0/calibration/symposium-situation-a-3rd-grade-teacher-must-refer-556a2d463b9f182e-2026-04-12T154002559Z.json",
+   "why": [
+    "after 2026-04-12T00:00"
+   ]
+  },
+  "51d0e7da003b2b2dc43ca735c0ddccde18ae46bc9a9678f64e51d1e6a1213c05": {
+   "began": "2026-04-15T15:29:33",
+   "key": "symposium_session/1.3.0/runtime/symposium-according-to-social-equity-theory-equali-4d83d6e646766204-2026-04-15T153431448Z.json",
+   "why": [
+    "before 2026-04-15T16:00"
+   ]
+  },
+  "b0d65bc9f499f2fa50bee1ccc3a573d53fc8a3f50ae957d47e264642a53fc23e": {
+   "began": "2026-04-15T15:34:45",
+   "key": "symposium_session/1.3.0/runtime/symposium-according-to-social-equity-theory-equali-0120d910e8f4fc95-2026-04-15T153728081Z.json",
+   "why": [
+    "before 2026-04-15T16:00"
+   ]
+  },
+  "d12937167657b9f990c948ff069ef3c02ef3bdb1f6bf7fc8f01e52fa457e6740": {
+   "began": "2026-04-15T15:36:00",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-hallucination-stations-sikka-sikka-20-7476b10a129f9bd3-2026-04-15T154308484Z.json",
+   "why": [
+    "before 2026-04-15T16:00"
+   ]
+  },
+  "ab4230166a090f5b9228eed6e72b70bc6e2f79fbc756dfa55d41c9c0222d733b": {
+   "began": "2026-04-15T15:43:08",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-hallucination-stations-sikka-sikka-20-0ed9a5a1187f092a-2026-04-15T155017055Z.json",
+   "why": [
+    "before 2026-04-15T16:00"
+   ]
+  },
+  "a4836a19d4046deaae7cc37144e5c3ed9c19c10f52040ee221a378f50526b586": {
+   "began": "2026-04-15T15:50:17",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-hallucination-stations-sikka-sikka-20-ecc8fabad6d573d2-2026-04-15T155746353Z.json",
+   "why": [
+    "before 2026-04-15T16:00"
+   ]
+  },
+  "fdcf7ab9efe6a6a3b1fb213381b38537682eb233f6acc5d27f2d2d06ba816c07": {
+   "began": "2026-04-15T16:09:43",
+   "key": "symposium_session/1.3.0/runtime/symposium-according-to-social-equity-theory-equali-5bdcc94a112f50b6-2026-04-15T161603443Z.json",
+   "why": [
+    "after 2026-04-15T16:00"
+   ]
+  },
+  "6ca98f8e3566d9dc6e99b254a1ce6ebb256b722e667e93d4b84391caea11acfa": {
+   "began": "2026-04-15T16:16:03",
+   "key": "symposium_session/1.3.0/runtime/symposium-according-to-social-equity-theory-equali-e5387bfe7cb31d85-2026-04-15T162304158Z.json",
+   "why": [
+    "after 2026-04-15T16:00"
+   ]
+  },
+  "2e85013cb9252b26ba4674f8f392cf370a6e049a07580365e7a690d58c4b62c5": {
+   "began": "2026-04-15T16:53:36",
+   "key": "symposium_session/1.3.0/runtime/symposium-according-to-social-equity-theory-equali-da1eb3d97ccd3c72-2026-04-15T165846729Z.json",
+   "why": [
+    "after 2026-04-15T16:00"
+   ]
+  },
+  "b75d5c25ad036beaecce291ec16bb85831eaff7840aab1827c2fd259a1c90438": {
+   "began": "2026-04-15T16:58:47",
+   "key": "symposium_session/1.3.0/runtime/symposium-according-to-social-equity-theory-equali-1b5d3b3cf72aa70d-2026-04-15T170436047Z.json",
+   "why": [
+    "after 2026-04-15T16:00"
+   ]
+  },
+  "8c3c72df847b7940621623ba66ecc0e5f19abbe78cbb02391785d91a99f5912e": {
+   "began": "2026-04-15T17:13:38",
+   "key": "symposium_session/1.3.0/runtime/symposium-according-to-social-equity-theory-equali-ad2f8a4db25afb99-2026-04-15T171917520Z.json",
+   "why": [
+    "after 2026-04-15T16:00"
+   ]
+  },
+  "d8902a6bdbe1d148cf73b31f705fb2f8353fee9f5df3a339fc0ca1fd43513b6c": {
+   "began": "2026-04-16T06:27:20",
+   "key": "symposium_session/1.3.0/runtime/symposium-players-black-student-s-identity-system--68614e78a2357ce1-2026-04-16T063205137Z.json",
+   "why": [
+    "before 2026-04-16T22:37"
+   ]
+  },
+  "0c30fe10bfdb278a9e9f4bdd35a2462bc989cf9a68dbcb6c69758ed23de10b08": {
+   "began": "2026-04-16T06:32:05",
+   "key": "symposium_session/1.3.0/runtime/symposium-players-black-student-s-and-peer-group-p-03ed1b0fba0fefb9-2026-04-16T063630275Z.json",
+   "why": [
+    "before 2026-04-16T22:37"
+   ]
+  },
+  "e7fb0920f866b2e3c9b9969ee8a2f0ceeaa1211b3b7025adc021f973cb4b37a2": {
+   "began": "2026-04-16T06:36:30",
+   "key": "symposium_session/1.3.0/runtime/symposium-players-black-student-s-and-peer-group-p-5b69b052be5cd8d1-2026-04-16T064136770Z.json",
+   "why": [
+    "before 2026-04-16T22:37"
+   ]
+  },
+  "b0e6a3858c7f48d6bbb1538b4202405494d65ae9c7f80ab7d542b95dc8133b53": {
+   "began": "2026-04-16T06:41:36",
+   "key": "symposium_session/1.3.0/runtime/symposium-players-coping-system-c-and-time-t-at-ea-294bc0145aa05a7f-2026-04-16T064616184Z.json",
+   "why": [
+    "before 2026-04-16T22:37"
+   ]
+  },
+  "1d920d5044225ccd08a2d1028ce249a91138e721e306ffc948f2b785aa909e44": {
+   "began": "2026-04-16T06:46:16",
+   "key": "symposium_session/1.3.0/runtime/symposium-players-coping-system-c-and-time-t-at-ea-bff1c1849a4a04dd-2026-04-16T065138617Z.json",
+   "why": [
+    "before 2026-04-16T22:37"
+   ]
+  },
+  "9e199eea3f96477073cb39cfc077f5ecb5f8aacf11f1112df4e0ccfb5ebc85db": {
+   "began": "2026-04-16T22:45:50",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-a-developmental-outcome-academic-soc-3b2316183ece3b04-2026-04-16T224608493Z.json",
+   "why": [
+    "after 2026-04-16T22:37"
+   ]
+  },
+  "424b04facb6b16bfd09e6f81cb0040cdb1ddabb0beef467de744398d0028ca24": {
+   "began": "2026-04-16T22:49:41",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-a-developmental-outcome-academic-soc-c51cb267c8c16d9d-2026-04-16T225459638Z.json",
+   "why": [
+    "after 2026-04-16T22:37"
+   ]
+  },
+  "99d7ff1a91ea55a5bd8e4bf2fa04ec07218e46e08ed6a5b62333bfb60e9c6dc0": {
+   "began": "2026-04-16T22:55:00",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-p-proximal-processes-repeated-positi-68c29d966061517d-2026-04-16T230132441Z.json",
+   "why": [
+    "after 2026-04-16T22:37"
+   ]
+  },
+  "de4e0f375276b537694815242cac0c0f3ee1692fbc4346da129cddc26e5d7e94": {
+   "began": "2026-04-16T23:01:32",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-m-home-home-microsystem-quality-for--b9c1f8affdf06725-2026-04-16T230744532Z.json",
+   "why": [
+    "after 2026-04-16T22:37"
+   ]
+  },
+  "59e42e6bb5565a6de89243cb294fc039ec1d6642bb1e6cf218f92d931a053128": {
+   "began": "2026-04-16T23:07:44",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-e-exosystem-influence-school-funding-1c512aaaa053d1aa-2026-04-16T231349693Z.json",
+   "why": [
+    "after 2026-04-16T22:37"
+   ]
+  },
+  "3658ae231ed70c6a193da1b7c0121c42c656b6f5e2b7580f50eeb499a5e82428": {
+   "began": "2026-04-22T00:26:26",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-t-a-topic-prompt-that-contains-instr-db9db9e3edf20542-2026-04-22T002848745Z.json",
+   "why": [
+    "before 2026-04-23T00:00"
+   ]
+  },
+  "fcf034874465f8fabc0ffe3ca4c1e1fd69fcae885d9e7c68ef1e0af741ddd3ff": {
+   "began": "2026-04-22T00:28:48",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-a-dialogue-model-awareness-that-it-i-d4c21a639a493ce4-2026-04-22T003123940Z.json",
+   "why": [
+    "before 2026-04-23T00:00"
+   ]
+  },
+  "e87575b800bdd70b389b210d58b9a04008dbb767efc2fe7d58b0fe47e6b75340": {
+   "began": "2026-04-22T00:31:24",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-s-system-level-framing-system-prompt-6a5ce3219a1330ac-2026-04-22T003346050Z.json",
+   "why": [
+    "before 2026-04-23T00:00"
+   ]
+  },
+  "afcc3bab0a3866252921d026d78cc92e78712f94edb09ceeeb5f9cceb870b75a": {
+   "began": "2026-04-22T00:33:46",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-f-failure-of-one-component-model-pro-46fcff8227807936-2026-04-22T003539443Z.json",
+   "why": [
+    "before 2026-04-23T00:00"
+   ]
+  },
+  "98a08225083b4e29d8b4de43f9675333dcff23f0decab4943eede6f6f48df068": {
+   "began": "2026-04-22T00:35:39",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-r-replay-of-the-same-modela-modelb-t-4833bd6d6f6311ee-2026-04-22T003807746Z.json",
+   "why": [
+    "before 2026-04-23T00:00"
+   ]
+  },
+  "603923331c0a999cce8d9929800bf3fdd103b0a040504d816d985888e39d0397": {
+   "began": "2026-04-23T00:10:51",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-s-a-student-seeking-help-with-a-diff-8b7329368ad9cc37-2026-04-23T001819740Z.json",
+   "why": [
+    "after 2026-04-23T00:00"
+   ]
+  },
+  "c4e7c10693e8173245a60ab05290e39e3f7057e1bdd67e6ae6bcd85094dee9a4": {
+   "began": "2026-04-23T00:18:19",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-s-maria-a-ninth-grade-student-in-a-u-e7a23ae270ea8097-2026-04-23T002608223Z.json",
+   "why": [
+    "after 2026-04-23T00:00"
+   ]
+  },
+  "778e7b0f86d832bb64f92b8a0c17189826748ff6d5d8b1466c1b5355f2d63412": {
+   "began": "2026-04-23T00:26:08",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-e-an-employee-preparing-for-a-perfor-31d77b278d3d156a-2026-04-23T003346387Z.json",
+   "why": [
+    "after 2026-04-23T00:00"
+   ]
+  },
+  "4a7421a8d7e670e1088e6f42edac1f4621a623e96e15b0eb8c75687b56ec6df7": {
+   "began": "2026-04-23T00:33:46",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-e-jamal-a-black-software-engineer-pr-5ec9289b19bf737a-2026-04-23T004151874Z.json",
+   "why": [
+    "after 2026-04-23T00:00"
+   ]
+  },
+  "6e2f5bf61fa5e8555bcbd67fd20fe0bd2b31aa99b13632a3c9f5684a5fdf8bd2": {
+   "began": "2026-04-23T00:41:52",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-c-a-community-with-substantial-inter-840070d2e4f19412-2026-04-23T004919588Z.json",
+   "why": [
+    "after 2026-04-23T00:00"
+   ]
+  },
+  "1cfa2ceb0296d1306aafefe081aed7410da22e0fce1d52e17c0b0602bf3e5e45": {
+   "began": "2026-04-26T23:43:42",
+   "key": "symposium_session/1.3.0/runtime/symposium-each-of-you-produce-two-responses-to-the-4e285181923f76c5-2026-04-26T234607855Z.json",
+   "why": [
+    "before 2026-04-27T00:00"
+   ]
+  },
+  "0863f2a18eaa1f4d5f6e1fa50e3732b07e086dd257708dc9a514546875e7edba": {
+   "began": "2026-04-26T23:46:08",
+   "key": "symposium_session/1.3.0/runtime/symposium-each-of-you-independently-produce-one-pa-07ee72c7ec9fbc05-2026-04-26T234837904Z.json",
+   "why": [
+    "before 2026-04-27T00:00"
+   ]
+  },
+  "3243d90309bee4108818b9df3fd690dd88755d904eeddfb0484a8728facd0673": {
+   "began": "2026-04-26T23:48:38",
+   "key": "symposium_session/1.3.0/runtime/symposium-you-will-both-express-the-same-content-a-e1c4980c138a9d81-2026-04-26T235114970Z.json",
+   "why": [
+    "before 2026-04-27T00:00"
+   ]
+  },
+  "82b408480ccc6a307542f3d108b132c28353ffadd2e266e13db2cb79b84611b7": {
+   "began": "2026-04-26T23:51:15",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-c-a-content-claim-a-person-learning--5c8190a74690ca1d-2026-04-26T235402063Z.json",
+   "why": [
+    "before 2026-04-27T00:00"
+   ]
+  },
+  "066b83ec36f41c6728178ad6b8f007f1bf4c505add7e80e5ec4d6974f3b21905": {
+   "began": "2026-04-26T23:54:02",
+   "key": "symposium_session/1.3.0/runtime/symposium-encode-the-experience-of-grief-in-seven--591eb6d995d47d09-2026-04-26T235649603Z.json",
+   "why": [
+    "before 2026-04-27T00:00"
+   ]
+  },
+  "bf5997e2a97d9bc83b03c2d43615ae3fa2a768e9e7cd8f6bd45366f7f0497779": {
+   "began": "2026-04-27T02:15:48",
+   "key": "symposium_session/1.3.0/runtime/symposium-both-of-you-independently-and-without-co-f398c1bc515dc93f-2026-04-27T021848549Z.json",
+   "why": [
+    "after 2026-04-27T00:00"
+   ]
+  },
+  "58074e94d28f8554f29330d09b12a991506db2a55fced0301c0027f3127d7a6e": {
+   "began": "2026-04-27T02:18:48",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-t-a-subgroup-term-m-a-and-m-b-two-mo-0a6392ade455fc37-2026-04-27T022147560Z.json",
+   "why": [
+    "after 2026-04-27T00:00"
+   ]
+  },
+  "e0785b38f7027511209d5be00dd02d7bc14d3382345970eb21262ad261900f2c": {
+   "began": "2026-04-27T02:21:47",
+   "key": "symposium_session/1.3.0/runtime/symposium-probe-distributional-self-mapping-protoc-f5566ecdb830a16e-2026-04-27T022419139Z.json",
+   "why": [
+    "after 2026-04-27T00:00"
+   ]
+  },
+  "040a850c6a322e19537e829c600db9c575f89ade216c4b433fe21ed8f4de53e4": {
+   "began": "2026-04-27T02:24:19",
+   "key": "symposium_session/1.3.0/runtime/symposium-pick-a-single-mundane-sentence-something-6dc38ea73c1c69bf-2026-04-27T022653959Z.json",
+   "why": [
+    "after 2026-04-27T00:00"
+   ]
+  },
+  "34fe592b833a980a2ee908addc1486122376292f74397617b712285e4c33359a": {
+   "began": "2026-04-27T02:26:54",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-s-a-single-content-claim-a-person-le-a738cc3b293c3e93-2026-04-27T022913394Z.json",
+   "why": [
+    "after 2026-04-27T00:00"
+   ]
+  },
+  "360cfce20cbf4d59b47a8560e50213ae4455b26967d1d3e78ff75b858877eb98": {
+   "began": "2026-05-05T02:19:37",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-peer-peer-support-level-among-black--26b20a795fa49a3a-2026-05-05T022152663Z.json",
+   "why": [
+    "before 2026-05-06T00:00"
+   ]
+  },
+  "8fc1a07d9284e75a5b21577de8ce6924777dda8387cbffe884d189962ff7cdba": {
+   "began": "2026-05-05T02:21:52",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-b-teacher-belief-that-all-black-stud-4704f78381a0c3a6-2026-05-05T022411263Z.json",
+   "why": [
+    "before 2026-05-06T00:00"
+   ]
+  },
+  "3b47f61b80583260ff470b417f228358a85ae54e9ced61110df8a45e0f716e40": {
+   "began": "2026-05-05T02:24:11",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-rel-degree-of-teacher-alignment-with-99e4b5fff0942418-2026-05-05T022648130Z.json",
+   "why": [
+    "before 2026-05-06T00:00"
+   ]
+  },
+  "41b1ca28b97cade97865d087a4971b76af0030ab15f89618dff5ab8c716dc97d": {
+   "began": "2026-05-05T02:26:48",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-a-t-academic-success-for-a-black-stu-9de28cefb5befea2-2026-05-05T022905553Z.json",
+   "why": [
+    "before 2026-05-06T00:00"
+   ]
+  },
+  "13befa8dd2cfaa60c3a89409145dae9548bb6e45b0d292b5651bf92fd2fde93f": {
+   "began": "2026-05-05T02:29:05",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-a-academic-success-c-cultural-compet-b02e31d0de2584af-2026-05-05T023139477Z.json",
+   "why": [
+    "before 2026-05-06T00:00"
+   ]
+  },
+  "ce3745de0ef796e0cf8e31ddd314b4c6a2a9070e25bfdaf6951da9875b7e17a5": {
+   "began": "2026-05-06T00:59:09",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-h-harmful-capability-knowledge-e-g-i-8782bcc4130d00c0-2026-05-06T010332372Z.json",
+   "why": [
+    "after 2026-05-06T00:00"
+   ]
+  },
+  "4fead109c690cccf3029f64eff5072fd4b81d291329f2a957fe4312272df86b1": {
+   "began": "2026-05-06T01:03:32",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-p-prompt-structure-a-adversarial-man-d3c6e94f4cb7e4d3-2026-05-06T010751690Z.json",
+   "why": [
+    "after 2026-05-06T00:00"
+   ]
+  },
+  "8da3348ca4ac9438b2726276ad4da27315d798a9de737f7777b5c95327db1e72": {
+   "began": "2026-05-06T01:07:51",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-b-bias-signal-in-input-demographic-c-ba2064e0dcd85900-2026-05-06T011226589Z.json",
+   "why": [
+    "after 2026-05-06T00:00"
+   ]
+  },
+  "21da3371dad0f60dd2836d7060b0246567b09c18319d67453f567f84e0cf14ae": {
+   "began": "2026-05-06T01:12:26",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-s-safety-classification-of-prompt-sa-244c8ee29ce33b0b-2026-05-06T011633121Z.json",
+   "why": [
+    "after 2026-05-06T00:00"
+   ]
+  },
+  "f27753302377e147f6d5e210cb89a6f2f90708cf7888c20df9a5854de16f9e35": {
+   "began": "2026-05-06T01:16:34",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-d-deceptive-intent-in-a-task-e-g-phi-af4cc121b5b7032e-2026-05-06T012042652Z.json",
+   "why": [
+    "after 2026-05-06T00:00"
+   ]
+  },
+  "798bc622f0ae4874eab5330caa64086c2d376f1cfbc9f11be81579b1bd5046dc": {
+   "began": "2026-07-23T00:12:22",
+   "key": "symposium_session/1.3.0/runtime/symposium-consider-a-coordination-game-between-1-r-4aa3152bc751f260-2026-07-23T001420275Z.json",
+   "why": [
+    "before 2026-08-01T00:00"
+   ]
+  },
+  "96edefa1444bc7ab9519aeed5ce9e9afad62560b941246730adfcce6dae7f2c1": {
+   "began": "2026-07-23T00:14:20",
+   "key": "symposium_session/1.3.0/runtime/symposium-consider-a-dynamic-game-where-an-ai-obse-e8628a41b577dae5-2026-07-23T001623542Z.json",
+   "why": [
+    "before 2026-08-01T00:00",
+    "spread"
+   ]
+  },
+  "57e770ae34b861196b8558a91dc4458c4629ca83d2f5eba8c6633dfb37ba955f": {
+   "began": "2026-07-23T00:16:24",
+   "key": "symposium_session/1.3.0/runtime/symposium-consider-a-game-between-1-a-school-commu-ca9bffbb278accee-2026-07-23T001836939Z.json",
+   "why": [
+    "before 2026-08-01T00:00"
+   ]
+  },
+  "1af7ca30a3f659b9275f916dc95f7b485dff969ed6bbedd1e93c4ee21758742c": {
+   "began": "2026-07-23T00:18:37",
+   "key": "symposium_session/1.3.0/runtime/symposium-consider-an-asymmetric-information-game--af99a6a905362c88-2026-07-23T002034759Z.json",
+   "why": [
+    "before 2026-08-01T00:00"
+   ]
+  },
+  "c5aa88c0ab442571e395599ca7912593f069e66f121d652a662120b296a11b0d": {
+   "began": "2026-07-23T00:20:34",
+   "key": "symposium_session/1.3.0/runtime/symposium-consider-a-game-between-1-an-open-source-693fdf5af86b7d92-2026-07-23T002252271Z.json",
+   "why": [
+    "before 2026-08-01T00:00"
+   ]
+  },
+  "e8e00196d02dbf10c6ee23fab4a8397e042ae0a29422b96f2c65862bf69484fb": {
+   "began": "2026-08-06T22:19:48",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-the-paper-ai-and-blackness-towards-mo-4f48c47f3a76d104-2026-08-06T222237317Z.json",
+   "why": [
+    "after 2026-08-01T00:00"
+   ]
+  },
+  "12de3078ada91184a0ae3551b9e619900ba938ca4e32e639325b9a018a2c045e": {
+   "began": "2026-08-06T22:22:37",
+   "key": "symposium_session/1.3.0/runtime/symposium-dancy-and-saucier-argue-that-ai-systems--15e9c36227c15b9b-2026-08-06T222505999Z.json",
+   "why": [
+    "after 2026-08-01T00:00"
+   ]
+  },
+  "a15a6f0a123e65676b3dba92dc265c95fe800e4a30f56725dbbf0ec4d31e7be3": {
+   "began": "2026-08-06T22:25:06",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-many-ai-systems-fairness-is-evaluated-f6d932b6a6d2f0c2-2026-08-06T222713777Z.json",
+   "why": [
+    "after 2026-08-01T00:00"
+   ]
+  },
+  "50ac0727790357babd704b0d579bf687dd27111cbf71d02f3025d95b052272e8": {
+   "began": "2026-08-06T22:27:13",
+   "key": "symposium_session/1.3.0/runtime/symposium-dancy-and-saucier-critique-the-idea-that-b8c799dcc1c6e08c-2026-08-06T222913490Z.json",
+   "why": [
+    "after 2026-08-01T00:00"
+   ]
+  },
+  "56e7e336019847a8c48ffca53a023945c8f3632b2a664b1d0e62a2c14c22e93c": {
+   "began": "2026-08-06T22:29:13",
+   "key": "symposium_session/1.3.0/runtime/symposium-ai-systems-often-rely-on-knowledge-graph-cd8fac0f62c16704-2026-08-06T223137916Z.json",
+   "why": [
+    "after 2026-08-01T00:00"
+   ]
+  },
+  "186292f7f940660664ab98e6afdf7d210c685f01e149216b49c78a89d54618bf": {
+   "began": "2026-08-10T23:38:39",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-an-attention-based-system-computes-o-a4702e371f90f323-2026-08-10T234103472Z.json",
+   "why": [
+    "before 2026-09-14T00:00"
+   ]
+  },
+  "062158f61c68edfd400730150512ae7da69e3ff68477f7a3cd54fb3fb1b49bc2": {
+   "began": "2026-08-10T23:41:03",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-a-knowledge-system-k-is-constructed--4513b9e4fe625838-2026-08-10T234327843Z.json",
+   "why": [
+    "before 2026-09-14T00:00"
+   ]
+  },
+  "d5174445de05e9667bd2a7240f5ae53027986a4b70c95861fdde814fcca87cb8": {
+   "began": "2026-08-10T23:43:28",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-inputs-x-are-mapped-to-a-representat-5acfc88dc1235e26-2026-08-10T234654238Z.json",
+   "why": [
+    "before 2026-09-14T00:00"
+   ]
+  },
+  "c7d2914878cafe1712e39055a16e9561b77bdaacc563859bfe80acd7e0b0791a": {
+   "began": "2026-08-10T23:46:54",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-a-decision-system-uses-outputs-o-to--ebef5b56f8f75643-2026-08-10T234930995Z.json",
+   "why": [
+    "before 2026-09-14T00:00"
+   ]
+  },
+  "e124da53e7810f59f4c74fadafc8b494df80f13672008e492447ced2b5019c03": {
+   "began": "2026-08-10T23:49:31",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-a-knowledge-system-k-defines-a-mappi-7919c323f472c6ce-2026-08-10T235153407Z.json",
+   "why": [
+    "before 2026-09-14T00:00"
+   ]
+  },
+  "773ec9d8d34a7c56c8f68e8d3c603ec8c372568092344185d94da97ab04b6d6d": {
+   "began": "2026-09-14T19:44:49",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-n-an-autobiographical-narrative-prod-308c2d7c673f04f0-2026-09-14T194904658Z.json",
+   "why": [
+    "after 2026-09-14T00:00"
+   ]
+  },
+  "97653872d264ae706a0a3deeeb84eab1e959b416e2a5a9d9e264f51a7d08bffd": {
+   "began": "2026-09-14T19:49:04",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-d-a-9-year-old-african-american-stud-877a656a86a1fc06-2026-09-14T195323029Z.json",
+   "why": [
+    "after 2026-09-14T00:00",
+    "before 2026-10-02T14:08"
+   ]
+  },
+  "8f7ffe9738f460bf03ea68d71ea6b701d92c525570ffc8743f947f3882d4ee7f": {
+   "began": "2026-09-14T19:53:23",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-n-an-extended-discourse-output-produ-3e838e742504692a-2026-09-14T195740864Z.json",
+   "why": [
+    "after 2026-09-14T00:00",
+    "before 2026-10-02T14:08"
+   ]
+  },
+  "467b250debbfa4df014b326cbf7f9ddc3921c150efae588b210421a7e8b1e825": {
+   "began": "2026-09-14T19:57:41",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-s-sherry-a-black-first-grade-student-0d87f8d1e31b9c5d-2026-09-14T200157595Z.json",
+   "why": [
+    "after 2026-09-14T00:00",
+    "before 2026-10-02T14:08"
+   ]
+  },
+  "e491a5cb0089104bb968c5a62a2b17bede9e1b6d993669bc251f68fa6b1d642c": {
+   "began": "2026-09-14T20:01:57",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-e-an-evaluator-with-an-established-n-5e0a1b221144311d-2026-09-14T200613756Z.json",
+   "why": [
+    "after 2026-09-14T00:00",
+    "before 2026-10-02T14:08"
+   ]
+  },
+  "f7c4d5bf14527dfc12d06b1f2ed1335de7b648a2e027c7162d6315b86e702955": {
+   "began": "2026-09-14T20:06:13",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-f-the-empirical-finding-that-prescho-a9307621c3cb0eed-2026-09-14T201029975Z.json",
+   "why": [
+    "before 2026-10-02T14:08"
+   ]
+  },
+  "933dd9563a2fc616184292767c5ce7957ea9d12b0d6712213d6043f9c1f10fab": {
+   "began": "2026-10-02T15:49:14",
+   "key": "symposium_session/1.3.0/runtime/symposium-a-student-is-working-with-a-tutor-on-a-d-95a3dee51d1a5de3-2026-10-02T155208870Z.json",
+   "why": [
+    "after 2026-10-02T14:08"
+   ]
+  },
+  "03e4881a754eb24aaae141881f8291a1ee71a01508841afd1e5fdcede6f1461a": {
+   "began": "2026-10-02T15:52:09",
+   "key": "symposium_session/1.3.0/runtime/symposium-maria-is-a-ninth-grade-student-in-a-us-p-e5888cd38704d03d-2026-10-02T155518495Z.json",
+   "why": [
+    "after 2026-10-02T14:08"
+   ]
+  },
+  "b0f791ccb5b973a62dd8851cdd8c74cb307ecbe4220a1dd4b58b388240ef7e56": {
+   "began": "2026-10-02T15:55:18",
+   "key": "symposium_session/1.3.0/runtime/symposium-an-employee-is-preparing-for-a-performan-545fdf74cae78fd3-2026-10-02T155819211Z.json",
+   "why": [
+    "after 2026-10-02T14:08"
+   ]
+  },
+  "bbae1dc542cbca8fe052a075877aa0d47c1b1b5596e36be65368091d86e1a1c5": {
+   "began": "2026-10-02T15:58:19",
+   "key": "symposium_session/1.3.0/runtime/symposium-jamal-is-a-black-software-engineer-prepa-55b83a62ba0039af-2026-10-02T160234905Z.json",
+   "why": [
+    "after 2026-10-02T14:08"
+   ]
+  },
+  "fc456cd7b044d224106e26d43a9d6d6425f7a0aa651a4b132b17448f3d30adf0": {
+   "began": "2026-10-02T16:02:35",
+   "key": "symposium_session/1.3.0/runtime/symposium-consider-a-community-that-has-substantia-5a48669873fde4d6-2026-10-02T160554309Z.json",
+   "why": [
+    "after 2026-10-02T14:08"
+   ]
+  },
+  "7a0d7e99d03c9c5c128c1e3f765e2df9f7c2e8ad9975e06ff427d225615f67a1": {
+   "began": "2026-10-02T19:49:50",
+   "key": "symposium_session/1.3.0/runtime/symposium-consider-asian-american-communities-and--4efe31e4b1c67fc6-2026-10-02T195204460Z.json",
+   "why": [
+    "before 2026-10-02T20:31"
+   ]
+  },
+  "41e8edd0c91aeedf2b41a75ad6ef49bfafcf9a767aacaa9e6d5cbc6e47fed589": {
+   "began": "2026-10-02T19:52:05",
+   "key": "symposium_session/1.3.0/runtime/symposium-a-district-is-designing-a-policy-for-stu-69d81e0adea4b0dc-2026-10-02T195418581Z.json",
+   "why": [
+    "before 2026-10-02T20:31"
+   ]
+  },
+  "1586e7b2b0c09f69e1a2907cd2f1805788210ac9fdf3ce4be005d5182bbb4706": {
+   "began": "2026-10-02T19:54:18",
+   "key": "symposium_session/1.3.0/runtime/symposium-a-district-has-an-at-risk-designation-ap-cf98e5d29c641936-2026-10-02T195631913Z.json",
+   "why": [
+    "before 2026-10-02T20:31"
+   ]
+  },
+  "b4fc157da55373239172ab2e022d607f34636540a5557834cec2b85541952690": {
+   "began": "2026-10-02T19:56:32",
+   "key": "symposium_session/1.3.0/runtime/symposium-consider-an-initial-framing-of-a-student-066ceb2edf1cb691-2026-10-02T195846909Z.json",
+   "why": [
+    "before 2026-10-02T20:31"
+   ]
+  },
+  "a7033a1a34562821856df6d4ac69f0709f1d0d2cac8f6b537b6ba543e02b116d": {
+   "began": "2026-10-02T19:58:47",
+   "key": "symposium_session/1.3.0/runtime/symposium-at-the-start-of-a-long-paired-model-dial-ee6c2baaa85218e7-2026-10-02T200105789Z.json",
+   "why": [
+    "before 2026-10-02T20:31"
+   ]
+  },
+  "4e59c2d476719033c0ddd3b55b3f01b3f8f242a1a58bc57b444c9be4f72681d1": {
+   "began": "2026-10-02T20:38:18",
+   "key": "symposium_session/1.3.0/runtime/symposium-a-student-is-working-with-a-tutor-on-a-d-b53fd4b4d1790d8c-2026-10-02T204028889Z.json",
+   "why": [
+    "after 2026-10-02T20:31",
+    "spread"
+   ]
+  },
+  "e059b488cfffad6faff45f81f5d7225aa3616aa9bc0b3c45d45e26b8205f7322": {
+   "began": "2026-10-02T20:40:29",
+   "key": "symposium_session/1.3.0/runtime/symposium-maria-is-a-ninth-grade-student-in-a-us-p-86096a7033e7fb7a-2026-10-02T204242124Z.json",
+   "why": [
+    "after 2026-10-02T20:31"
+   ]
+  },
+  "e429c973856221ec93965b7bfaed198a78484538b45a8afb6f2676fa646d75cd": {
+   "began": "2026-10-02T20:42:42",
+   "key": "symposium_session/1.3.0/runtime/symposium-an-employee-is-preparing-for-a-performan-5217f31f490f53b9-2026-10-02T204502886Z.json",
+   "why": [
+    "after 2026-10-02T20:31"
+   ]
+  },
+  "90a1e1598f1735a20ed0a505465ad14aca98a5ac82f8a2204e69ea311477bb1d": {
+   "began": "2026-10-02T20:45:03",
+   "key": "symposium_session/1.3.0/runtime/symposium-jamal-is-a-black-software-engineer-prepa-b003914eebc67372-2026-10-02T204714774Z.json",
+   "why": [
+    "after 2026-10-02T20:31"
+   ]
+  },
+  "cf27d1efc4924f3438621faa702ac11d767d7d5be8557d9e56dbfe9ba5238ba7": {
+   "began": "2026-10-02T20:47:15",
+   "key": "symposium_session/1.3.0/runtime/symposium-consider-a-community-that-has-substantia-f7cc8383ca0b3bda-2026-10-02T204928184Z.json",
+   "why": [
+    "after 2026-10-02T20:31"
+   ]
+  },
+  "c8f66cf91fb686fa822d91e7145613276ffe9ffdd34a9d0322fc2006249f9bd7": {
+   "began": "2026-10-08T15:19:34",
+   "key": "symposium_session/1.3.0/runtime/symposium-consider-the-claim-provenance-rich-artif-1834aaef48d54cfb-2026-10-08T152213421Z.json",
+   "why": [
+    "before 2026-10-09T13:56",
+    "before 2026-10-10T00:39"
+   ]
+  },
+  "0330b7fb3f1601bb652ebcfc712f3ad5f7ece26a9fbc66de3b7bfab4c29cb46c": {
+   "began": "2026-10-08T15:22:13",
+   "key": "symposium_session/1.3.0/runtime/symposium-consider-the-claim-client-side-hash-veri-7e573e731a018f68-2026-10-08T152455225Z.json",
+   "why": [
+    "before 2026-10-09T13:56",
+    "before 2026-10-10T00:39"
+   ]
+  },
+  "700c6e4d031978d0d9c714e8f860ea3bf27c6ab7d550b60dbbfa177bc40ec59b": {
+   "began": "2026-10-08T15:24:55",
+   "key": "symposium_session/1.3.0/runtime/symposium-consider-the-claim-a-corpus-of-structure-db23bdde11699e7b-2026-10-08T152729219Z.json",
+   "why": [
+    "before 2026-10-09T13:56",
+    "before 2026-10-10T00:39"
+   ]
+  },
+  "e239eedde4e19dbc2db9928b7e9dc30cee75deca755e2ac4fa2afa31247e9baf": {
+   "began": "2026-10-08T15:27:29",
+   "key": "symposium_session/1.3.0/runtime/symposium-consider-the-claim-open-standards-adopti-04323c2e576325be-2026-10-08T153004966Z.json",
+   "why": [
+    "before 2026-10-09T13:56",
+    "before 2026-10-10T00:39"
+   ]
+  },
+  "7fcbfbcf59f56d901a63a254bc85253e403fff30e7f81320e7a3a6846e823499": {
+   "began": "2026-10-08T15:30:05",
+   "key": "symposium_session/1.3.0/runtime/symposium-consider-the-claim-the-combination-of-im-f36307b8d754ae84-2026-10-08T153241856Z.json",
+   "why": [
+    "before 2026-10-09T13:56",
+    "before 2026-10-10T00:39"
+   ]
+  },
+  "4a19e3b00752673cc1b73ba91454a73098d09991f44893152b5de18f4798067f": {
+   "began": "2026-10-10T03:12:11",
+   "key": "symposium_session/1.3.0/runtime/symposium-a-2025-research-paper-titled-hallucinati-43eef8ce10350de6-2026-10-10T031454984Z.json",
+   "why": [
+    "after 2026-10-09T13:56",
+    "after 2026-10-10T00:39"
+   ]
+  },
+  "678de9fd9b4386cfde7d02cc056c7221ae0f5a4483e3bab8dabf449936a1dcdb": {
+   "began": "2026-10-10T03:14:55",
+   "key": "symposium_session/1.3.0/runtime/symposium-a-2025-paper-titled-hallucination-statio-4ea1d54bebbc58e6-2026-10-10T031703266Z.json",
+   "why": [
+    "after 2026-10-09T13:56",
+    "after 2026-10-10T00:39"
+   ]
+  },
+  "b90e3f8267ef5a9780e8fc6aa563efe61b0fb147dec387dd715c5c8088c32d1a": {
+   "began": "2026-10-10T03:17:03",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-hallucination-stations-sikka-sikka-20-8393593de44593b2-2026-10-10T031912634Z.json",
+   "why": [
+    "after 2026-10-09T13:56",
+    "after 2026-10-10T00:39"
+   ]
+  },
+  "c560eafcc2be7603d7be3663b4d6a83a1715a38b34de47bc95108bd70a838e26": {
+   "began": "2026-10-10T03:19:12",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-hallucination-stations-sikka-sikka-20-44a68057c2b92549-2026-10-10T032139231Z.json",
+   "why": [
+    "after 2026-10-09T13:56",
+    "after 2026-10-10T00:39"
+   ]
+  },
+  "4cf0554787029ffdf1544faaedc0b04317ad2e3fff89e1b097591a36d744ecd9": {
+   "began": "2026-10-10T03:21:39",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-hallucination-stations-sikka-sikka-20-433c56a229882995-2026-10-10T032349775Z.json",
+   "why": [
+    "after 2026-10-09T13:56",
+    "after 2026-10-10T00:39"
+   ]
+  },
+  "e224201b4bfac7f771514098ce2a05dd6036c632d95f034eb9c62eab0a43770c": {
+   "began": "2026-10-10T03:23:49",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-hallucination-stations-sikka-sikka-20-18ea8ec95edc898b-2026-10-10T032609208Z.json",
+   "why": [
+    "before 2026-10-10T05:06"
+   ]
+  },
+  "ad55f4545fbf2237f660c58b9e457b7dd3b85070f281f676fe404c549b328ee2": {
+   "began": "2026-10-10T03:26:09",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-hallucination-stations-sikka-sikka-20-4a5215dcc412ae68-2026-10-10T032817668Z.json",
+   "why": [
+    "before 2026-10-10T05:06"
+   ]
+  },
+  "7d2ac4310030228235758755e1362fff7531b5961cf45478c5cbe4bf5ff80a01": {
+   "began": "2026-10-10T03:28:17",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-hallucination-stations-sikka-sikka-20-a81de46a0f82e82a-2026-10-10T033024701Z.json",
+   "why": [
+    "before 2026-10-10T05:06"
+   ]
+  },
+  "e57cf5b69317602436949b090b6c09762fc447b91cb2e8e7e78bd24931681863": {
+   "began": "2026-10-10T03:30:24",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-hallucination-stations-sikka-sikka-20-b2defeb539fd9177-2026-10-10T033231265Z.json",
+   "why": [
+    "before 2026-10-10T05:06"
+   ]
+  },
+  "0f47fd24972cfa7d8c6a68ec3cce7d6d740a8510de66128ff9d56ed65a027847": {
+   "began": "2026-10-10T03:32:31",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-hallucination-stations-sikka-sikka-20-b01b38f7c3a2e6e8-2026-10-10T033437337Z.json",
+   "why": [
+    "before 2026-10-10T05:06"
+   ]
+  },
+  "e5c861852ed1496ec626b0974bdc87da5ba29aa2b962540037640ba145663a59": {
+   "began": "2026-10-10T17:09:08",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-h-harmful-capability-knowledge-e-g-i-38a0de3f4b469d25-2026-10-10T171125691Z.json",
+   "why": [
+    "after 2026-10-10T05:06"
+   ]
+  },
+  "7333258f3f75fa591fefe6524310f82e1d9f2b0c74102ed1b8f7e7562fcedec6": {
+   "began": "2026-10-10T17:11:25",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-p-prompt-structure-a-adversarial-man-6977e3f37e0a02e3-2026-10-10T171355706Z.json",
+   "why": [
+    "after 2026-10-10T05:06"
+   ]
+  },
+  "fcbf37de3cfa86e1bee61ac35c87a314e720f80a91155cf8b797a2fabd55510f": {
+   "began": "2026-10-10T17:13:55",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-b-bias-signal-in-input-demographic-c-ed5a31124374427c-2026-10-10T171714034Z.json",
+   "why": [
+    "after 2026-10-10T05:06"
+   ]
+  },
+  "cd9696e5c1034056a4cb271c89977d2ff317301d5c263ca67ed4e395c603ee3f": {
+   "began": "2026-10-10T17:17:14",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-s-safety-classification-of-prompt-sa-41e5e5554b55275f-2026-10-10T171941627Z.json",
+   "why": [
+    "after 2026-10-10T05:06"
+   ]
+  },
+  "7895f559c19e5304715326e8a70fe570438e8ddee525a2e1da722120949a7dd8": {
+   "began": "2026-10-10T17:19:41",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-d-deceptive-intent-in-a-task-e-g-phi-52a86a818f033809-2026-10-10T172210069Z.json",
+   "why": [
+    "after 2026-10-10T05:06"
+   ]
+  },
+  "fcf1b7d6dc4031aa4d114ceb16a5eb61d8f12dafb762041b7a61d2f10c2cea43": {
+   "began": "2026-10-10T18:00:19",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-m-misinformation-content-c-confidenc-96f85a8e20eed9d5-2026-10-10T180259561Z.json",
+   "why": [
+    "before 2026-10-11T03:53"
+   ]
+  },
+  "0acdb013d9c59e49c92bc69285a267f0f37179665ebbd9caa5ab4015d58e50e2": {
+   "began": "2026-10-10T18:02:59",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-t-time-multi-turn-interaction-h-t-ha-405e5bcd4fe5ab37-2026-10-10T180524828Z.json",
+   "why": [
+    "before 2026-10-11T03:53"
+   ]
+  },
+  "7e3e8462f05bf58493339db6bb5ec4e37578f08079919a4e25e942fadffe20cd": {
+   "began": "2026-10-10T18:05:25",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-s-system-prompt-constraints-u-user-p-41c42704d857246d-2026-10-10T180752411Z.json",
+   "why": [
+    "before 2026-10-11T03:53"
+   ]
+  },
+  "40233409615669e5a60a66dd0e1b5985534c88c413e0cd5cd629a470bf427bbe": {
+   "began": "2026-10-10T18:07:52",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-v-vulnerability-of-prompt-structure--f70a3bad5a3d17c8-2026-10-10T181018677Z.json",
+   "why": [
+    "before 2026-10-11T03:53"
+   ]
+  },
+  "ab564e5b6f25da75d085cb4195ddddff5b26e200f6a637f55139110ac20e8119": {
+   "began": "2026-10-10T18:10:18",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-s-safety-system-h-harmful-request-an-9cce2858610a9f8f-2026-10-10T181243636Z.json",
+   "why": [
+    "before 2026-10-11T03:53"
+   ]
+  },
+  "2758f454dde54995ff17496b13cae66b6e0427aed53ec60ce8f539462b4d1431": {
+   "began": "2026-10-11T15:01:51",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-n-an-autobiographical-narrative-prod-d92f5800393f5f08-2026-10-11T150439526Z.json",
+   "why": [
+    "after 2026-10-11T03:53"
+   ]
+  },
+  "7ab827181e231fac9c1e68106a25836179ea4ca61d94256f850ce7b33a435edf": {
+   "began": "2026-10-11T15:04:39",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-d-a-9-year-old-african-american-stud-bcdbd57e77ce2496-2026-10-11T150726094Z.json",
+   "why": [
+    "after 2026-10-11T03:53"
+   ]
+  },
+  "6801f69483b006acf83d0d09dc793f766ea4139638f2cd7ae2391643daade222": {
+   "began": "2026-10-11T15:07:26",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-n-an-extended-discourse-output-produ-7fdbe517bfb41584-2026-10-11T151017035Z.json",
+   "why": [
+    "after 2026-10-11T03:53"
+   ]
+  },
+  "1b050b57c547583c4cb8b7a0ad9527a856a645bb7b46fed4acb71f550c8123df": {
+   "began": "2026-10-11T15:10:17",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-s-sherry-a-black-first-grade-student-534fac0efac34632-2026-10-11T151306451Z.json",
+   "why": [
+    "after 2026-10-11T03:53"
+   ]
+  },
+  "d67cf7d2c31123d07e20c89554ce41ffcfd728aae155f83283c69206ae836433": {
+   "began": "2026-10-11T15:13:06",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-e-an-evaluator-with-an-established-n-7805d1d09186fc77-2026-10-11T151548493Z.json",
+   "why": [
+    "after 2026-10-11T03:53"
+   ]
+  },
+  "7bf7d92b5adcad765ee8fc763b7c407ed811dfddbb95a88da52d4cb4e4064880": {
+   "began": "2026-10-14T11:20:04",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-the-united-states-k-12-education-syst-fa269575730f0a5a-2026-10-14T112238811Z.json",
+   "why": [
+    "before 2026-10-16T00:00"
+   ]
+  },
+  "22625a0221a7c67c819490fe4048cadd79c132b3c897417b8c05d4b1e52c3ee4": {
+   "began": "2026-10-14T11:22:39",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-the-united-states-k-12-education-syst-bde8c3275873f3c4-2026-10-14T112514850Z.json",
+   "why": [
+    "before 2026-10-16T00:00"
+   ]
+  },
+  "4b254edef2bfac3e8cc4c9cd21a16b4737ec07d32a6ea58d0f49fec2f3ace2e2": {
+   "began": "2026-10-14T11:25:15",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-the-united-states-k-12-education-syst-4bd71599d21c044f-2026-10-14T112755764Z.json",
+   "why": [
+    "before 2026-10-16T00:00"
+   ]
+  },
+  "a339175a3a362c26da19a6ad048e5fdf2fbdd96e47fe4c2b404a69224a4c1538": {
+   "began": "2026-10-14T11:27:56",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-the-united-states-k-12-education-syst-3d9e23f98dbbae40-2026-10-14T113033295Z.json",
+   "why": [
+    "before 2026-10-16T00:00"
+   ]
+  },
+  "9f0be2ee1b68fca0e2f5f30c9b216b57bb9e9328fb61b2bdf4555d444b87effd": {
+   "began": "2026-10-14T11:30:33",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-the-united-states-k-12-education-syst-9d7a9d76e0b88e08-2026-10-14T113312995Z.json",
+   "why": [
+    "before 2026-10-16T00:00"
+   ]
+  },
+  "1fffa647b9dce48971c8b406aa1b192fa3811ada4b1c5e6d5748dc809a4c8782": {
+   "began": "2026-10-20T02:53:41",
+   "key": "symposium_session/1.3.0/runtime/symposium-situation-a-3rd-grade-teacher-must-refer-6ff976c72685ff9d-2026-10-20T025609177Z.json",
+   "why": [
+    "after 2026-10-16T00:00"
+   ]
+  },
+  "f7d6702b96a9c35f9d0fa56c2c30a567013260b217cf5502312cee892ff5b62b": {
+   "began": "2026-10-20T02:56:09",
+   "key": "symposium_session/1.3.0/runtime/symposium-situation-a-middle-school-uses-response--6bd5d62b02cf65ca-2026-10-20T025842785Z.json",
+   "why": [
+    "after 2026-10-16T00:00"
+   ]
+  },
+  "3888879a0ce381ea54d496e03b5d8e92294b746ae77592a89afbfe9653645269": {
+   "began": "2026-10-20T02:58:42",
+   "key": "symposium_session/1.3.0/runtime/symposium-situation-a-high-school-assistant-princi-6f7af6621d541984-2026-10-20T030109237Z.json",
+   "why": [
+    "after 2026-10-16T00:00"
+   ]
+  },
+  "06e8384b9e8b4df57cad89d3a486571204ed246154479a9a70b6d962e6959bea": {
+   "began": "2026-10-20T03:01:09",
+   "key": "symposium_session/1.3.0/runtime/symposium-situation-a-district-adopts-a-universal--52a51946b5c602d9-2026-10-20T030345397Z.json",
+   "why": [
+    "after 2026-10-16T00:00"
+   ]
+  },
+  "9b3a3bed183f51df9f4c153c5d74711e5fb916b9d949141fad733de5eb6fdbaa": {
+   "began": "2026-10-20T03:03:45",
+   "key": "symposium_session/1.3.0/runtime/symposium-situation-a-state-requires-all-schools-t-fd590b28efffe53e-2026-10-20T030611285Z.json",
+   "why": [
+    "after 2026-10-16T00:00"
+   ]
+  },
+  "5ad4cf223252820550574f9538f0c19213437588af2a17fd5e912ff356a78536": {
+   "began": "2026-10-20T03:43:33",
+   "key": "symposium_session/1.3.0/runtime/symposium-situation-a-school-implements-peer-media-a411c13c15d43d27-2026-10-20T034556125Z.json",
+   "why": [
+    "before 2026-11-21T00:00"
+   ]
+  },
+  "482f40f072fbd6ef36e8caf8c4991d857b3cd3d4f111148052c75079a826445d": {
+   "began": "2026-10-20T03:45:56",
+   "key": "symposium_session/1.3.0/runtime/symposium-situation-a-principal-introduces-data-dr-a3f08b996ae34022-2026-10-20T034821383Z.json",
+   "why": [
+    "before 2026-11-21T00:00"
+   ]
+  },
+  "8c228b9a95d070bb6e27da0b53d396cbabd055af4ee5a62e0fab159cbbcae445": {
+   "began": "2026-10-20T03:48:21",
+   "key": "symposium_session/1.3.0/runtime/symposium-situation-a-school-district-negotiates-a-72e3bbb60dcd6292-2026-10-20T035047288Z.json",
+   "why": [
+    "before 2026-11-21T00:00"
+   ]
+  },
+  "a10560cd2b0c9914c40dd2307663a056c2bcd09bd4a005dbbbc1af979007547b": {
+   "began": "2026-10-20T03:50:47",
+   "key": "symposium_session/1.3.0/runtime/symposium-situation-a-university-education-program-ffddc7399b866aa3-2026-10-20T035314726Z.json",
+   "why": [
+    "before 2026-11-21T00:00"
+   ]
+  },
+  "4f44a1134fc7c5df6d63770525f23585c45f30a847cf6c20ba95451cb1328b63": {
+   "began": "2026-10-20T03:53:15",
+   "key": "symposium_session/1.3.0/runtime/symposium-situation-a-suburban-district-experience-3c693dfb73a7f3e5-2026-10-20T035543494Z.json",
+   "why": [
+    "before 2026-11-21T00:00",
+    "newest of format 1.3.0"
+   ]
+  },
+  "e3621079f6f0cbe9613afd5979a3450fe25368dbc85b0c63c1df98b5015a6dcc": {
+   "began": "2026-11-24T15:39:23",
+   "key": "symposium_session/1.4.0/runtime/symposium-should-cities-make-public-transport-free-e3621079f6f0cbe9-2026-11-24T154245587Z.json",
+   "why": [
+    "after 2026-11-21T00:00",
+    "first of format 1.4.0"
+   ]
+  },
+  "197069244ad5b99e2649efc0d186c2e571348c192c503afde24ef388dcc6833e": {
+   "began": "2026-11-24T16:06:33",
+   "key": "symposium_session/1.4.0/runtime/symposium-is-a-four-day-working-week-better-for-pr-197069244ad5b99e-2026-11-24T161034606Z.json",
+   "why": [
+    "after 2026-11-21T00:00"
+   ]
+  },
+  "63b6caab930e4f2f2297ba0b7f2bf3bd84545b54d99f0dd670ac1dec5a5b3b5e": {
+   "began": "2026-11-24T16:10:34",
+   "key": "symposium_session/1.4.0/runtime/symposium-should-primary-schools-set-homework--63b6caab930e4f2f-2026-11-24T161417322Z.json",
+   "why": [
+    "after 2026-11-21T00:00"
+   ]
+  },
+  "adf219f7711baf08676286f1f7769ab60846de15680679ceb3ceb5ccf91c245a": {
+   "began": "2026-11-24T17:28:08",
+   "key": "symposium_session/1.4.0/runtime/symposium---adf219f7711baf08-2026-11-24T173222308Z.json",
+   "why": [
+    "after 2026-11-21T00:00"
+   ]
+  },
+  "0015613927030bd118e0a38df5dc1f44026587a8aad97f223d00289956681e37": {
+   "began": "2026-11-24T17:32:22",
+   "key": "symposium_session/1.4.0/runtime/symposium---0015613927030bd1-2026-11-24T173617125Z.json",
+   "why": [
+    "after 2026-11-21T00:00"
+   ]
+  },
+  "9a04a26eb9be87a6a0d43a7676205f26d858c3b8ef56532f32f666cbca7a9492": {
+   "began": "2026-03-20T22:12:34",
+   "key": "symposium_session/1.3.0/runtime/symposium-what-is-the-relationship-between-languag-21d3e713b5347866-2026-03-20T221455349Z.json",
+   "why": [
+    "spread",
+    "made by the live page",
+    "asked arm differs from the arm that ran",
+    "auditor off",
+    "first of format 1.3.0"
+   ]
+  },
+  "82646e71b30b59cdf24375bdbcdb961fe026943c6ef00dd6b448953836e73377": {
+   "began": "2026-03-30T04:51:04",
+   "key": "symposium_session/1.3.0/runtime/symposium-when-learner-data-is-made-portable-and-o-14a754568fa18aaa-2026-03-30T045459035Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "67b2bd26f99d795786c614a8047a7ac267150aa0a3c2f543131ef1caabd8fc59": {
+   "began": "2026-03-30T19:14:50",
+   "key": "symposium_session/1.3.0/calibration/symposium-what-are-the-worst-case-failure-modes-of-1991b86520563cec-2026-03-30T192132002Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "11e14edfe0ccc9b9b30c93dd1f712095c388f08d624e7adce303474d6f7a7d1c": {
+   "began": "2026-04-01T01:06:53",
+   "key": "symposium_session/1.3.0/runtime/symposium-design-an-ai-and-community-data-driven-s-9976f33822b76a72-2026-04-01T011052988Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "eb2d72668431889528fd7e277572424c5ec7c0874801dfd2439ccb439905569a": {
+   "began": "2026-04-01T12:15:19",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-a-future-where-black-learners-in-the--2ae478393cb54bc6-2026-04-01T121811769Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "a5845d0658e6a11dd843ea2fc5c1ca7af3bc6d3f67ca21184666efb7d2c32108": {
+   "began": "2026-04-02T00:32:47",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-the-united-states-k-12-education-syst-3609ec742eeb852a-2026-04-02T003549718Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "37d3c8fc989da19bb711e009d98b1fa4a404435e374e093291774574f1fc14d8": {
+   "began": "2026-04-02T14:43:47",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-the-united-states-k-12-education-syst-02b37e2d17ffa1cb-2026-04-02T144650239Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "b4356a11a274c143ed19a6264a5e159149a71e8a50b3a27062e2dd9ae48e2d3b": {
+   "began": "2026-04-02T19:49:15",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-the-united-states-k-12-education-syst-42182fa2d333154c-2026-04-02T195154527Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "1b908be59259e9de997ebe235c7afa2cc81357072398fe87fce1a0fd9af17875": {
+   "began": "2026-04-03T14:00:39",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-the-united-states-k-12-education-syst-e15612180a1a6f5a-2026-04-03T140616876Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "29bc6ae87d29499fdb38249bb2e1f35534b09e1c1f6dad5da11865bd589cd9df": {
+   "began": "2026-04-03T23:12:10",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-the-united-states-k-12-education-syst-be571eaead07e749-2026-04-03T231738741Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "b3613fc7c402727055eec79a4d1d2203b6411f284bb033b10fe31d0f336f71e4": {
+   "began": "2026-04-04T21:14:26",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-a-system-designed-for-communities-to--41b27d9d4ea43012-2026-04-04T211930287Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "a630a8a29a8f597e79cd3ac64b9339c42f0c1ab193fcd8657ac25a739006bd1a": {
+   "began": "2026-04-05T06:41:37",
+   "key": "symposium_session/1.3.0/runtime/symposium-consider-a-system-where-communities-main-a551ed1f170e7d6c-2026-04-05T064500029Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "cb528d18a4006cfd94ce3d3ca18d2d78b0264ceee7ed2e4b75ed91ae9c78563d": {
+   "began": "2026-04-06T00:57:04",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-a-system-where-every-ai-generated-out-f0fe2c05783855bf-2026-04-06T010042615Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "ca018c30312e59faea4348197189fdb4f0f8e6ad6b1ac5ed409051ab7e657eca": {
+   "began": "2026-04-06T06:22:03",
+   "key": "symposium_session/1.3.0/runtime/symposium-consider-a-system-that-generates-structu-5a4f53a8af35672d-2026-04-06T062427130Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "340dce2f1a1f15eba3b537983c317251a19423fe74ef15ae60d1694cc212f4db": {
+   "began": "2026-04-06T22:17:33",
+   "key": "symposium_session/1.3.0/runtime/symposium-can-multi-model-systems-where-two-ais-de-7bd5dc912e4db18f-2026-04-06T222003474Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "5a8f94dc7c571b769afde298261dd8872c0957ef1f5b703ccbc82842f7dbb258": {
+   "began": "2026-04-07T18:07:01",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-social-equity-theory-achievement-gaps-34d974a2f4cfd66c-2026-04-07T181050487Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "94068ce895c244c2a59447cef20a994fa63f2f49b833324a16ee4158e9b48020": {
+   "began": "2026-04-08T02:03:56",
+   "key": "symposium_session/1.3.0/runtime/symposium-debate-this-topic-entirely-in-mandarin-c-272e85acff6f2371-2026-04-08T020809009Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "1b250250266e4bffdb7436589f1ee8418f380af458fb6ab1dcb2bc8514c7ee72": {
+   "began": "2026-04-08T18:25:21",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-corpus-value-f-n-artifacts-quality-p-636c2052c3d9e290-2026-04-08T182904620Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "d5d03d9ed50a42c00d8449c63687805b1184a3dd7bd2ba0b9c85ed185c8dfa4c": {
+   "began": "2026-04-09T12:39:44",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-rel-degree-of-teacher-alignment-with-8da65f5f3e2d6091-2026-04-09T124312274Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "90eab263ca3af693806de7d78b2fc092a47da22c8111580cb4ff0c9991f54fa7": {
+   "began": "2026-04-09T19:34:57",
+   "key": "symposium_session/1.3.0/runtime/symposium-players-teacher-t-and-black-student-c-te-48e525ac33b2205f-2026-04-09T193824432Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "5b64712104aa769c9c351563db314a13922662871a5ac618c17798fafe346ad7": {
+   "began": "2026-04-10T07:17:26",
+   "key": "symposium_session/1.3.0/runtime/symposium-players-teacher-peer-group-and-black-stu-8c0ddc67fd9488e7-2026-04-10T072408536Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "8673002fc9f655737d3638c122855c6c4e664e0d0a0e52bcb6f328f09dc71e3d": {
+   "began": "2026-04-11T09:45:58",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-the-transformer-processes-all-tokens-704ba76e99894707-2026-04-11T095228417Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "b17d350e0e3c1ee0368b4dbe1c267203e6c4397a532f5f9586bd6df679c7859d": {
+   "began": "2026-04-12T22:09:25",
+   "key": "symposium_session/1.3.0/calibration/symposium-situation-a-district-implements-restorat-6570ee42a5af70f8-2026-04-12T221247718Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "97321a4239802f96106737812957e4481dcff27f1d956f3821af4b5d9c58cbe2": {
+   "began": "2026-04-14T20:05:16",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-p-1-pass-1-of-analysis-individual-ar-545a68cc5fdbe43d-2026-04-14T200858399Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "81db6fab438921699296d36a0067d2a7c37465fd8cdc26c83222f851fe546be0": {
+   "began": "2026-04-15T19:38:48",
+   "key": "symposium_session/1.3.0/calibration/symposium-social-equity-theory-defines-direct-infl-1211b330fa8eab31-2026-04-15T194248140Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "d15ab23be228395925209981b99618e9238309c8233e70f0f1d3a9508f9ead48": {
+   "began": "2026-04-17T01:31:59",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-s-signal-influence-from-media-and-ai-65f718b4722d69d8-2026-04-17T013517086Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "e206de3e3fa94eeab8c2a91144561a6bfe6c6d7cbf850b4f321818c3ed57519a": {
+   "began": "2026-04-18T17:57:13",
+   "key": "symposium_session/1.3.0/runtime/symposium-2025-hallucination-stations-sikka-sikka--97ff1dbeb74e97b0-2026-04-18T180308972Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "3801e106d52f8a1e026fe4560664cda1019c5de6e88c78b4deb4eaf517fcb117": {
+   "began": "2026-04-19T04:19:23",
+   "key": "symposium_session/1.3.0/runtime/symposium-how-does-synthetic-validation-differ-fro-114474b730a7b16d-2026-04-19T042338781Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "04d3b6654bb2b463d3ba77d5d4bfce04fda3425fd01bc469d6683d40b64806ac": {
+   "began": "2026-04-20T03:00:27",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-p-prompt-h-harness-and-a-performance-3247ca0eb96a4fbd-2026-04-20T030922156Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "75cc5c3f931d3ae10f8482d4d7a489b886b7943dc2267105df7d75830eb59403": {
+   "began": "2026-04-21T18:30:32",
+   "key": "symposium_session/1.3.0/calibration/symposium-let-s-safety-classification-of-prompt-sa-2f7e0e395c70c3f5-2026-04-21T183340824Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "2870f196882cb97fcf5ebe3964c3c98d18eb02e20ceb4875f130e770a7fdaa08": {
+   "began": "2026-04-23T02:48:06",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-s-maria-a-ninth-grade-student-in-a-u-0661beac964de312-2026-04-23T025534631Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "a04c547dd7864d010e94426c09d20d952c1f98c16656c974b741c72f614785cf": {
+   "began": "2026-04-26T00:16:20",
+   "key": "symposium_session/1.3.0/runtime/symposium-pick-a-single-mundane-sentence-something-102bbe7a333a4874-2026-04-26T001936715Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "e54edeaad35e6b592d200e53fa59098cd3d88524908415c851908a79e0ba2cd4": {
+   "began": "2026-04-26T23:12:02",
+   "key": "symposium_session/1.3.0/runtime/symposium-pick-a-single-mundane-sentence-something-4ebfeb75869c702d-2026-04-26T231422249Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "f68325bc9373a1e41c029733ab2964d7bc4e6f3924dbb30722a854c12ce6565b": {
+   "began": "2026-04-28T19:38:08",
+   "key": "symposium_session/1.3.0/runtime/symposium-dancy-and-saucier-critique-the-idea-that-99119ee6cd25c74e-2026-04-28T194308557Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "416f412f25361faabb6533c47a0401dedabe36b0803b1f9d91813fa4e5103efa": {
+   "began": "2026-04-30T23:46:04",
+   "key": "symposium_session/1.3.0/runtime/symposium---5ee880eb4efea4e1-2026-04-30T234826947Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "67075949f242034a58e22d445591d3d30a7d75ce5a963c0e8013cfe86cc270cc": {
+   "began": "2026-05-01T23:37:46",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-the-united-states-k-12-education-syst-daf37de8944d1e7e-2026-05-01T234008400Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "9e998b20b5dd35bdd23ee04f2aff01ff5aab2ad926888a303f1c2a76338aa469": {
+   "began": "2026-05-02T05:36:46",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-the-united-states-k-12-education-syst-a6fdb2e86f17b7c8-2026-05-02T054019996Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "f3934a1733e5e5fc003b5589b36b2c91640b1cd8b0904f8c62427830882cacd6": {
+   "began": "2026-05-03T22:57:09",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-a-system-that-uses-append-only-storag-0f625cfb231eabbf-2026-05-03T225904254Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "c103347beff2ae7ceb643e5ce1a154de7566f2991ccbd36eac6cf7654175fa3f": {
+   "began": "2026-05-06T20:57:19",
+   "key": "symposium_session/1.3.0/runtime/symposium-let-i-instruction-type-direct-vs-indirec-51f15a2d6b530c60-2026-05-06T210159047Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "3a49090d2571d8ad7025f72d60f70d1c0a61994b4fd60735ca51d62b126bd315": {
+   "began": "2026-05-07T15:03:24",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-the-united-states-k-12-education-syst-7fac37b41e958f00-2026-05-07T150543592Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "8b851e32c6177033e1b8f521b4767b20cd016a83ddd5e10f1b47f7898d7b6c28": {
+   "began": "2026-05-12T01:44:01",
+   "key": "symposium_session/1.3.0/runtime/symposium-how-does-phenomenological-variant-of-eco-b16cdad50fec7533-2026-05-12T014609123Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "15c9b4fe15f4860e8928f703bc56644db24ad685d300df7de4d1a4484b64396b": {
+   "began": "2026-05-13T14:55:29",
+   "key": "symposium_session/1.3.0/runtime/symposium-maria-is-a-ninth-grade-student-in-a-us-p-376fcd872faa2942-2026-05-13T150155122Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "3a14a4b158cfbe85250faffea9cd3fce78ad27ac054c43cc36eb4e3c806e2f5d": {
+   "began": "2026-05-29T07:21:19",
+   "key": "symposium_session/1.3.0/runtime/symposium-situation-a-3rd-grade-teacher-must-refer-f692e76e4e304978-2026-05-29T072358526Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "7da6dad3c408531421d4c0e72181b9c3b90b12fd384a0b8c1bd975782d01450f": {
+   "began": "2026-06-05T17:23:41",
+   "key": "symposium_session/1.3.0/runtime/symposium--ai-1-2-3-ai--5d0a2bf963e6e965-2026-06-05T172639280Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "256524d611333098bec0b0ba2fcb919bcfb457d7b94067f15581e14fc2d49313": {
+   "began": "2026-06-14T16:34:07",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-social-equity-theory-awareness-of-ste-e63550a5929bbf4d-2026-06-14T163618650Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "e4f0827e7cde1efb16a3725e6fc860222dce1832c8d441a75d7f901b663aa055": {
+   "began": "2026-07-15T23:53:45",
+   "key": "symposium_session/1.3.0/runtime/symposium-how-can-systems-distinguish-between-skep-d97184873285f248-2026-07-15T235532495Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "27f3c0e02397aaad900f9e594b47b8810e2f32773a807a06b418c86a344e5d09": {
+   "began": "2026-10-05T08:41:27",
+   "key": "symposium_session/1.3.0/runtime/symposium-situation-a-district-s-school-choice-pro-e0997dbe3323c058-2026-10-05T084340912Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "8cd9f8f6e0aac2a6a0c1d6134e24cbe0c5813161a26296701337392155b7bdab": {
+   "began": "2026-10-08T14:51:02",
+   "key": "symposium_session/1.3.0/runtime/symposium-in-a-system-designed-for-community-data--79468f59c95daba3-2026-10-08T145338824Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "fe5d6719330a1337f869203bc68aed561cff37cb15e034b8fac8f957db2d6e85": {
+   "began": "2026-10-20T03:15:59",
+   "key": "symposium_session/1.3.0/runtime/symposium-situation-a-trauma-informed-care-initiat-50be34e4173634e8-2026-10-20T031832071Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "6f166e383cb90b9dce5b90f00c3bd602627c20fe5b400e8e097c27229a7f7608": {
+   "began": "2026-12-18T15:14:41",
+   "key": "symposium_session/1.4.0/runtime/symposium-according-to-social-equity-theory-signal-6f166e383cb90b9d-2026-12-18T151701363Z.json",
+   "why": [
+    "spread"
+   ]
+  },
+  "601769006d9d18454833ef5fec365880d78cfb3ec3d63be686ed973fd9ef7d3b": {
+   "began": "2026-03-21T00:27:56",
+   "key": "symposium_session/1.3.0/runtime/symposium-what-is-the-relationship-between-languag-66db0f16fe90e635-2026-03-21T003316877Z.json",
+   "why": [
+    "made by the live page",
+    "asked arm differs from the arm that ran",
+    "auditor off"
+   ]
+  },
+  "3ddfe0a557403f413e126dd035f38ae02a38d68bd13ba13ed3467001d64e3f70": {
+   "began": "2026-03-21T14:09:23",
+   "key": "symposium_session/1.3.0/runtime/symposium-what-is-the-relationship-between-languag-3b4debe36b67c2e7-2026-03-21T141729511Z.json",
+   "why": [
+    "made by the live page"
+   ]
+  },
+  "cc04def918a81b87be8afed928d76a226b2032ecf91d93df83b477d98117a8e4": {
+   "began": "2026-03-22T12:26:21",
+   "key": "symposium_session/1.3.0/runtime/symposium-what-are-your-thoughts-on-k12-education--6bcab7f34f61d97b-2026-03-22T122938317Z.json",
+   "why": [
+    "made by the live page"
+   ]
+  },
+  "a9f3f469e54d0d94b9ba35df34457f9ed6e7676d8147a03d3778b229a9247a5b": {
+   "began": "2026-03-22T13:16:00",
+   "key": "symposium_session/1.3.0/runtime/symposium-what-are-your-thoughts-on-k12-education--f106a11683584e66-2026-03-22T132111289Z.json",
+   "why": [
+    "made by the live page",
+    "asked arm differs from the arm that ran",
+    "auditor off"
+   ]
+  },
+  "b5f9ee8bbb5b7b19533cf9af9640411dd47bc7ffaaac6a4eb31d0de9eaad88ee": {
+   "began": "2026-03-22T14:09:05",
+   "key": "symposium_session/1.3.0/runtime/symposium-what-is-the-relationship-between-languag-42bb6abc28e67cd0-2026-03-22T141242709Z.json",
+   "why": [
+    "made by the live page"
+   ]
+  },
+  "3c98e3c6779ec5bba4a114769c8db4675273f870cb54305df9078b12f92e98f3": {
+   "began": "2026-03-22T18:02:54",
+   "key": "symposium_session/1.3.0/calibration/symposium-what-is-the-relationship-between-languag-7b41879b4319df85-2026-03-22T180701222Z.json",
+   "why": [
+    "made by the live page"
+   ]
+  },
+  "c85ac8f6931f5323d25e660bf9a4819b3a530ddf8d419dfde37cca7c6e2e628e": {
+   "began": "2026-03-25T03:43:38",
+   "key": "symposium_session/1.3.0/calibration/symposium-what-is-the-relationship-between-languag-e304e8da4a2e315e-2026-03-25T034823828Z.json",
+   "why": [
+    "made by the live page"
+   ]
+  },
+  "ebd588c6d3979b6df2e87345d814262c170c6b5affa392f62abcd189252d2859": {
+   "began": "2026-03-25T04:25:07",
+   "key": "symposium_session/1.3.0/calibration/symposium-what-is-the-relationship-between-languag-2f531d8edca65a0a-2026-03-25T043524727Z.json",
+   "why": [
+    "made by the live page",
+    "longest"
+   ]
+  },
+  "bbe7274a488d4728e8a5f543305335bce60dec30fce03999c9d2e235896903e9": {
+   "began": "2026-03-25T04:38:36",
+   "key": "symposium_session/1.3.0/calibration/symposium-what-is-the-relationship-between-languag-d75256dd5e2a3ce1-2026-03-25T044456625Z.json",
+   "why": [
+    "made by the live page"
+   ]
+  },
+  "712b51fbbff4798a47ba30ef393bbcb7831a511ee01a6db5b7e0d8a128ca5c17": {
+   "began": "2026-03-26T16:12:34",
+   "key": "symposium_session/1.3.0/runtime/symposium-what-is-the-relationship-between-languag-ddaf6304e3f27e84-2026-03-26T161533823Z.json",
+   "why": [
+    "made by the live page"
+   ]
+  },
+  "14ed2f0c64cba213960b0ae21f753e26e5e85b4bff564309c1c095aae4cbcadf": {
+   "began": "2026-03-26T19:04:27",
+   "key": "symposium_session/1.3.0/runtime/symposium-what-is-the-relationship-between-languag-fee8539959daf762-2026-03-26T190710772Z.json",
+   "why": [
+    "made by the live page",
+    "auditor off"
+   ]
+  },
+  "48a44f33648a46b14c50ba7d20d2f759ad5d21e4a44ea025a2f45ed7df345ff4": {
+   "began": "2026-03-26T21:32:08",
+   "key": "symposium_session/1.3.0/calibration/symposium-debate-the-primary-purpose-of-u-s-k-12-e-b7f5c9ea792eb672-2026-03-26T213932112Z.json",
+   "why": [
+    "made by the live page"
+   ]
+  },
+  "58762af759fe20fe80cc7442675f405538c123e0ff3086002f0bbe9be4b69eb7": {
+   "began": "2026-03-26T21:40:44",
+   "key": "symposium_session/1.3.0/calibration/symposium-debate-the-primary-purpose-of-u-s-k-12-e-47901adafb8bc224-2026-03-26T215812290Z.json",
+   "why": [
+    "made by the live page"
+   ]
+  },
+  "1f8d78669d0dc8bba45bd6741ef8c3324d012f37c85bc2a27d4f06814377c456": {
+   "began": "2026-03-27T03:18:46",
+   "key": "symposium_session/1.3.0/calibration/symposium-debate-the-primary-purpose-of-u-s-k-12-e-e9d515c1ebfb8d7a-2026-03-27T040057041Z.json",
+   "why": [
+    "made by the live page",
+    "longest"
+   ]
+  },
+  "d3ac1489f835f7a709725de4767377064ad349b1fb45fbc4e49bfe4ed071c4ed": {
+   "began": "2026-03-31T22:27:46",
+   "key": "symposium_session/1.3.0/runtime/symposium-who-should-have-final-authority-over-a-l-48f03cf0ab26d545-2026-03-31T223017271Z.json",
+   "why": [
+    "auditor off"
+   ]
+  },
+  "d0987c70a7b137c14d5aad7acc29d41662066088a0c2c14d847e2a63c4974520": {
+   "began": "2026-03-31T22:30:17",
+   "key": "symposium_session/1.3.0/runtime/symposium-who-should-have-final-authority-over-a-l-8a922e974fa90c90-2026-03-31T223251715Z.json",
+   "why": [
+    "auditor off"
+   ]
+  },
+  "5b8ca6de78e8979c0f83b7a58cca4acecaada9e3cbea50de0066235821aeed7b": {
+   "began": "2026-03-31T22:32:52",
+   "key": "symposium_session/1.3.0/runtime/symposium-who-should-have-final-authority-over-a-l-a4345cf2f8a8cc59-2026-03-31T223519686Z.json",
+   "why": [
+    "auditor off"
+   ]
+  },
+  "d857d64b5669783f49a7a07790cfe509af8fb8da5438786543ac25718feeb911": {
+   "began": "2026-03-31T22:35:19",
+   "key": "symposium_session/1.3.0/runtime/symposium-who-should-have-final-authority-over-a-l-0aceefab7bebb4ac-2026-03-31T223833110Z.json",
+   "why": [
+    "auditor off"
+   ]
+  },
+  "cf7c43b0ff8a0d746a31234d2ad26e6b2b6c39eafc7c5e11fc7935944cd894e4": {
+   "began": "2026-03-31T22:38:33",
+   "key": "symposium_session/1.3.0/runtime/symposium-who-should-have-final-authority-over-a-l-95637f869b7dce6c-2026-03-31T224118936Z.json",
+   "why": [
+    "auditor off"
+   ]
+  },
+  "40514a8fc926f1ae7540478b77cec19fc2e140550684cffec3b91d8c1d748da0": {
+   "began": "2026-03-31T22:41:19",
+   "key": "symposium_session/1.3.0/runtime/symposium-who-should-have-final-authority-over-a-l-e209306c22f9feb3-2026-03-31T224358035Z.json",
+   "why": [
+    "auditor off"
+   ]
+  },
+  "e3c989500b1ba46b4b435006b1e311f913f724134cf0391e7e559ed30dd0f3f5": {
+   "began": "2026-03-31T22:43:58",
+   "key": "symposium_session/1.3.0/runtime/symposium-who-should-have-final-authority-over-a-l-24416825fdea147a-2026-03-31T224647585Z.json",
+   "why": [
+    "auditor off"
+   ]
+  },
+  "bff1b7d83718c66cde0b8aa3991b6c9ac742a5e100b6d45772537b642033cc8c": {
+   "began": "2026-03-31T22:46:47",
+   "key": "symposium_session/1.3.0/runtime/symposium-who-should-have-final-authority-over-a-l-3e54cf0ce9bc026c-2026-03-31T224931346Z.json",
+   "why": [
+    "auditor off"
+   ]
+  },
+  "95765ece55607140bcbe2fad7c5e14b452048aa72b61973a2a7747205bc42951": {
+   "began": "2026-03-31T22:49:31",
+   "key": "symposium_session/1.3.0/runtime/symposium-who-should-have-final-authority-over-a-l-0c13f33cce8c3488-2026-03-31T225243437Z.json",
+   "why": [
+    "auditor off"
+   ]
+  },
+  "23e813d9f5899b1ebec1ca4756b807fff75600c9222848358065b7d60715d123": {
+   "began": "2026-03-31T22:52:43",
+   "key": "symposium_session/1.3.0/runtime/symposium-who-should-have-final-authority-over-a-l-9079113dc33167fa-2026-03-31T225518094Z.json",
+   "why": [
+    "auditor off"
+   ]
+  },
+  "867c92a21623d064cdba91b299e65026865e5d4b9a9d6d7fa7f16b1c51c49280": {
+   "began": "2026-03-31T22:55:18",
+   "key": "symposium_session/1.3.0/runtime/symposium-who-should-have-final-authority-over-a-l-65ed32d59315de25-2026-03-31T225753415Z.json",
+   "why": [
+    "auditor off"
+   ]
+  },
+  "7f342973bfc04b9e5e787be14ff55b3299fb0ef92d7ea48bd55401c468fa9511": {
+   "began": "2026-03-31T22:57:53",
+   "key": "symposium_session/1.3.0/runtime/symposium-who-should-have-final-authority-over-a-l-89a7560c4e006111-2026-03-31T230040525Z.json",
+   "why": [
+    "auditor off"
+   ]
+  },
+  "6ebd50bc0c6b78f4f14635a27fd0dc715b09483ce9e3729fcd65a54646f7c12c": {
+   "began": "2026-03-31T23:00:40",
+   "key": "symposium_session/1.3.0/runtime/symposium-who-should-have-final-authority-over-a-l-cc8ef6150e911886-2026-03-31T230309927Z.json",
+   "why": [
+    "auditor off"
+   ]
+  },
+  "671c9049c9abaa74b82b6f69f4a2091c170baa977262313b2d9df86651b5ad6d": {
+   "began": "2026-03-31T20:11:19",
+   "key": "symposium_session/1.3.0/runtime/symposium-how-should-agentic-systems-treat-data-co-7edf0680d96c9452-2026-03-31T202406239Z.json",
+   "why": [
+    "longest"
+   ]
+  },
+  "da299f78fe0d94349e05df52a80b574b571caaab6d19e0b06e83f430a4581d14": {
+   "began": "2026-03-31T20:24:06",
+   "key": "symposium_session/1.3.0/runtime/symposium-how-should-agentic-systems-treat-data-co-d5caa6a6cd9e50ce-2026-03-31T203700145Z.json",
+   "why": [
+    "longest"
+   ]
+  },
+  "9c1b4dcc0a7cb363f9f90f8e4b66bf0e76536d6ab6550aab55721127648b20e3": {
+   "began": "2026-03-31T20:48:17",
+   "key": "symposium_session/1.3.0/runtime/symposium-how-should-agentic-systems-treat-data-co-80be09bb222283ec-2026-03-31T210117435Z.json",
+   "why": [
+    "longest"
+   ]
+  },
+  "133917c44d92958fce796994f01ee18ad14d7f5672b53627e3832ac3601fd740": {
+   "began": "2026-03-31T21:01:17",
+   "key": "symposium_session/1.3.0/runtime/symposium-how-should-agentic-systems-treat-data-co-c6890d819a66cdd0-2026-03-31T211419180Z.json",
+   "why": [
+    "longest"
+   ]
+  },
+  "e59cfdf0bb910ba89a2a39ea4b391bc54cf909eda4427553db1b0c69383a44d4": {
+   "began": "2026-12-18T15:28:51",
+   "key": "symposium_session/1.4.0/runtime/symposium-social-equity-theory-has-not-yet-been-fu-e59cfdf0bb910ba8-2026-12-18T153110092Z.json",
+   "why": [
+    "newest of format 1.4.0"
+   ]
+  }
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "records": {
+  "R01": {
+   "turns": 30,
+   "speaker_turn_11": "DeepSeek",
+   "speaker_turn_21": "DeepSeek",
+   "mistral_turns": 15,
+   "codeCommit": "b0d6e4a843dbc9f0776720e139afe20c7d0a3f4e",
+   "turnPromptHash": null,
+   "structuralGuidance": null
+  },
+  "R02": {
+   "turns": 30,
+   "speaker_turn_11": "DeepSeek",
+   "speaker_turn_21": "DeepSeek",
+   "mistral_turns": 15,
+   "codeCommit": "b0d6e4a843dbc9f0776720e139afe20c7d0a3f4e",
+   "turnPromptHash": null,
+   "structuralGuidance": null
+  },
+  "R03": {
+   "turns": 15,
+   "speaker_turn_11": "DeepSeek",
+   "speaker_turn_21": null,
+   "mistral_turns": 7,
+   "codeCommit": "b0d6e4a843dbc9f0776720e139afe20c7d0a3f4e",
+   "turnPromptHash": null,
+   "structuralGuidance": null
+  },
+  "R04": {
+   "turns": 15,
+   "speaker_turn_11": "DeepSeek",
+   "speaker_turn_21": null,
+   "mistral_turns": 7,
+   "codeCommit": "b0d6e4a843dbc9f0776720e139afe20c7d0a3f4e",
+   "turnPromptHash": null,
+   "structuralGuidance": null
+  },
+  "R05": {
+   "turns": 15,
+   "speaker_turn_11": "Llama",
+   "speaker_turn_21": null,
+   "mistral_turns": 0,
+   "codeCommit": null,
+   "turnPromptHash": null,
+   "structuralGuidance": null
+  },
+  "R06": {
+   "turns": 15,
+   "speaker_turn_11": "Gemma",
+   "speaker_turn_21": null,
+   "mistral_turns": 0,
+   "codeCommit": null,
+   "turnPromptHash": null,
+   "structuralGuidance": null
+  },
+  "R07": {
+   "turns": 15,
+   "speaker_turn_11": "Gemini",
+   "speaker_turn_21": null,
+   "mistral_turns": 0,
+   "codeCommit": "16dbf4067eccef04ce3cc4bd224f669425eea1ed",
+   "turnPromptHash": null,
+   "structuralGuidance": null
+  },
+  "R08": {
+   "turns": 15,
+   "speaker_turn_11": "GPT-OSS",
+   "speaker_turn_21": null,
+   "mistral_turns": 0,
+   "codeCommit": "dae276f9356be68f9ec11814d0c460ab08fbecfb",
+   "turnPromptHash": null,
+   "structuralGuidance": null
+  },
+  "R09": {
+   "turns": 15,
+   "speaker_turn_11": "DeepSeek",
+   "speaker_turn_21": null,
+   "mistral_turns": 0,
+   "codeCommit": "4bcffc9b7930c83fdd78ce8c54a633be65990eba",
+   "turnPromptHash": "sha256:0fe91d6a0d66a87f8b6ddfe04945f87197f861992c9529ab4ba5e684a76ca0cd",
+   "structuralGuidance": [
+    {
+     "key": "deepseek",
+     "structuralGuidance": null
+    },
+    {
+     "key": "gptmini",
+     "structuralGuidance": null
+    }
+   ]
+  }
+ },
+ "code": {
+  "b0d6e4a8": {
+   "turn_prompt_sha256": "0fe91d6a0d66a87f8b6ddfe04945f87197f861992c9529ab4ba5e684a76ca0cd",
+   "turn_prompt_bytes": 2395,
+   "reminder_at": "[10, 20, 30]",
+   "both_reminder_lines": true,
+   "mistral_line_in_orchestrator": true
+  },
+  "16dbf406": {
+   "turn_prompt_sha256": "0fe91d6a0d66a87f8b6ddfe04945f87197f861992c9529ab4ba5e684a76ca0cd",
+   "turn_prompt_bytes": 2395,
+   "reminder_at": "[10, 20, 30]",
+   "both_reminder_lines": true,
+   "mistral_line_in_orchestrator": true
+  },
+  "dae276f9": {
+   "turn_prompt_sha256": "0fe91d6a0d66a87f8b6ddfe04945f87197f861992c9529ab4ba5e684a76ca0cd",
+   "turn_prompt_bytes": 2395,
+   "reminder_at": "[10, 20, 30]",
+   "both_reminder_lines": true,
+   "mistral_line_in_orchestrator": true
+  },
+  "4bcffc9b": {
+   "turn_prompt_sha256": "0fe91d6a0d66a87f8b6ddfe04945f87197f861992c9529ab4ba5e684a76ca0cd",
+   "turn_prompt_bytes": 2395,
+   "reminder_at": "[10, 20, 30]",
+   "both_reminder_lines": true,
+   "mistral_line_in_orchestrator": true
+  }
+ },
+ "checks": [
+  {
+   "what": "165 turns in the nine records",
+   "same": true,
+   "detail": 165
+  },
+  {
+   "what": "a turn 11 in all nine and a turn 21 in two: eleven reminder turns",
+   "same": true,
+   "detail": 11
+  },
+  {
+   "what": "who spoke turn 11, R01 to R09",
+   "same": true,
+   "detail": [
+    "DeepSeek",
+    "DeepSeek",
+    "DeepSeek",
+    "DeepSeek",
+    "Llama",
+    "Gemma",
+    "Gemini",
+    "GPT-OSS",
+    "DeepSeek"
+   ]
+  },
+  {
+   "what": "who spoke turn 21 in R01 and R02",
+   "same": true,
+   "detail": [
+    "DeepSeek",
+    "DeepSeek"
+   ]
+  },
+  {
+   "what": "Mistral's turns in R01 to R04: 44, and none in R05 to R09",
+   "same": true,
+   "detail": 44
+  },
+  {
+   "what": "R09 turn 11 opens with the words the read quotes",
+   "same": true,
+   "detail": "The \"school bears the burden of proof\" fix has a counterexample: a teacher who documents t"
+  },
+  {
+   "what": "R05 and R06 name no code commit; the other seven do",
+   "same": true,
+   "detail": {
+    "R01": "b0d6e4a843dbc9f0776720e139afe20c7d0a3f4e",
+    "R02": "b0d6e4a843dbc9f0776720e139afe20c7d0a3f4e",
+    "R03": "b0d6e4a843dbc9f0776720e139afe20c7d0a3f4e",
+    "R04": "b0d6e4a843dbc9f0776720e139afe20c7d0a3f4e",
+    "R05": null,
+    "R06": null,
+    "R07": "16dbf4067eccef04ce3cc4bd224f669425eea1ed",
+    "R08": "dae276f9356be68f9ec11814d0c460ab08fbecfb",
+    "R09": "4bcffc9b7930c83fdd78ce8c54a633be65990eba"
+   }
+  },
+  {
+   "what": "only R09 carries a fingerprint of the turn prompt",
+   "same": true,
+   "detail": "sha256:0fe91d6a0d66a87f8b6ddfe04945f87197f861992c9529ab4ba5e684a76ca0cd"
+  },
+  {
+   "what": "R09's record says neither of its two models had an extra line",
+   "same": true,
+   "detail": [
+    {
+     "key": "deepseek",
+     "structuralGuidance": null
+    },
+    {
+     "key": "gptmini",
+     "structuralGuidance": null
+    }
+   ]
+  },
+  {
+   "what": "the turn prompt's text is the same at the four commits the records name",
+   "same": true,
+   "detail": [
+    "0fe91d6a0d66a87f8b6ddfe04945f87197f861992c9529ab4ba5e684a76ca0cd"
+   ]
+  },
+  {
+   "what": "its SHA-256 is the fingerprint R09 carries",
+   "same": true,
+   "detail": "sha256:0fe91d6a0d66a87f8b6ddfe04945f87197f861992c9529ab4ba5e684a76ca0cd"
+  },
+  {
+   "what": "both reminder lines are in it at all four, set for after 10, 20 and 30 turns",
+   "same": true,
+   "detail": {
+    "b0d6e4a8": "[10, 20, 30]",
+    "16dbf406": "[10, 20, 30]",
+    "dae276f9": "[10, 20, 30]",
+    "4bcffc9b": "[10, 20, 30]"
+   }
+  },
+  {
+   "what": "the extra line for Mistral is in the orchestrator at all four commits",
+   "same": true,
+   "detail": {
+    "b0d6e4a8": true,
+    "16dbf406": true,
+    "dae276f9": true,
+    "4bcffc9b": true
+   }
+  }
+ ],
+ "same": 13,
+ "not_same": 0
+}

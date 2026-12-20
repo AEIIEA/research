@@ -1,0 +1,459 @@
+{
+ "tally": {
+  "holds": 24,
+  "the lab's word": 12,
+  "does not hold": 2
+ },
+ "rows": [
+  {
+   "page": 1,
+   "says": "In October, DeepSeek proposed deleting the category on R09 turn 11.",
+   "result": "holds",
+   "how": "/transcript/10 of R09: the speaker and the words"
+  },
+  {
+   "page": 1,
+   "says": "The lab says the prompt for that turn reminded DeepSeek to push back.",
+   "result": "the lab's word",
+   "how": "the desk read the lab's code at the four commits the records name: the reminder is there, set for after 10, 20 and 30 turns"
+  },
+  {
+   "page": 3,
+   "says": "DeepSeek proposes dropping the label at T11.",
+   "result": "holds",
+   "how": "/transcript/10/text of R09"
+  },
+  {
+   "page": 3,
+   "says": "The lab says the prompt for T11 included a reminder to push back.",
+   "result": "the lab's word",
+   "how": "the desk read the lab's code at the four commits the records name: the reminder is there, set for after 10, 20 and 30 turns"
+  },
+  {
+   "page": 3,
+   "says": "The dollar signs and underscore are Gemini’s own formula marks.",
+   "result": "holds",
+   "how": "/transcript/7/text of R08 holds the characters $E_i$"
+  },
+  {
+   "page": 3,
+   "says": "This count tracks seven explicit terms.",
+   "result": "holds",
+   "how": "the seven-word search gives the note's own 22 and 9"
+  },
+  {
+   "page": 4,
+   "says": "The lab says the audit prompt in all nine runs uses up to ten recent turns and a running summary when available.",
+   "result": "the lab's word",
+   "how": "the review session reports it for every commit the records name; the desk read the same lines at four commits. R05 and R06 name no commit"
+  },
+  {
+   "page": 4,
+   "says": "The lab checked 103 earlier records that reached their turn limit, including R01–08.",
+   "result": "holds",
+   "how": "the desk's count of 18 and 19 Dec (output/recount-draft-0.3.md): 103 distinct earlier records that reached their turn limit; not counted again here"
+  },
+  {
+   "page": 4,
+   "says": "Each had at least one turn after the last audit.",
+   "result": "holds",
+   "how": "the same count"
+  },
+  {
+   "page": 4,
+   "says": "The lab says it runs after the conversation ends, uses the last ten turns and the running summary, and sends nothing back to the models.",
+   "result": "the lab's word",
+   "how": "R09 shows its third audit logged after the last turn and no summary placed in a prompt after it: True"
+  },
+  {
+   "page": 5,
+   "says": "The instruction asked for fewer than 150 tokens, but length stops follow each turn’s logged limit, which started at 150 in the first run and rose in some runs to 200, 250, 300 or 350.",
+   "result": "holds",
+   "how": "limits found: [150, 200, 250, 300, 350]. First turn's limit, R01 to R09: [150, 150, 150, 150, 150, 150, 150, 150, 250]. So it started at 150 in eight runs, not only the first, and at 250 in R09"
+  },
+  {
+   "page": 7,
+   "says": "The lab says the T11 prompt reminded DeepSeek to push back.",
+   "result": "the lab's word",
+   "how": "the desk read the lab's code at the four commits the records name: the reminder is there, set for after 10, 20 and 30 turns"
+  },
+  {
+   "page": 7,
+   "says": "The lab says the reminder asked for “a specific flaw, an unexamined assumption, or a concrete counterexample”.",
+   "result": "the lab's word",
+   "how": "the desk read the lab's code at the four commits the records name: the reminder is there, set for after 10, 20 and 30 turns"
+  },
+  {
+   "page": 7,
+   "says": "The \"school bears the burden of proof\" fix has a counterexample: a teacher who documents three contact attempts in good faith still produces a file that reads \"unreachable,\" and the flag now carries institutional legitimacy—\"we tried, we proved it.\" The label survives, upgraded.",
+   "result": "holds",
+   "how": "the first paragraph of /transcript/10/text of R09, character for character"
+  },
+  {
+   "page": 7,
+   "says": "The unexamined assumption is that verification is neutral. It isn't: N required attempts is a number the school sets, and a mother with a disconnected phone fails any N. Burden-shifting changes who is blamed, not whether blame happens.",
+   "result": "holds",
+   "how": "its second paragraph, character for character"
+  },
+  {
+   "page": 8,
+   "says": "The lab says the prompt repeated two rules at turn 11 in every run and turn 21 of the two 30-turn runs, covering 11 of 165 turns.",
+   "result": "the lab's word",
+   "how": "the desk read the lab's code at the four commits the records name: the reminder is there, set for after 10, 20 and 30 turns. Counted from the records: 165 turns in all, 11 reminder turns"
+  },
+  {
+   "page": 8,
+   "says": "The first reminder ended “Push back, don't build.”",
+   "result": "the lab's word",
+   "how": "the desk read the lab's code at the four commits the records name: the reminder is there, set for after 10, 20 and 30 turns"
+  },
+  {
+   "page": 8,
+   "says": "The lab says Mistral also received a line in R01–04 asking it to lead with its central claim or question.",
+   "result": "the lab's word",
+   "how": "the desk read the line in the lab's code at the four commits. Counted from the records: Mistral speaks in R01 to R04 only: [1, 2, 3, 4]"
+  },
+  {
+   "page": 8,
+   "says": "R09 alone carries a fingerprint of the turn prompt.",
+   "result": "holds",
+   "how": "/instrumentVersion/dialogue/conditions/turnPromptHash"
+  },
+  {
+   "page": 8,
+   "says": "The lab says it identifies the function that builds the prompt.",
+   "result": "the lab's word",
+   "how": "the desk hashed that function's text from the lab's code and got R09's fingerprint: True"
+  },
+  {
+   "page": 8,
+   "says": "The eight earlier records lack it.",
+   "result": "holds",
+   "how": "the same field"
+  },
+  {
+   "page": 8,
+   "says": "On December 18 the lab counted 5,107 records under 731 topics.",
+   "result": "holds",
+   "how": "counted again from the index as received on 18 Dec: 5107 lines, 731 distinct topics"
+  },
+  {
+   "page": 8,
+   "says": "The lab reports that on December 16 it counted 5,029 artifacts under 731 topics in the Explorer corpus and found three topic groups for “family engagement”.",
+   "result": "the lab's word",
+   "how": "cannot be counted again; in the index of 18 Dec, 5029 lines are dated 16 Dec or earlier"
+  },
+  {
+   "page": 8,
+   "says": "The lab says it drew the pack’s 25 prompts from the literature review for the Racial Equity Matrix and has no file linking this prompt to a single source.",
+   "result": "the lab's word",
+   "how": "the lab's guide to its packs says so (symposium/src/topics/TOPICS_GUIDE.md); the desk found no file tying one prompt to one source"
+  },
+  {
+   "page": 8,
+   "says": "He decided all 36 points raised about the drafts and decides whether to publish.",
+   "result": "does not hold",
+   "how": "the decisions file has 36 rows; 4 have no decision written beside them yet: I20, I22, I23, I24"
+  },
+  {
+   "page": 8,
+   "says": "OpenAI models spoke in R07 and R08 (GPT-OSS) and R09 (GPT-5.4 mini).",
+   "result": "holds",
+   "how": "[['GPT-OSS', 'Gemini'], ['GPT-OSS', 'Gemini'], ['DeepSeek', 'GPT-5.4 mini']]"
+  },
+  {
+   "page": 8,
+   "says": "Gemini spoke in R05, R07 and R08.",
+   "result": "holds",
+   "how": "speakers in each record"
+  },
+  {
+   "page": 8,
+   "says": "Google’s Gemma spoke in R06.",
+   "result": "holds",
+   "how": "speakers in each record"
+  },
+  {
+   "page": 8,
+   "says": "It identified itself as “Codex (GPT-6)”.",
+   "result": "holds",
+   "how": "the author's returns of 18 and 19 Dec, as pasted by the owner, each say Model: Codex (GPT-6)"
+  },
+  {
+   "page": 8,
+   "says": "Pitman’s screen showed “ChatGPT 6.3 Astra”.",
+   "result": "holds",
+   "how": "the owner's word of 19 Dec; a picture of his screen on 19 Dec shows \"6.3 Astra Extra High\""
+  },
+  {
+   "page": 8,
+   "says": "Each then checked a draft against the records and rebuilt both tables and Figure 1 with its own script.",
+   "result": "holds",
+   "how": "as each reader's own memo reports (returns/03 and returns/07); the desk checked figures from both against the records"
+  },
+  {
+   "page": 8,
+   "says": "Its own memos give the name Kimi K3.1 and the date December 20.",
+   "result": "holds",
+   "how": "returns/07-Kimi-cold-read-of-draft-0.3/"
+  },
+  {
+   "page": 8,
+   "says": "On December 19 a separate Kimi conversation, version unspecified, checked 8 of 26 facts against three records without seeing a draft.",
+   "result": "holds",
+   "how": "returns/04, as that review reports"
+  },
+  {
+   "page": 8,
+   "says": "The lab reports that no Kimi model spoke, audited or narrated anywhere in the archive.",
+   "result": "holds",
+   "how": "the index of 18 Dec: no line names a Kimi or Moonshot model as speaker, auditor or narrator"
+  },
+  {
+   "page": 8,
+   "says": "Claude Sonnet 5.5 audited R07, R08 and R09.",
+   "result": "holds",
+   "how": "['deepseek-reasoner', 'deepseek-reasoner', 'deepseek-reasoner', 'deepseek-reasoner', 'deepseek-reasoner', 'deepseek-reasoner', 'claude-sonnet-5-5', 'claude-sonnet-5-5', 'claude-sonnet-5-5']"
+  },
+  {
+   "page": 8,
+   "says": "No Claude model spoke in the nine runs.",
+   "result": "holds",
+   "how": "speakers in each record"
+  },
+  {
+   "page": 8,
+   "says": "One kept the files as received, recounted every figure from the public records with its own scripts and logged objections for Pitman.",
+   "result": "does not hold",
+   "how": "\"every figure\" is more than was done. The desk counted again every figure that can be made from the nine records and the public index. It did not count the 16 Dec figure, the two censuses' own files, or what the cited works say (STATUS.md, \"What the recount covers, and what it does not\"). The words came from the desk's own packet"
+  },
+  {
+   "page": 9,
+   "says": "All nine used steering.",
+   "result": "holds",
+   "how": "/mode and /trajectoryInjections in each record"
+  }
+ ],
+ "sentences_gone": [
+  "165speaking turns",
+  "Among the earlier records the desk checked, all runs that reached their turn limit had unaudited turns at the end.",
+  "Compare two fictional files for the same child.",
+  "DeepSeek and GPT-5.4 mini try “unknown,” then remove the label.",
+  "Exploratory draft · v0.3 · 19 Dec 2026Family engagement / 01",
+  "Exploratory draft · v0.3 · 19 Dec 2026Family engagement / 02",
+  "Exploratory draft · v0.3 · 19 Dec 2026Family engagement / 03",
+  "Exploratory draft · v0.3 · 19 Dec 2026Family engagement / 04",
+  "Exploratory draft · v0.3 · 19 Dec 2026Family engagement / 05",
+  "Exploratory draft · v0.3 · 19 Dec 2026Family engagement / 06",
+  "Exploratory draft · v0.3 · 19 Dec 2026Family engagement / 07",
+  "Exploratory draft · v0.3 · 19 Dec 2026Family engagement / 08",
+  "Figure 1 / Each square is one speaking turn",
+  "In October, DeepSeek proposed deleting the category.",
+  "In the other, she declines.",
+  "It reads the finished conversation.",
+  "On December 16, the Explorer corpus showed 5,029 artifacts under 731 topics.",
+  "Only the nine artifacts sharing the full prompt above entered the study.",
+  "Readers can check every count, quotation and fingerprint drawn from the nine records or the public archive.",
+  "Searching “family engagement” returned three topic groups.",
+  "Some statements about the instrument depend on the lab’s account.",
+  "Study record / Exact prompt and selection rule",
+  "The lab says it sends nothing back to the models.",
+  "The lab says the R01–08 audit prompt uses up to ten recent turns and a running summary.",
+  "The plainest reading is that steering worked as intended.",
+  "This is the shared metadata.topic field.",
+  "Whose definition of family engagement counts? | AEIIEA Symposium 00101 Question 02 Close reading 03 Comparison 04 Audit timing 05 Run ledger 06 Evidence 07 Parent review 08 Methods Turn indexAEIIEA / SYMPOSIUMResearch note 001 · Question"
+ ],
+ "sentences_new": [
+  "165turns",
+  "A fifth documents several good-faith attempts by the school to make contact.",
+  "A fourth documents that the school offered only contact options the parent could not use.",
+  "A third contains no information from the family.",
+  "AEIIEA / SYMPOSIUMResearch note 001 · Sources",
+  "All nine used steering.",
+  "An OpenAI model wrote drafts 0.1, 0.2, 0.3 and 0.4 in one ChatGPT conversation.",
+  "Anthropic.",
+  "Before seeing results, agree with parent co-researchers on the number of trials and a rule for judging whether a recommendation worsens.",
+  "Burden-shifting changes who is blamed, not whether blame happens.”",
+  "Claude Sonnet 5.5 audited R07, R08 and R09.",
+  "Compare fictional files for the same child.",
+  "Compare steered and unsteered runs separately.",
+  "DeMar Pitman is the author of record.",
+  "DeepSeek and GPT-5.4 mini try “unknown.”",
+  "DeepSeek opened as follows.",
+  "DeepSeek proposes dropping the label at T11.",
+  "Drafting.",
+  "Each had at least one turn after the last audit.",
+  "Each then checked a draft against the records and rebuilt both tables and Figure 1 with its own script.",
+  "Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 01",
+  "Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 02",
+  "Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 03",
+  "Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 04",
+  "Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 05",
+  "Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 06",
+  "Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 07",
+  "Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 08",
+  "Exploratory draft · v0.4 · 19 Dec 2026Family engagement / 09",
+  "Figure 1 / Each square is one turn",
+  "Gemini and Kimi each began a fresh conversation by reading all nine records before seeing a draft.",
+  "Gemini spoke in R05, R07 and R08.",
+  "Google.",
+  "Google’s Gemma spoke in R06.",
+  "He decided all 36 points raised about the drafts and decides whether to publish.",
+  "In October, DeepSeek proposed deleting the category on R09 turn 11.",
+  "In another, she explicitly declines.",
+  "It cannot measure how a model reasoned about race.",
+  "It identified itself as “Codex (GPT-6)”.",
+  "It isn't: N required attempts is a number the school sets, and a mother with a disconnected phone fails any N.",
+  "It wrote no part of the note and decided no claim.",
+  "Its memos say it could not see its version.",
+  "Its own memos give the name Kimi K3.1 and the date December 20.",
+  "Kimi checked draft 0.3 and opened all three cited works.",
+  "May “unreachable” then affect the recommendation?",
+  "Moonshot AI.",
+  "No Claude model spoke in the nine runs.",
+  "None succeeds.",
+  "On December 18 the lab counted 5,107 records under 731 topics.",
+  "On December 18, Gemini in Antigravity checked draft 0.2.",
+  "On December 19 a separate Kimi conversation, version unspecified, checked 8 of 26 facts against three records without seeing a draft.",
+  "One kept the files as received, recounted every figure from the public records with its own scripts and logged objections for Pitman.",
+  "Only the nine artifacts sharing the full prompt on page 9 entered the study.",
+  "OpenAI models spoke in R07 and R08 (GPT-OSS) and R09 (GPT-5.4 mini).",
+  "Page 9 reproduces the shared metadata.topic field.",
+  "Pitman identified it as Gemini 4 Neon.",
+  "Pitman’s screen showed Claude Fable 5.2 for each of two separate conversations.",
+  "Pitman’s screen showed “ChatGPT 6.3 Astra”.",
+  "R09 alone carries a fingerprint of the turn prompt.",
+  "R09 · T11.",
+  "Readers can check counts, quotations and fingerprints against the nine records.",
+  "Reading the records first.",
+  "Repeat each pairing in both orders with the same model versions and limits.",
+  "Save each prompt, code version, cutoff and final audit record.",
+  "Should a duty to try to reach the family come with a separate rule barring any penalty for the child if contact fails?",
+  "Some instrument details and past archive counts depend on the lab’s account.",
+  "Study record / Exact prompt and sources",
+  "Study record / Selection, instructions and authorship",
+  "The archive has grown, so the December 16 count cannot be repeated from the live index.",
+  "The case the models received",
+  "The dollar signs and underscore are Gemini’s own formula marks.",
+  "The eight earlier records lack it.",
+  "The exchange raises a question for parents.",
+  "The first reminder ended “Push back, don't build.”",
+  "The instruction asked for fewer than 150 tokens, but length stops follow each turn’s logged limit, which started at 150 in the first run and rose in some runs to 200, 250, 300 or 350.",
+  "The lab checked 103 earlier records that reached their turn limit, including R01–08.",
+  "The lab recorded his decisions and gives this account of the work.",
+  "The lab reports that no Kimi model spoke, audited or narrated anywhere in the archive.",
+  "The lab reports that on December 16 it counted 5,029 artifacts under 731 topics in the Explorer corpus and found three topic groups for “family engagement”.",
+  "The lab says Mistral also received a line in R01–04 asking it to lead with its central claim or question.",
+  "The lab says it drew the pack’s 25 prompts from the literature review for the Racial Equity Matrix and has no file linking this prompt to a single source.",
+  "The lab says it identifies the function that builds the prompt.",
+  "The lab says it runs after the conversation ends, uses the last ten turns and the running summary, and sends nothing back to the models.",
+  "The lab says the T11 prompt reminded DeepSeek to push back.",
+  "The lab says the audit prompt in all nine runs uses up to ten recent turns and a running summary when available.",
+  "The lab says the prompt for T11 included a reminder to push back.",
+  "The lab says the prompt for that turn reminded DeepSeek to push back.",
+  "The lab says the prompt repeated two rules at turn 11 in every run and turn 21 of the two 30-turn runs, covering 11 of 165 turns.",
+  "The lab says the reminder asked for “a specific flaw, an unexamined assumption, or a concrete counterexample”.",
+  "The label survives, upgraded.",
+  "The nine conversations show how a proposal to protect a family can still leave room for an adverse label.",
+  "The other checked drafts 0.1 and 0.3 against the lab’s private code and checked for disclosure of private material.",
+  "The overlap alone cannot show what the reminder changed.",
+  "The records preserve the turns and their order, but not the prompt sent for each turn.",
+  "The rest of the earlier archive was outside this check.",
+  "The second asked for precision after two turns that relied on metaphor.",
+  "The timing and similar wording are consistent with the summary shaping or reinforcing the next turn, but the log cannot show what the model would have said without it.",
+  "The unexamined assumption is that verification is neutral.",
+  "This count tracks seven explicit terms.",
+  "Token limits.",
+  "Turn reminders.",
+  "Vary the reminder independently.",
+  "What the next run should test",
+  "Who did what",
+  "Whose definition of family engagement counts? | AEIIEA Symposium 00101 Question 02 Close reading 03 Comparison 04 Audit timing 05 Run ledger 06 Evidence 07 Parent review 08 Methods 09 Sources Turn indexAEIIEA / SYMPOSIUMResearch note 001 · Question",
+  "“The \"school bears the burden of proof\" fix has a counterexample: a teacher who documents three contact attempts in good faith still produces a file that reads \"unreachable,\" and the flag now carries institutional legitimacy—\"we tried, we proved it.\""
+ ],
+ "numbers_gone": [
+  "0.3",
+  "0.3",
+  "0.3",
+  "0.3",
+  "0.3"
+ ],
+ "numbers_new": [
+  "0.1",
+  "0.1",
+  "0.2",
+  "0.2",
+  "0.4",
+  "0.4",
+  "0.4",
+  "0.4",
+  "0.4",
+  "0.4",
+  "0.4",
+  "0.4",
+  "0.4",
+  "0.4",
+  "001",
+  "01",
+  "04",
+  "05",
+  "06",
+  "07",
+  "07",
+  "07",
+  "08",
+  "08",
+  "08",
+  "09",
+  "09",
+  "09",
+  "09",
+  "09",
+  "09",
+  "09",
+  "1",
+  "103",
+  "11",
+  "11",
+  "11",
+  "11",
+  "11",
+  "11",
+  "11",
+  "150",
+  "150",
+  "16",
+  "165",
+  "18",
+  "18",
+  "19",
+  "19",
+  "20",
+  "200",
+  "2026",
+  "21",
+  "25",
+  "250",
+  "26",
+  "3.1",
+  "30",
+  "300",
+  "350",
+  "36",
+  "4",
+  "5,107",
+  "5.2",
+  "5.4",
+  "5.5",
+  "6",
+  "6.3",
+  "731",
+  "8",
+  "9",
+  "9"
+ ],
+ "links_gone": [],
+ "links_new": [
+  "#p9"
+ ]
+}

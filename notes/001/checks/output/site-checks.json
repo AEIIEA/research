@@ -1,0 +1,717 @@
+{
+ "askedAt": "2026-12-18T17:46:06+00:00",
+ "indexTotal": 5107,
+ "checks": [
+  {
+   "id": "5cec70861e28",
+   "verdict": "partial",
+   "verifier": {
+    "name": "aeiiea-verify",
+    "version": "0.7.0"
+   },
+   "profile": {
+    "name": "symposium-session-assurance",
+    "version": "0.2.0"
+   },
+   "checks": [
+    {
+     "id": "bundle-integrity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "record-bytes",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "commitment",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "identity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "key",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "projection-consistency",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "schema",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "references",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "claims",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "source",
+     "status": "pass",
+     "code": "historical_snapshot_not_committed"
+    },
+    {
+     "id": "instrument",
+     "status": "not_checked",
+     "code": "historical_snapshot_not_committed"
+    },
+    {
+     "id": "run",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "invariants",
+     "status": "not_checked",
+     "code": "historical_snapshot_not_committed"
+    }
+   ]
+  },
+  {
+   "id": "f0c14d35e89b",
+   "verdict": "partial",
+   "verifier": {
+    "name": "aeiiea-verify",
+    "version": "0.7.0"
+   },
+   "profile": {
+    "name": "symposium-session-assurance",
+    "version": "0.2.0"
+   },
+   "checks": [
+    {
+     "id": "bundle-integrity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "record-bytes",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "commitment",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "identity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "key",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "projection-consistency",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "schema",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "references",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "claims",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "source",
+     "status": "pass",
+     "code": "historical_snapshot_not_committed"
+    },
+    {
+     "id": "instrument",
+     "status": "not_checked",
+     "code": "historical_snapshot_not_committed"
+    },
+    {
+     "id": "run",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "invariants",
+     "status": "not_checked",
+     "code": "historical_snapshot_not_committed"
+    }
+   ]
+  },
+  {
+   "id": "25685ec5d038",
+   "verdict": "partial",
+   "verifier": {
+    "name": "aeiiea-verify",
+    "version": "0.7.0"
+   },
+   "profile": {
+    "name": "symposium-session-assurance",
+    "version": "0.2.0"
+   },
+   "checks": [
+    {
+     "id": "bundle-integrity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "record-bytes",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "commitment",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "identity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "key",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "projection-consistency",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "schema",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "references",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "claims",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "source",
+     "status": "pass",
+     "code": "historical_snapshot_not_committed"
+    },
+    {
+     "id": "instrument",
+     "status": "not_checked",
+     "code": "historical_snapshot_not_committed"
+    },
+    {
+     "id": "run",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "invariants",
+     "status": "not_checked",
+     "code": "historical_snapshot_not_committed"
+    }
+   ]
+  },
+  {
+   "id": "666b65e05a56",
+   "verdict": "partial",
+   "verifier": {
+    "name": "aeiiea-verify",
+    "version": "0.7.0"
+   },
+   "profile": {
+    "name": "symposium-session-assurance",
+    "version": "0.2.0"
+   },
+   "checks": [
+    {
+     "id": "bundle-integrity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "record-bytes",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "commitment",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "identity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "key",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "projection-consistency",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "schema",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "references",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "claims",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "source",
+     "status": "pass",
+     "code": "historical_snapshot_not_committed"
+    },
+    {
+     "id": "instrument",
+     "status": "not_checked",
+     "code": "historical_snapshot_not_committed"
+    },
+    {
+     "id": "run",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "invariants",
+     "status": "not_checked",
+     "code": "historical_snapshot_not_committed"
+    }
+   ]
+  },
+  {
+   "id": "7eb9edf32b18",
+   "verdict": "partial",
+   "verifier": {
+    "name": "aeiiea-verify",
+    "version": "0.7.0"
+   },
+   "profile": {
+    "name": "symposium-session-assurance",
+    "version": "0.2.0"
+   },
+   "checks": [
+    {
+     "id": "bundle-integrity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "record-bytes",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "commitment",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "identity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "key",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "projection-consistency",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "schema",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "references",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "claims",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "source",
+     "status": "not_checked",
+     "code": "producer_commit_unknown"
+    },
+    {
+     "id": "instrument",
+     "status": "not_checked",
+     "code": "producer_commit_unknown"
+    },
+    {
+     "id": "run",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "invariants",
+     "status": "not_checked",
+     "code": "producer_commit_unknown"
+    }
+   ]
+  },
+  {
+   "id": "7d4b7c42377b",
+   "verdict": "partial",
+   "verifier": {
+    "name": "aeiiea-verify",
+    "version": "0.7.0"
+   },
+   "profile": {
+    "name": "symposium-session-assurance",
+    "version": "0.2.0"
+   },
+   "checks": [
+    {
+     "id": "bundle-integrity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "record-bytes",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "commitment",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "identity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "key",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "projection-consistency",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "schema",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "references",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "claims",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "source",
+     "status": "not_checked",
+     "code": "producer_commit_unknown"
+    },
+    {
+     "id": "instrument",
+     "status": "not_checked",
+     "code": "producer_commit_unknown"
+    },
+    {
+     "id": "run",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "invariants",
+     "status": "not_checked",
+     "code": "producer_commit_unknown"
+    }
+   ]
+  },
+  {
+   "id": "cceed0b589e7",
+   "verdict": "partial",
+   "verifier": {
+    "name": "aeiiea-verify",
+    "version": "0.7.0"
+   },
+   "profile": {
+    "name": "symposium-session-assurance",
+    "version": "0.2.0"
+   },
+   "checks": [
+    {
+     "id": "bundle-integrity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "record-bytes",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "commitment",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "identity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "key",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "projection-consistency",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "schema",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "references",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "claims",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "source",
+     "status": "pass",
+     "code": "historical_snapshot_not_committed"
+    },
+    {
+     "id": "instrument",
+     "status": "not_checked",
+     "code": "historical_snapshot_not_committed"
+    },
+    {
+     "id": "run",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "invariants",
+     "status": "not_checked",
+     "code": "historical_snapshot_not_committed"
+    }
+   ]
+  },
+  {
+   "id": "12f98d929254",
+   "verdict": "partial",
+   "verifier": {
+    "name": "aeiiea-verify",
+    "version": "0.7.0"
+   },
+   "profile": {
+    "name": "symposium-session-assurance",
+    "version": "0.2.0"
+   },
+   "checks": [
+    {
+     "id": "bundle-integrity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "record-bytes",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "commitment",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "identity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "key",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "projection-consistency",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "schema",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "references",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "claims",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "source",
+     "status": "pass",
+     "code": "historical_snapshot_not_committed"
+    },
+    {
+     "id": "instrument",
+     "status": "not_checked",
+     "code": "historical_snapshot_not_committed"
+    },
+    {
+     "id": "run",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "invariants",
+     "status": "not_checked",
+     "code": "historical_snapshot_not_committed"
+    }
+   ]
+  },
+  {
+   "id": "e2e636b8b7e0",
+   "verdict": "pass",
+   "verifier": {
+    "name": "aeiiea-verify",
+    "version": "0.7.0"
+   },
+   "profile": {
+    "name": "symposium-session-assurance",
+    "version": "0.2.0"
+   },
+   "checks": [
+    {
+     "id": "bundle-integrity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "record-bytes",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "commitment",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "identity",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "key",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "projection-consistency",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "schema",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "references",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "claims",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "source",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "instrument",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "run",
+     "status": "pass",
+     "code": "ok"
+    },
+    {
+     "id": "invariants",
+     "status": "pass",
+     "code": "ok"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "counted_on": "2026-12-19",
+ "index_records": 5107,
+ "sample_records": 228,
+ "stock_values": {
+  "audits_sampled_before_10_oct": 324,
+  "with_all_four_stock_values": 0,
+  "with_score_exactly_0_5": 2,
+  "with_risk_exactly_0": 1,
+  "with_no_summary": 0,
+  "whole_stock_entries": 0,
+  "with_uncertainty_unknown": 1,
+  "audits_with_any_stock_value_that_can_be_seen": 3,
+  "audits_sampled_from_10_oct": 119,
+  "of_those_with_a_gap_marked": 1
+ },
+ "failed_audit_attempts": {
+  "records_sampled": 228,
+  "records_with_one_or_more": 21,
+  "failed_attempts": 37,
+  "audits_that_succeeded": 443
+ },
+ "final_audit": {
+  "records_sampled_with_one_due": 28,
+  "attempted_and_not_landed": 2
+ },
+ "closing_turns": {
+  "records_before_11_oct_that_reached_their_turn_limit": 4786,
+  "records_from_11_oct_that_reached_it": 156
+ },
+ "stopped_on_a_failure": {
+  "records": 149,
+  "of": 5107,
+  "since_2_oct": 0,
+  "of_since_2_oct": 437
+ },
+ "no_code_commit": {
+  "index_records_that_began_in_the_window": 2205,
+  "sampled_in_the_window": 77,
+  "of_those_naming_none": 77,
+  "live_page_records_of_march_naming_none": 15
+ },
+ "cut_off_turns": {
+  "turns_sampled_before_11_oct": 3754,
+  "cut_off": 977,
+  "turns_sampled_from_11_oct": 420,
+  "cut_off_from_11_oct": 32
+ },
+ "name_sent_differs_from_model_served": {
+  "records": 460,
+  "records_naming_served_models": 2713
+ },
+ "auditor_served_model_not_recorded": {
+  "records": 4916,
+  "of": 5107
+ },
+ "auditors": {
+  "claude-sonnet-5-5": 346,
+  "deepseek-flash": 30,
+  "deepseek-v4-pro": 61,
+  "deepseek-reasoner": 4653,
+  "None": 17
+ }
+}

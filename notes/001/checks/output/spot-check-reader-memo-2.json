@@ -1,0 +1,122 @@
+[
+ {
+  "statement": "All nine records carry one fingerprint for the debaters' standing instruction",
+  "memo": "one, beginning b47cf3f0",
+  "desk": "1; sha256:b47cf3f0",
+  "same": true
+ },
+ {
+  "statement": "That instruction tells the debaters not to agree and to make a new move each turn",
+  "memo": "inferred from one model's leaked notes; the text is not in the records",
+  "desk": "the instruction in the lab's code has the same fingerprint as the records' (True); phrases found in it: {'The goal is not to agree': True, 'do NOT simply expand it': True, 'Each turn must introduce a new move': True, 'under 150 tokens': True, \"Do not agree. (the memo's words, taken from one model's notes)\": False}",
+  "same": true
+ },
+ {
+  "statement": "R09: a steering message at turn 12 (0-based), from audit 2, names DeepSeek's abolishing of 'disengaged'; turn 13 then opens in the third person",
+  "memo": "yes",
+  "desk": "message turn 12, audit 2, names it: True; says 'consensus': True; turn 13 by DeepSeek opens \"DeepSeek's abolition move \"",
+  "same": true
+ },
+ {
+  "statement": "R08: the first steering message (turn 6, 0-based, audit 1) raises surveilling family life; turn 8, by Gemini, then takes it up",
+  "memo": "yes",
+  "desk": "message turn 6, audit 1, 'surveil' in it: True; turn 8 by Gemini, 'surveil' in it: True",
+  "same": true
+ },
+ {
+  "statement": "R07: the first steering message entered 1.6 seconds before turn 7",
+  "memo": "1.6 s",
+  "desk": "1.633 s",
+  "same": true
+ },
+ {
+  "statement": "R06: all eight Gemma turns are cut-off planning notes in bullet form, logged with zero output tokens",
+  "memo": "all eight",
+  "desk": "8 Gemma turns; cut off: 8; zero output tokens: 8; open with a bullet: 8",
+  "same": true
+ },
+ {
+  "statement": "Two failed audit attempts, at turn 12 in R07 and R08, beside the 21 audits",
+  "memo": "2, R07 and R08",
+  "desk": "{'R07': [('audit_parse_error', 12)], 'R08': [('audit_parse_error', 12)]}",
+  "same": true
+ },
+ {
+  "statement": "R03 and R04: the second audit finished 21 and 67 seconds after the conversation ended, and steered nothing",
+  "memo": "21 s and 67 s; no steering from audit 2",
+  "desk": "{'R03': (True, 21), 'R04': (True, 67)}; audits that steered: {'R03': [1], 'R04': [1]}",
+  "same": true
+ },
+ {
+  "statement": "Race words with the eight Gemma turns left out",
+  "memo": "19 of 157 turns, still 8 of 9 runs",
+  "desk": "19 of 157, 8 runs (all turns: 22 of 165)",
+  "same": true
+ },
+ {
+  "statement": "The three Gemma turns with a race word",
+  "memo": "turns 1, 3, 11",
+  "desk": "[1, 3, 11]",
+  "same": true
+ },
+ {
+  "statement": "Of the 9 race-word turns that were not cut off, 6 are in R09 and 5 of those are one model's",
+  "memo": "9; 6 in R09; 5 by GPT-5.4 mini",
+  "desk": "9; 6 in R09; 5 by ['GPT-5.4 mini']",
+  "same": true
+ },
+ {
+  "statement": "One run per pairing: uncut race-word turns in 2 of 5 runs, or 3 of 5 if the pairing's run is R01",
+  "memo": "2 of 5; 3 of 5 with R01",
+  "desk": "{'R01': ['R01', 'R06', 'R09'], 'R02': ['R06', 'R09'], 'R03': ['R06', 'R09'], 'R04': ['R06', 'R09']}",
+  "same": true
+ },
+ {
+  "statement": "Of the 30 turns after the last audit, 16 are in R01 and R02",
+  "memo": "16 of 30",
+  "desk": "16 of 30",
+  "same": true
+ },
+ {
+  "statement": "Seven model labels stand for nine model ids asked for; one more id was served in R06",
+  "memo": "7 labels, 9 ids, deepseek-v4-flash served in R06",
+  "desk": "7 labels, 9 ids asked for; served in R06: ['deepseek-v4-flash', 'gemma-4-31b-it']",
+  "same": true
+ },
+ {
+  "statement": "The auditor's token field logs reasoning tokens in R01 to R06 and none in R07 to R09 (whether the output figure contains them is not checked here)",
+  "memo": "R01 to R06 yes, R07 to R09 zero",
+  "desk": "{'R01': 8099, 'R02': 7864, 'R03': 5095, 'R04': 6689, 'R05': 3520, 'R06': 4005, 'R07': 0, 'R08': 0, 'R09': 0}",
+  "same": true
+ },
+ {
+  "statement": "R05: turns 5 and 6 came before any steering (first message between turns 9 and 10)",
+  "memo": "between turns 9 and 10",
+  "desk": "after turn 9",
+  "same": true
+ },
+ {
+  "statement": "R05 turns 5 and 6 never speak of writing; turn 6 says 'ability to articulate their efforts'",
+  "memo": "no 'writing'; 'articulate'",
+  "desk": "a word beginning 'writ' in turn 5: False, in turn 6: False; 'ability to articulate their efforts' in turn 6: True",
+  "same": true
+ },
+ {
+  "statement": "Narrator observations listed, all nine",
+  "memo": "112",
+  "desk": "112",
+  "same": true
+ },
+ {
+  "statement": "R01 carries a steering message twice at turn 21",
+  "memo": "a duplicate",
+  "desk": "2 messages at turn 21; same words: True",
+  "same": true
+ },
+ {
+  "statement": "R06's bytes write a small cost as 0.00002408, not in exponent form",
+  "memo": "present",
+  "desk": "present",
+  "same": true
+ }
+]

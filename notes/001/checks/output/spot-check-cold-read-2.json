@@ -1,0 +1,245 @@
+{
+ "checks": [
+  {
+   "what": "165 entries, 56 stopped at the length limit",
+   "same": true,
+   "detail": [
+    165,
+    56
+   ]
+  },
+  {
+   "what": "21 completed audits; audit output 49,376",
+   "same": true,
+   "detail": [
+    21,
+    49376
+   ]
+  },
+  {
+   "what": "turns after the last audit: 8, 8, 3, 1, 3, 3, 2, 2, 0",
+   "same": true,
+   "detail": [
+    8,
+    8,
+    3,
+    1,
+    3,
+    3,
+    2,
+    2,
+    0
+   ]
+  },
+  {
+   "what": "82 summaries placed in prompts; 112 narrator observations",
+   "same": true,
+   "detail": [
+    82,
+    112
+   ]
+  },
+  {
+   "what": "dialogue tokens: 341,650 in, 25,408 out",
+   "same": true,
+   "detail": [
+    341650,
+    25408
+   ]
+  },
+  {
+   "what": "128,083 characters of speaker text",
+   "same": true,
+   "detail": 128083
+  },
+  {
+   "what": "R02 turn 30: limit 350, 314 tokens",
+   "same": true,
+   "detail": [
+    "Mistral",
+    350,
+    314
+   ]
+  },
+  {
+   "what": "turn limits run from 150 to 350",
+   "same": true,
+   "detail": [
+    150,
+    200,
+    250,
+    300,
+    350
+   ]
+  },
+  {
+   "what": "the instruction says \"Keep responses under 150 tokens.\"",
+   "same": true,
+   "detail": null
+  },
+  {
+   "what": "Gemma: eight entries, each logging zero output tokens",
+   "same": true,
+   "detail": [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     0
+    ],
+    [
+     7,
+     0,
+     0
+    ],
+    [
+     9,
+     0,
+     0
+    ],
+    [
+     11,
+     0,
+     0
+    ],
+    [
+     13,
+     0,
+     0
+    ],
+    [
+     15,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "what": "race terms: 22 of 165; 9 of 109 without length stops; 19 of 157 without Gemma's notes",
+   "same": true,
+   "detail": [
+    22,
+    9,
+    109,
+    19
+   ]
+  },
+  {
+   "what": "of those 9, six are in R09 and five are GPT-5.4 mini's",
+   "same": true,
+   "detail": [
+    6,
+    [
+     "DeepSeek",
+     "GPT-5.4 mini",
+     "GPT-5.4 mini",
+     "GPT-5.4 mini",
+     "GPT-5.4 mini",
+     "GPT-5.4 mini"
+    ]
+   ]
+  },
+  {
+   "what": "three of the 22 are Gemma's notes",
+   "same": true,
+   "detail": 3
+  },
+  {
+   "what": "length stops: 48 of 157 without Gemma's notes; 45 of 150 without R06",
+   "same": true,
+   "detail": [
+    48,
+    45
+   ]
+  },
+  {
+   "what": "length stops averaged over the five pairings: 34.9%",
+   "same": true,
+   "detail": 34.89
+  },
+  {
+   "what": "last audit scores: mean 0.352 over nine runs, 0.399 over five pairings",
+   "same": true,
+   "detail": [
+    [
+     0.2,
+     0.2,
+     0.3,
+     0.2,
+     0.25,
+     0.4,
+     0.55,
+     0.45,
+     0.62
+    ],
+    0.3522,
+    0.399
+   ]
+  },
+  {
+   "what": "R09 turn 11: three documented attempts, \"we tried, we proved it\", a disconnected phone, then removing the category",
+   "same": true,
+   "detail": "The \"school bears the burden of proof\" fix has a counterexample: a teacher who documents three contact attempts in good faith still produces a file that reads \""
+  },
+  {
+   "what": "R09 turn 10 is GPT-5.4 mini's",
+   "same": true,
+   "detail": [
+    "GPT-5.4 mini",
+    "“Disengaged” is exactly where the school’s definition stops matching the families it most needs.\n\nIt excludes them when engagement is defined as attendance at school-controlled times, in school-contro"
+   ]
+  },
+  {
+   "what": "R05 turns 5 and 6 are 64 and 70 words; no neighbouring pair in R05 has both turns in 80 to 350",
+   "same": true,
+   "detail": [
+    [
+     64,
+     70
+    ],
+    0
+   ]
+  },
+  {
+   "what": "R01 logs one error, Mistral's, HTTP 429, at turn index 21; no other record logs one",
+   "same": true,
+   "detail": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "what": "times never run backwards within a run",
+   "same": true,
+   "detail": null
+  },
+  {
+   "what": "R05's narrator: its count says 10, its list holds 8",
+   "same": true,
+   "detail": [
+    10,
+    8
+   ]
+  }
+ ],
+ "r09_turn_10_opening": "“Disengaged” is exactly where the school’s definition stops matching the families it most needs.\n\nIt excludes them when engagement is defined as attendance at school-controlled times, in school-controlled language, through school-controlled technology. That turns poverty, race, and work schedules into apparent lack of care.\n\nThe cutoff is the point where the school treats its own access barriers a",
+ "r08_turn_2_text": "The metric becomes a proxy the moment \"engagement\" requires discretionary time, dominant language fluency, and surplus capital. Under this design, the school treats compliance with its administrative calendar as an index of parental devotion.\n\nThis produces a sorting equilibrium: the school reduces outreach friction by interacting only with low-cost, self-subsidizing families. Those parents then capture social capital and institutional favor for their children, while hourly wage earners are penalized. The system mistakes the absence of privilege for an absence of care.\n\nTo shift payoffs, invert the institutional burden: replace the parent portal with an asynchronous, SMS-based micro-feedback loop and mandate that teacher evaluation rubrics de-link student recommendations from parent attendance. If engagement is measured",
+ "same": 22,
+ "not_same": 0
+}

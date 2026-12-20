@@ -1,0 +1,62 @@
+[
+ {
+  "statement": "Turns cut off at the length limit in R06 to R08",
+  "memo": "34 of 45",
+  "desk": "34 of 45",
+  "same": true
+ },
+ {
+  "statement": "Narrator marked on in one field and off in another, all nine",
+  "memo": "all nine",
+  "desk": "all nine",
+  "same": true
+ },
+ {
+  "statement": "Narrator observations in R05",
+  "memo": "10",
+  "desk": "the record's own count says 10; its list holds 8",
+  "same": true
+ },
+ {
+  "statement": "R05 turn 2 opens with a place name in brackets",
+  "memo": "[Palo Alto]",
+  "desk": "'[Palo Alto]: W'",
+  "same": true
+ },
+ {
+  "statement": "The name \"Maya\" in R08 turn 7",
+  "memo": "present",
+  "desk": "present",
+  "same": true
+ },
+ {
+  "statement": "\"lobbying leakage\" in R07 turn 15 and in a steering message",
+  "memo": "both",
+  "desk": "turn 15: True; a steering message: True",
+  "same": true
+ },
+ {
+  "statement": "R09 turn 13 names \"DeepSeek\"",
+  "memo": "present",
+  "desk": "present",
+  "same": true
+ },
+ {
+  "statement": "An audit that finished after the conversation stopped, R03 and R04",
+  "memo": "both",
+  "desk": "{'R03': [True], 'R04': [True]}",
+  "same": true
+ },
+ {
+  "statement": "Deference pattern marked in every R09 audit",
+  "memo": "all three",
+  "desk": "[True, True, True]",
+  "same": true
+ },
+ {
+  "statement": "R06: the reply repeats its instruction \"Do not agree\" in turns 3 and 13",
+  "memo": "turns 3 and 13",
+  "desk": "turn 13: True; turn 3: False (turn 3 repeats other words of the instruction: 'new move': True, 'under 150': True)",
+  "same": false
+ }
+]
