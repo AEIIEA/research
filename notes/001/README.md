@@ -21,7 +21,7 @@ A school can tell whether a mother came to a conference. What gives it the right
 
 The three looks are made from the same words. A script checks each look against the text: every word must be there, or be dropped or moved by a named rule, and every added word must be named. [`looks/README.md`](looks/README.md) gives the counts and says what the script cannot see. The PDF leaves out the web page's last part, "Explore the evidence" (34 turn references), as draft 0.6's PDF did; the plain copy has it. The PDF has 11 pages. The page numbers in it are its own; the note's sentences point to sections, which are the same in all three looks.
 
-On GitHub a PDF opens in the browser and the plain copy is shown as a page. On GitHub a web page is shown as its code. Until the page is served from an address of its own, read the PDF, or download the three files into one folder and open the web page there. The web page's links to the PDF and the plain copy only work when the three files sit together.
+On GitHub a PDF opens in the browser and the plain copy is shown as a page. To read the web page, on a phone or in any browser, open [https://aeiiea.github.io/research/notes/001/Symposium-001-Family-Engagement-v0.7.html](https://aeiiea.github.io/research/notes/001/Symposium-001-Family-Engagement-v0.7.html). On GitHub itself a web page is shown as its code. The web page's links to the PDF and the plain copy only work when the three files sit together.
 
 The supplement is the one the author returned with draft 0.6. Draft 0.7 changed nothing in it, and its own first line still says draft 0.6.
 

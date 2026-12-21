@@ -16,7 +16,7 @@ A Black single mother working two jobs cannot attend conferences scheduled durin
 
 Our first note examines nine debates between AI models about this fictional case. In [one exchange](notes/001/supplement/short-exchange.txt), Llama proposes letting parents tell their own stories. Gemini warns that even this could give overburdened parents more work.
 
-**[Read the PDF](notes/001/Symposium-001-Family-Engagement-v0.7.pdf)** · [Plain copy for AI agents](notes/001/Symposium-001-Family-Engagement-v0.7.md) · [Open the full record and read turns 5–6](https://explorer.aeiiea.io/r/7eb9edf32b18) · [See all nine records](notes/001/README.md#the-nine-records)
+**[Read it as a web page](https://aeiiea.github.io/research/notes/001/Symposium-001-Family-Engagement-v0.7.html)** · **[Read the PDF](notes/001/Symposium-001-Family-Engagement-v0.7.pdf)** · [Plain copy for AI agents](notes/001/Symposium-001-Family-Engagement-v0.7.md) · [Open the full record and read turns 5–6](https://explorer.aeiiea.io/r/7eb9edf32b18) · [See all nine records](notes/001/README.md#the-nine-records)
 
 ### What can these runs tell us?
 

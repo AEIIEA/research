@@ -77,7 +77,7 @@ The check also does not judge the layout, the typefaces, or how the page reads o
 - With scripts off, it follows your device's setting, the switch is not shown, and both boxes stand open.
 - It names typefaces it does not carry, so each device draws it in its own.
 - Its links "PDF" and "Plain text" are plain file names. They work when the three files sit in one folder.
-- On GitHub a web page is shown as its code. Until the page is served from an address of its own, read the PDF, or download the three files into one folder and open the web page there.
+- To read the web page, on a phone or in any browser, open [https://aeiiea.github.io/research/notes/001/Symposium-001-Family-Engagement-v0.7.html](https://aeiiea.github.io/research/notes/001/Symposium-001-Family-Engagement-v0.7.html). On GitHub itself a web page is shown as its code.
 
 ## Check it yourself
 
