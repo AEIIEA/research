@@ -4,7 +4,7 @@ Each point raised against a draft, by a reader, by the session that read the lab
 
 Made by a script from the table the desk keeps; nothing here was typed for publication. The export leaves out four kinds of thing: the name of a file or branch inside the lab; three figures from a private log, on the author's decision recorded at I03; the name of a person and of an organisation outside the lab; and the author's spoken words where a row quoted them. The script that makes this page is not published, because it has to name the things it leaves out.
 
-56 points. 47 were decided by DeMar Pitman. 9 are corrections the desk made to its own pages after the review session read this edition and the note's drafting model reviewed it.
+57 points. 47 were decided by DeMar Pitman. 10 are corrections the desk made to its own pages after the review session read this edition and the note's drafting model reviewed it.
 
 ## I01 · draft 0.1 · 1 and 4, Figure 1 discussion
 
@@ -803,3 +803,16 @@ Made by a script from the table the desk keeps; nothing here was typed for publi
 **What was found:** None holds the edition. One model wrote every draft. "Or teacher" is new, and should say "outside the lab" if the author has been either. The prompt says the conferences are "scheduled during work hours". The lab has a tool for people and a route for agents, and none known for "models" apart from those.
 
 **Not the author's decision:** Corrected by the desk at the source, and the edition made again. The front page's words came from the release review's proposal, which the desk had put in.
+
+## I57 · the public edition · The checks page
+
+**The edition said, or did:** The page says of the desk's scripts that "none of them uses the author's tables or code". It gives step 5 as a command to run, with no word on how it ends.
+
+**Raised by:** The author's model: Codex (GPT-6), as it reports, in the conversation that drafted the note; an internal review of the desk's folder, 2026-12-21.
+**That reader's own position:** Drafted the note and wrote the release review (I55). Not a cold reader
+
+**What was found:** Step 5 ends with exit status 1 on the saved files, because it finds again the draft 0.2 sentence that did not hold as written (I09). The script in step 6 reads the author's table runs.csv. The script that compares PDFs needs Poppler, which the page does not name.
+
+**Checked against it:** The desk ran the page's steps from an empty folder on 21 Dec. Steps 1, 2, 3 and 6 ended with 0 and step 5 with 1; its report says 13 of 16 statements hold, 1 does not hold as written and 2 could not be checked. The supplement's own check passed, offline and against the archive. The review session's fourth read had not run the commands on this page.
+
+**Not the author's decision:** Corrected by the desk at the source, and the edition made again. All three are facts about the desk's own page. The note's web page, PDF and supplement are unchanged, and so are their fingerprints.

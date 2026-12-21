@@ -297,3 +297,17 @@ Made by a script from the log the desk keeps. Readings that were planned and nev
 **What it could open and do:** As it reports: read only; draft 0.6 compared with draft 0.5 in words and in pictures of all nine pages; the split of the 103 records counted again from the desk's saved figures and its own copy of the index; the front page read sentence by sentence against the code and the records; the supplement's check run on its own copies of the nine records; two counts on the Symposium page made again exactly; the wide scan of all 103 files
 
 **What it did not do:** As it reports: the release review (then called the outside review) beyond its opening and three parts; the commands on the checks page not run; the supplement's check not run in its fetching mode; the 79 files that had not changed
+
+## 2026-12-21 · An internal review of the desk's folder, at the owner's request, with a section on the note and its public edition
+
+**Who:** The author's model: Codex (GPT-6), as it reports. OpenAI
+
+**Before this, it had seen:** Drafted every draft of the note and wrote the release review, in the same conversation
+
+**Its family in the records:** The author's model. Not a cold reader, and it says so
+
+**Given:** As it reports: the desk's files at two points on 20 and 21 Dec; nine saved records of the note; the saved index
+
+**What it could open and do:** As it reports: read only; the export run in its checking mode; the note's and the supplement's lists of fingerprints checked; the nine records matched by size and SHA-256; the desk's recount replayed from saved files
+
+**What it did not do:** As it reports: the public repository could not be opened; no live website checks made again; the 5,107 records not fetched again

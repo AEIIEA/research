@@ -1,6 +1,6 @@
 # Note 001: the checks
 
-The scripts that counted the note's figures again, and what each found. They are the desk's own; none of them uses the author's tables or code. Python 3, nothing to install. Run each with `-I`, which stops Python from loading code out of the folder it is run in.
+The scripts that counted the note's figures again, and what each found. They are the desk's own, and none of them uses the author's code. One of them, in step 6, reads one of the author's tables, `runs.csv` in the supplement, and its output says so. Python 3, nothing to install. Run each with `-I`, which stops Python from loading code out of the folder it is run in.
 
 `output/` holds what each script wrote when the desk ran it, on 18 and 19 December 2026.
 
@@ -52,6 +52,8 @@ cp output/instrument-facts.json output/gap-exceptions.json WORK/out/
 python3 -I recount_draft_02.py WORK/rec WORK/out
 ```
 
+This step replays history, and it ends with exit status 1. That is expected. It finds again the one sentence in draft 0.2 that did not hold as written: "Every conversation under that policy ended with unaudited turns." Its report should say that 13 of 16 statements hold, 1 does not hold as written, and 2 could not be checked from public records. The objection and what was done about it are in [I09 of the decision log](../decisions.md); the published text was changed. Any other failure in this step is a real one.
+
 **Step 6.** Split the 103 earlier records on page 4 by whether any audit ran. This also reads the two files from step 4, and the note's supplement.
 
 ```bash
@@ -87,7 +89,7 @@ These scripts need a file this edition does not carry. They are published so tha
 | `recount_draft_03.py` | Checked each statement draft 0.3 added | Draft 0.3 |
 | `recount_draft_04.py` | Checked each statement draft 0.4 added, and listed every sentence, number and link that left or came in | Drafts 0.3 and 0.4; the index as it stood on 18 December; the desk's table of decisions; the lab's code |
 | `recount_draft_05.py` | Checked the three phrases draft 0.5 changed | Draft 0.4; the desk's table of decisions |
-| `recount_draft_06.py` | Compared draft 0.6 with draft 0.5, in the web page, the PDF and the supplement, and checked the two sentences it changed | Draft 0.5 and its supplement |
+| `recount_draft_06.py` | Compared draft 0.6 with draft 0.5, in the web page, the PDF and the supplement, and checked the two sentences it changed | Draft 0.5 and its supplement. It also needs two programs from Poppler, `pdftotext` and `pdfinfo` |
 | `compare_drafts.py` | Made the three `draft-…-to-….diff.txt` lists in `output/` | The earlier draft of each pair |
 | `facts_for_revision_03.py`, `spot_check_reader_memo_2.py` | Checked the standing instruction's words and fingerprint | The lab's file that holds the instruction. Its text is published as `../supplement/debate-instruction.txt`, and its SHA-256 is the one each record carries |
 | `spot_check_review_read.py` | Checked the reminder at turns 11 and 21, and the extra line for one model | Copies of two of the lab's code files |

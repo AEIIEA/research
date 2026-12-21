@@ -62,7 +62,7 @@ Draft 0.6 changed two sentences of draft 0.5, and nothing else.
 - [`changes/`](changes/): the author's own lists of what changed in drafts 0.3, 0.4, 0.5 and 0.6, with the old words beside the new.
 - [`instructions-to-the-author/`](instructions-to-the-author/): what the author's model was given for each of those four revisions. Each set says what to change and why, and gives the facts the model was allowed to use, with where to check each one.
 - [`readers/`](readers/): the reviews by the two cold readers, as they came back. One change was made for this edition: in one review, two ids that the reader's own tool put in its file paths are shown as `<id>`.
-- [`decisions.md`](decisions.md): all 56 objections, who raised each, what was found when it was checked, and what was decided. Most are against the drafts and were decided by the author; the last few are about this edition, and some of those are corrections the desk made to its own pages.
+- [`decisions.md`](decisions.md): all 57 objections, who raised each, what was found when it was checked, and what was decided. Most are against the drafts and were decided by the author; the last few are about this edition, and some of those are corrections the desk made to its own pages.
 - [`readers.md`](readers.md): who read what, what each was given, and where a reader shares a maker with a model in the records.
 
 ## What was checked, in short
