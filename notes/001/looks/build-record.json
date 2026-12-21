@@ -1,0 +1,96 @@
+{
+  "what_this_is": "The record of the one build of this note's three looks that the edition carries. Written by make_final_looks.py; not edited by hand.",
+  "status": "final",
+  "note": "001",
+  "edition": 1,
+  "draft": "0.7",
+  "built_utc": "2026-12-21T19:38:05Z",
+  "edition_names": {
+    "web_page": "Symposium-001-Family-Engagement-v0.7.html",
+    "pdf": "Symposium-001-Family-Engagement-v0.7.pdf",
+    "plain_copy": "Symposium-001-Family-Engagement-v0.7.md"
+  },
+  "looks_sha256": {
+    "web_page": "86becfbc642e9f1d16de776c77cdd7c50c6ca8609f08ccbc546cad6d06d68e0b",
+    "pdf": "4dcaf77bd8e942eea543bb57f06f19a72799570a1b11ec47f8034d28f865c621",
+    "plain_copy": "f0145d1f042995051600845b0bbd4358b0a0fac17e30b031cd4762926ac14b06"
+  },
+  "pdf_pages": 11,
+  "source_name": "Symposium-001-Family-Engagement-v0.7.source.html",
+  "source_sha256": "27e27bd26151fe908c44d5e60bc53c4701be6ffc2512d4947a87c9eb5469ba38",
+  "earlier_draft": "0.6",
+  "earlier_draft_web_page_sha256": "4cf1b22e84b0a7a55fb41cd59c8f4fbbcef9f069b452204a48ac16b0ab2013b1",
+  "changes_sha256": "edf308e79f933ab8ec99bc06a4c69b7ee3ce303a54fd0debb208e34be30efc2f",
+  "additions_sha256": "6f573e5fadae49486b159c56072b0965927845bcd9fc4d99991dc750f5818a1b",
+  "kit_sha256": {
+    "build_looks.py": "611bfe90bd77e237adac02bb66b0ef8b071933e814e0cbfda00c2dab7c4121cc",
+    "compare_words.py": "b6ff45264ca4932491ea7293f3adafb25995d4cb87c6a6e3c25af8cae80da6e9",
+    "check_contrast.py": "ebfa7b219dfa284fcc0f358e2803b8389f54a5b90fce584908732b04f4c7d2b0",
+    "make_draft_0_7.py": "3f18cdcffd670bbea876509e377e2e9f831f3165a482bcaf40dd736855760104",
+    "make_pdf.js": "239df89d0725aba97dd1e031fa6ed8e8b20bfdb022f473e0ecdbbec42f0962a6",
+    "palette.json": "f3c29b88b34b1128e3ca91e0ba77f8fda1e5cbb7ef1f370ca24298956e5c090c"
+  },
+  "supplement_used_for_figure_1": {
+    "name": "Symposium-001-Research-Materials-v0.6.zip",
+    "sha256": "fd903cc000b6587749209aeaf064c07973ecda5b90245280dc24d88c8fe8e37b"
+  },
+  "records_list_sha256": "721c0cfd1c33c29fe7401bfd9d41dd7b4638643ffcd49cb6baaafbb98a6eb895",
+  "figure_1": "the drawing agrees with the supplement's runs.csv for all 9 runs",
+  "word_check": [
+    {
+      "look": "The PDF",
+      "file": "note.traditional.pdf",
+      "words_in_source": 5345,
+      "words_in_look": 5378,
+      "added_by_rule": 176,
+      "dropped_by_rule": 143,
+      "moved_by_rule": 224,
+      "unexplained": 0
+    },
+    {
+      "look": "The page the PDF is printed from",
+      "file": "note.traditional.html",
+      "words_in_source": 5345,
+      "words_in_look": 5359,
+      "added_by_rule": 157,
+      "dropped_by_rule": 143,
+      "moved_by_rule": 224,
+      "unexplained": 0
+    },
+    {
+      "look": "The plain copy",
+      "file": "note.md",
+      "words_in_source": 6563,
+      "words_in_look": 7060,
+      "added_by_rule": 689,
+      "dropped_by_rule": 192,
+      "moved_by_rule": 790,
+      "unexplained": 0
+    },
+    {
+      "look": "The web page",
+      "file": "note.web.html",
+      "words_in_source": 5345,
+      "words_in_look": 5476,
+      "added_by_rule": 131,
+      "dropped_by_rule": 0,
+      "moved_by_rule": 0,
+      "unexplained": 0
+    }
+  ],
+  "self_test": {
+    "altered_copies_that_failed": 13,
+    "result": "**Self-test result: the check passes the looks as built and fails every altered copy.**"
+  },
+  "contrast": "46 pairs, 0 under their floor; 0 colours not from the palette. PASSED",
+  "made_with": {
+    "python": "3.13.18",
+    "node": "v22.23.5",
+    "playwright": "1.63.0",
+    "pdftotext": "pdftotext version 24.02.0"
+  },
+  "limits": [
+    "The word check compares words, not punctuation or spacing. The web page is also compared byte for byte with the source once its marked added blocks are taken out.",
+    "A new build gives the same words and a PDF with a different fingerprint, because the printing program writes the time into the file."
+  ]
+}

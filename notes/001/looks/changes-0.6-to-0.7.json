@@ -1,0 +1,102 @@
+{
+  "_what_this_is": "Every change that turns the note's web page of draft 0.6 into the source of draft 0.7. Each is a piece of the page's own text, found exactly the stated number of times and replaced. The script make_draft_0_7.py applies them and stops if a count is wrong. Nothing else in the page changes.",
+  "_whose_words": "Changes 1 to 9, 11 and 12 are the author's words, from the author's four answers of 21 December 2026 (the nine answers; answers A, B and C; answers D, E and F; answer G, one sentence), which are published as pasted beside the note's other change lists. Change 12 was first the sentence given in answer E. The lab's review session found its last part incomplete, and the author replaced it in answer G before anything was published. Change 10 is the desk's: it brings the version line into step with the text. The author said keep (answer D; row I69 of the decision log).",
+  "changes": [
+    {
+      "n": 1,
+      "from": "answer C; point 7 of the nine answers",
+      "what": "The small line above the title becomes a sentence.",
+      "count": 1,
+      "old": "Prompt source per the lab &nbsp; / &nbsp; Racial Equity Matrix &nbsp; / &nbsp; Prompt 8 of 25</div>",
+      "new": "The lab identifies the prompt as item 8 of 25 in the Racial Equity Matrix’s Institutional Gatekeeping pack.</div>"
+    },
+    {
+      "n": 2,
+      "from": "answer B",
+      "what": "A page number becomes a section number.",
+      "count": 1,
+      "old": "See Figure 1 on page 4.",
+      "new": "See Figure 1 in section 4."
+    },
+    {
+      "n": 3,
+      "from": "answer B",
+      "what": "A page number becomes a section number.",
+      "count": 1,
+      "old": "Page 9 reproduces the shared <code>metadata.topic</code> field.",
+      "new": "Section 9 reproduces the shared <code>metadata.topic</code> field."
+    },
+    {
+      "n": 4,
+      "from": "answer B",
+      "what": "A page number becomes a section number.",
+      "count": 1,
+      "old": "Only the nine artifacts sharing the full prompt on page 9 entered the study.",
+      "new": "Only the nine artifacts sharing the full prompt in section 9 entered the study."
+    },
+    {
+      "n": 5,
+      "from": "answer A; point 5 of the nine answers",
+      "what": "A caption for the four figures at the head of the note, as Table 1.",
+      "count": 1,
+      "old": "</p>\n<div class=\"stats\">",
+      "new": "</p>\n<div class=\"cap\">Table 1. Counts of matching dialogues, turns, model pairings and completed audits.</div>\n<div class=\"stats\">"
+    },
+    {
+      "n": 6,
+      "from": "answer A; point 5 of the nine answers",
+      "what": "A caption for the table of nine runs, as Table 2.",
+      "count": 1,
+      "old": "</p>\n<div class=\"scroller\"><table class=\"tight ledger\">",
+      "new": "</p>\n<div class=\"cap\">Table 2. What the speakers proposed or challenged in selected turns before or after steering began.</div>\n<div class=\"scroller\"><table class=\"tight ledger\">"
+    },
+    {
+      "n": 7,
+      "from": "answer A; point 5 of the nine answers",
+      "what": "The printed Table 1 becomes Table 3, and the author's caption replaces its title.",
+      "count": 1,
+      "old": "<div class=\"cap\">Table 1 &nbsp; / &nbsp; Token fields and length stops</div>",
+      "new": "<div class=\"cap\">Table 3. Start times, turns, length stops, logged token counts, signals and summary injections by run.</div>"
+    },
+    {
+      "n": 8,
+      "from": "answer A; point 5 of the nine answers",
+      "what": "The printed Table 2 becomes Table 4, and the author's caption replaces its title.",
+      "count": 1,
+      "old": "<div class=\"cap rule\">Table 2 &nbsp; / &nbsp; 21 completed machine audits in chronological order</div>",
+      "new": "<div class=\"cap rule\">Table 4. Each run’s auditor, convergence readings in time order, claim flags and turn token limits.</div>"
+    },
+    {
+      "n": 9,
+      "from": "answer A; point 5 of the nine answers",
+      "what": "A caption for the table of fingerprints, as Table 5.",
+      "count": 1,
+      "old": "The companion tables preserve the full SHA-256 digests.</p>\n<div class=\"scroller\"><table class=\"tight\">",
+      "new": "The companion tables preserve the full SHA-256 digests.</p>\n<div class=\"cap\">Table 5. Each run’s SHA-256 prefix, producer commit, Readout verdict and evidence bundle.</div>\n<div class=\"scroller\"><table class=\"tight\">"
+    },
+    {
+      "n": 10,
+      "from": "the desk; kept by the author in answer D (row I69)",
+      "what": "The version line at the foot of each of the nine pages: the text is draft 0.7, of 21 December.",
+      "count": 9,
+      "old": "Exploratory draft &nbsp; · &nbsp; v0.6 &nbsp; · &nbsp; 19 Dec 2026",
+      "new": "Exploratory draft &nbsp; · &nbsp; v0.7 &nbsp; · &nbsp; 21 Dec 2026"
+    },
+    {
+      "n": 11,
+      "from": "answer E",
+      "what": "Who did what: the drafting sentence now covers draft 0.7's new words.",
+      "count": 1,
+      "old": "An OpenAI model wrote every draft, 0.1 to 0.6, in one ChatGPT conversation.",
+      "new": "In one ChatGPT conversation, an OpenAI model wrote drafts 0.1 through 0.6 and supplied the labels, captions, foot line and line under section 1 for draft 0.7."
+    },
+    {
+      "n": 12,
+      "from": "answer G, which replaces the sentence given in answer E",
+      "what": "Who did what: the sentence on the research desk's part now covers draft 0.7.",
+      "count": 1,
+      "old": "It wrote no part of the note and decided no claim.",
+      "new": "For draft 0.7, it built all three layouts by script, proposed the adopted wording of three section references and three headings, and added the plain copy’s opening block and the other layout text and numbering listed with the note. It decided no claim."
+    }
+  ]
+}

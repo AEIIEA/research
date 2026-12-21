@@ -1,0 +1,1 @@
+For draft 0.7, it built all three layouts by script, proposed the adopted wording of three section references and three headings, and added the plain copy’s opening block and the other layout text and numbering listed with the note. It decided no claim.

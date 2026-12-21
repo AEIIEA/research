@@ -300,14 +300,72 @@ Made by a script from the log the desk keeps. Readings that were planned and nev
 
 ## 2026-12-21 · An internal review of the desk's folder, at the owner's request, with a section on the note and its public edition
 
-**Who:** The author's model: Codex (GPT-6), as it reports. OpenAI
+**Who:** The author's model: Codex (GPT-6), as it reports; the conversation the row of the release review calls ChatGPT. Its report says the app's exact label was unavailable. OpenAI
 
 **Before this, it had seen:** Drafted every draft of the note and wrote the release review, in the same conversation
 
-**Its family in the records:** The author's model. Not a cold reader, and it says so
+**Its family in the records:** The author's model. Not a cold reader, and it says so. Same family as two speakers: GPT-OSS in R07 and R08, GPT-5.4 mini in R09
 
 **Given:** As it reports: the desk's files at two points on 20 and 21 Dec; nine saved records of the note; the saved index
 
 **What it could open and do:** As it reports: read only; the export run in its checking mode; the note's and the supplement's lists of fingerprints checked; the nine records matched by size and SHA-256; the desk's recount replayed from saved files
 
-**What it did not do:** As it reports: the public repository could not be opened; no live website checks made again; the 5,107 records not fetched again
+**What it did not do:** As it reports: the public repository could not be opened; no live website checks made again; the 5,107 records not fetched again; the outside timestamps not checked
+
+## 2026-12-21 · The fifth read of the public edition: the five files changed on 21 Dec, and the checks page run from an empty folder
+
+**Who:** The lab's review session (Claude). Anthropic
+
+**Before this, it had seen:** Had read drafts 0.1 and 0.3, the package, and the edition four times
+
+**Its family in the records:** Same family as the auditor in R07 to R09 and as the desk
+
+**Given:** The edition as made on 21 Dec: 103 files, 8 of them changed since its fourth read
+
+**What it could open and do:** As it reports: read only; steps 1, 3, 4, 5 and 6 of the checks page run as written from an empty folder, and step 2 with its own saved copy of the index in place of the first request; the five files read against the scripts; the author's model's review opened and read, not run; the public repository compared with the export, file for file
+
+**What it did not do:** As it reports: step 2 as written, because the archive's robots file closes its first address to automatic fetchers; step 4's rebuild from the archive; the three commands after step 1; the public repository's history and settings; the 95 files that had not changed
+
+## 2026-12-21 · Author's words for the new layout, to draft 0.7
+
+**Who:** Codex (GPT-6), as its answers say. OpenAI
+
+**Before this, it had seen:** Wrote drafts 0.1 to 0.6 in the same conversation
+
+**Its family in the records:** Same family as two speakers: GPT-OSS in R07 and R08, GPT-5.4 mini in R09
+
+**Given:** The four messages. With the first, three of the desk's sample files: a four-page sample of the traditional PDF, a picture of the top of the phone page, and a sample of the plain copy. With the third, the whole note in the traditional layout, marked as a mock-up, and the list of added words
+
+**Fingerprint of what it was given:** 01-the-nine-points.md 8fc6ee6f7036fcea332b454bd4e65498dfca61b6f844cae7d92afb309dd83cd8; 02-points-A-B-C.txt cde6e3b1ee6d23211991c0b46d3d36d8269682207d6351509aefbd7ebc877afe; 03-points-D-E-F.txt 0b20fc1a91061ff42bdc3aa17c25d8f1e60f086384246486391bab965c2978e7; 04-one-sentence.txt 6b7a459c2a3cb7e12978a03284778037f5b43c553017f9a9f2361b25b44c2f2f
+
+**What it could open and do:** As it reports: it answered in the chat, as text. It made no web page and no PDF
+
+**What it did not do:** It wrote no new draft file: the desk's script made draft 0.7's source from draft 0.6's web page and its answers. Its answers do not say what it opened. Its four answers were 439, 72, 108 and 43 words
+
+## 2026-12-21 · The sixth read of the public edition: draft 0.7 in three looks, the scripts that made and check them, and the desk's changed pages
+
+**Who:** The lab's review session (Claude). Anthropic
+
+**Before this, it had seen:** Had read drafts 0.1 and 0.3, the package, and the edition five times
+
+**Its family in the records:** Same family as the auditor in R07 to R09, as the desk, and as the helper sessions that wrote the scripts it read
+
+**Given:** The edition as made on 21 Dec from draft 0.7: 128 files, 27 of them new and 9 changed since its fifth read
+
+**What it could open and do:** As it reports: read only; all 36 new or changed files read, the two large scripts line by line; the looks check and the rebuild command run from an empty folder; 24 altered copies of its own tried against the word check; the edition's looks tested with its own script for each kind of fault the check cannot see; the web page opened in Chromium at phone width with the network closed
+
+**What it did not do:** As it reports: no real phone, Safari, Firefox or screen reader; seven of the PDF's 11 pages tested by program and not looked at; the word check's self-test and the contrast check not run again; the 92 files that had not changed; the public repository
+
+## 2026-12-21 · The seventh read of the public edition: the second build of the three looks, the corrected pages and the opening page
+
+**Who:** The lab's review session (Claude). Anthropic
+
+**Before this, it had seen:** Had read drafts 0.1 and 0.3, the package, and the edition six times
+
+**Its family in the records:** Same family as the auditor in R07 to R09, as the desk, and as the helper sessions that wrote the scripts
+
+**Given:** The edition as made on 21 Dec with the second build: 132 files, 4 of them new and 21 changed since its sixth read
+
+**What it could open and do:** As it reports: read only, in scratch copies; each look compared with the build it had read; the PDF compared page by page as drawn, and its tags read with two tools; its own tests for the five kinds of fault the word check cannot see; the looks check and the undo run from a clean copy; the web page and the opening page opened in a browser at phone width with the network closed; go-live tried in a scratch copy with the three values set
+
+**What it did not do:** As it reports: no real phone, Safari, Firefox or screen reader; the tags not tested against a standard; the word check's self-test and the contrast check not run again; the 107 files that had not changed; the public repository; the served pages, which do not exist yet

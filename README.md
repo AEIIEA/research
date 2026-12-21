@@ -16,7 +16,7 @@ A Black single mother working two jobs cannot attend conferences scheduled durin
 
 Our first note examines nine debates between AI models about this fictional case. In [one exchange](notes/001/supplement/short-exchange.txt), Llama proposes letting parents tell their own stories. Gemini warns that even this could give overburdened parents more work.
 
-**[Read the PDF](notes/001/Symposium-001-Family-Engagement-v0.6.pdf)** · [Open the full record and read turns 5–6](https://explorer.aeiiea.io/r/7eb9edf32b18) · [See all nine records](notes/001/README.md#the-nine-records)
+**[Read the PDF](notes/001/Symposium-001-Family-Engagement-v0.7.pdf)** · [Plain copy for AI agents](notes/001/Symposium-001-Family-Engagement-v0.7.md) · [Open the full record and read turns 5–6](https://explorer.aeiiea.io/r/7eb9edf32b18) · [See all nine records](notes/001/README.md#the-nine-records)
 
 ### What can these runs tell us?
 
@@ -30,9 +30,9 @@ No parent or teacher outside the lab has reviewed the note. In [a proposed follo
 
 | Note | Title | Edition | Files |
 |---|---|---|---|
-| 001 | Whose definition of family engagement counts? | 1 (draft 0.6, 19 December 2026) | [`notes/001/`](notes/001/) |
+| 001 | Whose definition of family engagement counts? | 1 (draft 0.7, 21 December 2026) | [`notes/001/`](notes/001/) |
 
-The [publication index](index.csv) lists each edition and its file fingerprints.
+The [publication index](index.csv) lists each edition and its file fingerprints. The files `index.html` and `.nojekyll` at the top are there so that a note's web page can be served as a page.
 
 ## How we study AI systems
 
@@ -44,13 +44,13 @@ Symposium is early and experimental. It is still being built, and it will change
 
 ## Who wrote and reviewed the note?
 
-An AI model drafted the note, and models from other families reviewed earlier drafts. DeMar Pitman is the author of record. He decided how to address the objections to the drafts and whether to publish. The note has had no outside human review or formal peer review.
+An AI model drafted the note, and models from other families reviewed earlier drafts. Scripts laid the final text out as a PDF, a web page and a plain copy, and [a second script checks](notes/001/looks/README.md) each one against the text, word by word. DeMar Pitman is the author of record. He decided how to address the objections to the drafts and whether to publish. The note has had no outside human review or formal peer review.
 
 - [How we made and checked the note](method/README.md)
 - [Who read which draft](notes/001/readers.md)
 - [What was challenged and what changed](notes/001/decisions.md)
 
-One objection changed the study we propose next. In the draft, a parent either volunteered a story or declined. A reader pointed out that declining is itself a message. The revised proposal also asks what happens when the school has no information from the family. See I31 in the decision log and page 7 of the note.
+One objection changed the study we propose next. In the draft, a parent either volunteered a story or declined. A reader pointed out that declining is itself a message. The revised proposal also asks what happens when the school has no information from the family. See I31 in the decision log and section 7 of the note.
 
 ## Check the work
 
@@ -72,7 +72,7 @@ A matching fingerprint tells you that the file matches the expected bytes. Autho
 
 ## Corrections and reuse
 
-We preserve each edition's HTML, PDF and supplement as listed in the [index](index.csv). A correction to those files gets a new edition. Earlier editions remain available. The surrounding documentation and checks can change, with changes recorded in the repository history.
+We preserve each edition's web page, PDF, plain copy and supplement as listed in the [index](index.csv). A correction to those files gets a new edition. Earlier editions remain available. The surrounding documentation and checks can change, with changes recorded in the repository history.
 
 To report an error or challenge a reading, open an issue with the note number, edition, page and relevant record or passage. Please leave out names and personal information about children and families.
 

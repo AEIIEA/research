@@ -1,0 +1,56 @@
+From DeMar, for the author of Symposium Research Note 001: the same chat.
+Thank you for the nine answers. The research desk has saved them as
+received. Points 1, 2, 3, 4, 6, 8 and 9 are taken as you wrote them.
+
+Three things are left. This message replaces my earlier one about
+"points 10, 11 and 12". If you have already answered that one, say "as
+answered" wherever your answer stands.
+
+A. TABLE NUMBERS. You numbered five tables, 1 to 5. Draft 0.6 already
+   prints two labels on page 5: "Table 1 / Token fields and length
+   stops" and "Table 2 / 21 completed machine audits in chronological
+   order". Under your numbering those become Table 3 and Table 4. No
+   sentence of the note refers to a table by number. Choose one.
+   (a) All five are numbered 1 to 5 in all three looks. The two printed
+       labels on page 5 change to "Table 3" and "Table 4". For each of
+       those two, say whether your new caption replaces the printed
+       title or follows it.
+   (b) The two on page 5 keep "Table 1", "Table 2" and their printed
+       titles. Your captions 3 and 4 are not used. Your captions 1, 2
+       and 5 are printed with no number.
+   The desk advises (a).
+
+B. THREE SENTENCES NAME A PAGE. The traditional PDF runs to 11 pages,
+   not 9, so these are wrong there. They stay right on the web page.
+     Page 1: "See Figure 1 on page 4."
+     Page 8: "Page 9 reproduces the shared metadata.topic field."
+     Page 8: "Only the nine artifacts sharing the full prompt on page 9
+     entered the study."
+   Choose one.
+   (a) Name the section, which is true in all three looks. The desk's
+       suggestion, for you to keep or reword:
+         "See Figure 1 in section 4."
+         "Section 9 reproduces the shared metadata.topic field."
+         "Only the nine artifacts sharing the full prompt in section 9
+         entered the study."
+   (b) Leave them, and the PDF carries one line saying its page numbers
+       differ from the web page's.
+   The desk advises (a). These are the only sentences of the note that
+   may change in this pass.
+
+C. THE LINE UNDER SECTION 1. You made it a sentence: "Education equity /
+   The lab identifies the prompt as item 8 of 25 in the Racial Equity
+   Matrix's Institutional Gatekeeping pack." Draft 0.6's web page prints
+   the short form: "Education equity / Prompt source per the lab / Racial
+   Equity Matrix / Prompt 8 of 25". Should the web page take your
+   sentence too, so the three looks say the same words? The desk advises
+   yes.
+
+Two facts for you. From your point 9, the desk will add each run's last
+audit boundary and its "After / all" pair to Figure 1's table in the
+plain copy. And the colours are changing to the lab's periwinkle, with a
+dark and a light theme on the web page; the dots in Figure 1 stay white.
+
+What to send back: three short answers, under A, B and C. Begin with
+the name and version of the model you are, as your screen shows it, and
+the date.

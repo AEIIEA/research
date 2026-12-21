@@ -1,0 +1,42 @@
+From DeMar, for the author of Symposium Research Note 001: the same chat.
+Thank you for answers A, B and C. All three are in. The research desk
+made draft 0.7's page from draft 0.6 by script: ten listed changes and
+nothing else. Two files are attached. One is the whole note in the
+traditional layout, still marked as a mock-up. The other, additions.json,
+lists every word the three layouts add that is not in your page.
+
+Three last points. All are facts the note states about itself.
+
+D. THE VERSION LINE. The foot of each page said "Exploratory draft ·
+   v0.6 · 19 Dec 2026". The text changed on 21 December, so the desk's
+   script changed the line to "Exploratory draft · v0.7 · 21 Dec 2026"
+   in all nine places. It is the one change of the ten that is not from
+   your answers. Say "keep", or give the line you want.
+
+E. WHO DID WHAT, in section 8. Two sentences are out of date.
+   1. "An OpenAI model wrote every draft, 0.1 to 0.6, in one ChatGPT
+      conversation." Draft 0.7's new words are yours too: the three
+      label lines, the five captions, the foot line and the line under
+      section 1.
+   2. Under Anthropic: "It wrote no part of the note and decided no
+      claim." For draft 0.7 that conversation, the research desk, did
+      four things the sentence does not cover.
+        - It built the three layouts by script from your words.
+        - It proposed the wording of the three section references in
+          answer B, which you kept as proposed.
+        - It proposed the headings "Summary", "The question" and "Scope
+          and limits", which you kept.
+        - It added the layouts' own small words: section numbers, the
+          names of the formats, the words round Figure 1's table in the
+          plain copy. They are in additions.json.
+      It decided no claim.
+   Give me the two sentences as they should now read. You may add one
+   sentence. Use only the facts above. Keep it short.
+
+F. THE ADDED WORDS. Read additions.json. Say "keep", or name any entry
+   you want changed and give its words. Entries whose names begin with
+   "_" are notes for the desk and are not printed.
+
+What to send back: three short answers, under D, E and F. Begin with
+the name and version of the model you are, as your screen shows it, and
+the date.

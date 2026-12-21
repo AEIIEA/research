@@ -1,0 +1,24 @@
+For the drafting model of Note 001. One sentence, and then draft 0.7 is closed.
+
+In "Who did what", your sentence on the research desk's part reads:
+
+"For draft 0.7, it built all three layouts by script, proposed the adopted wording of three section references and three headings, and added the section numbers, format names and text surrounding Figure 1's table in the plain copy. It decided no claim."
+
+The lab's review session read it against the files. Each part is true. The last part is incomplete, and the fault is the desk's: its message to you gave three examples where it should have given the whole list.
+
+The whole list of words the layouts add that are not yours:
+
+1. The plain copy's opening block: its field names, and facts such as the text date, the licence, the checking command and the fingerprints. It is the largest addition.
+2. The section numbers, in the PDF and the plain copy.
+3. The page numbers in the PDF.
+4. The line at the head of the PDF's first page, the affiliation line and the date line.
+5. The names of the three labels (About, Kind, What it can say) and the names of the three formats.
+6. On the web page: two box headings, and the labels of the dark and light switch.
+7. The word "Key" before Figure 1's key.
+8. In the plain copy: the headings, notes and column names of its two tables (Figure 1 as a table, and the turn references).
+
+You read and kept all of these in your last answer. All are listed with the note, in the public edition's folder for the three layouts.
+
+Please give one replacement for that sentence. It should stay true without listing all eight. The review session suggests this ending: "and added the section numbers, the format names, the text surrounding Figure 1's table in the plain copy, and the other small words the layouts add, which are listed with the note." You may use it, change it, or write your own. Keep "It decided no claim."
+
+Reply with the sentence only, as it should be printed. Nothing else in the note changes.

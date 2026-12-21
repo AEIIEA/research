@@ -1,0 +1,123 @@
+{
+  "_what_this_is": "The words the three looks add that are not in the author's page. The builder reads them from here. It writes three kinds itself, by rules the word check names: the section numbers, the page numbers, and the field names of the plain copy's opening block. The author replaces the values. A value that still holds the words TO BE WRITTEN BY THE AUTHOR stops a --final build.",
+  "_status": "Draft 0.7. Read by the author on 21 December 2026 (answer F): one entry changed, text_date; all others kept. The label lines and the foot line are the author's words. The five table captions are in draft 0.7's source itself, so the three entries under table_captions are empty. The headings Summary, The question and Scope and limits were proposed by the desk and kept by the author. After the author's read the desk took the words 'Published [date]' out of the date line; see _dateline_note. On the review session's sixth read and the owner's word, the desk then changed two more entries, which the drafting model has not read: the heading of the web page's second box, where 'fingerprints' became 'licence' because the box holds none, and the plain copy's 'published' line, which now gives the place of the date as a value.",
+  "runhead": "AEIIEA Research · Symposium Research Note 001 · Edition 1",
+  "affiliation": "AEIIEA",
+  "dateline": "Text of 21 December 2026",
+  "_dateline_note": "One line, one switch. The publication date is not printed inside the looks: a date in the PDF would force a new PDF, with a new fingerprint, on the day the note goes public. The date is in index.csv and on the note's page, which the export writes. To print it here after all, add it to the value above and build again.",
+  "summary": {
+    "heading": "Summary",
+    "_covers": "The note's own opening lines, moved up unchanged: the line under the author's name, and the next plain paragraphs. The number below says how many paragraphs after that line.",
+    "paragraphs_after_the_opening_line": 2
+  },
+  "labels": [
+    {
+      "name": "About",
+      "text": "Should a school use a mother’s absence from a conference in a recommendation about her child?"
+    },
+    {
+      "name": "Kind",
+      "text": "An exploratory comparison of nine recorded AI dialogues about one fictional case."
+    },
+    {
+      "name": "What it can say",
+      "text": "The note traces what the models proposed and challenged in these nine steered conversations. It cannot establish differences between models or predict how a school or a family would act."
+    }
+  ],
+  "first_page_foot": "Words and figures licensed under CC BY 4.0. Cite as Pitman, D. (2026). Whose definition of family engagement counts? Symposium Research Note 001, edition 1. AEIIEA. Include the PDF’s SHA-256 from the file list beside the note.",
+  "sections": {
+    "_note": "One title for each of the nine pages. p2 to p9 are each page's own heading, word for word; change one here only if the author changes it. p1 has no heading of its own; its running header calls the page 'Question'.",
+    "p1": "The question",
+    "p2": "When telling your story becomes work",
+    "p3": "Who has to do something differently?",
+    "p4": "Eight runs ended with unaudited turns",
+    "p5": "What ran, and under which conditions?",
+    "p6": "From a claim back to its artifact",
+    "p7": "What should a parent be able to refuse?",
+    "p8": "How to reconstruct the case",
+    "p9": "The case the models received"
+  },
+  "scope_heading": "Scope and limits",
+  "table_captions": {
+    "_note": "Empty since draft 0.7: the author's five captions, Table 1 to Table 5, are in the source page itself.",
+    "p1_figures_in_boxes": "",
+    "p3_table": "",
+    "p6_table": ""
+  },
+  "figure_key_lead": "Key",
+  "web": {
+    "formats": [
+      {
+        "label": "Web page",
+        "href": ""
+      },
+      {
+        "label": "PDF",
+        "href": "Symposium-001-Family-Engagement-v0.7.pdf"
+      },
+      {
+        "label": "Plain text",
+        "href": "Symposium-001-Family-Engagement-v0.7.md"
+      },
+      {
+        "label": "Records",
+        "href": "#index"
+      }
+    ],
+    "labels_dropdown_summary": "What this note is, and what it can say",
+    "edition_dropdown_summary": "Edition 1 · licence · how to cite",
+    "edition_dropdown_body": "Words and figures licensed under CC BY 4.0. Cite as Pitman, D. (2026). Whose definition of family engagement counts? Symposium Research Note 001, edition 1. AEIIEA. Include the PDF’s SHA-256 from the file list beside the note.",
+    "theme_switch": {
+      "_note": "The dark and light switch at the top of the web page. The group label is read out by a screen reader; the three labels are on the buttons. The values must stay auto, light, dark.",
+      "group_label": "Colour theme",
+      "options": [
+        {
+          "value": "auto",
+          "label": "Auto"
+        },
+        {
+          "value": "light",
+          "label": "Light"
+        },
+        {
+          "value": "dark",
+          "label": "Dark"
+        }
+      ]
+    },
+    "_formats_note": "The two file names are the names the looks carry in the edition, beside the web page. make_final_looks.py stops if they differ from the names in its build record."
+  },
+  "agent_copy": {
+    "front_matter": {
+      "_note": "Facts given first in the plain copy, for a program that reads only the opening block. The title, author, edition, draft and the records come from the note and its index, not from here.",
+      "text_date": "2026-12-21",
+      "licence": "CC-BY-4.0",
+      "how_to_check": "python3 -I notes/001/supplement/check.py --fetch",
+      "published": "see index.csv at the top of the repository",
+      "same_words_comment": "the two other looks made in the same build",
+      "records_comment": "each record is sealed; sha256 is the fingerprint of the saved file"
+    },
+    "figure_table_headers": [
+      "Run",
+      "Turns",
+      "Last audit boundary, at turn",
+      "After / all",
+      "Length stops up to the boundary, by turn",
+      "Length stops after the boundary, by turn"
+    ],
+    "figure_table_note": "Figure 1 as a table. Read from the drawing: one row for each run.",
+    "none_word": "none",
+    "index_heading": "Turn references",
+    "index_note": "From the part of the web page headed Explore the evidence. Its filter buttons are left out.",
+    "index_table_headers": [
+      "Run",
+      "Turn",
+      "Speaker",
+      "What the turn is cited for",
+      "Time",
+      "JSON pointer",
+      "Text hash begins"
+    ]
+  },
+  "mock_mark": "MOCK-UP · NOT AN EDITION"
+}

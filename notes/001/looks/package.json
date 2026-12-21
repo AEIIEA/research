@@ -1,0 +1,8 @@
+{
+  "name": "note-001-looks-build",
+  "private": true,
+  "description": "Names the one package the small scripts here load: Playwright, which prints the PDF. The desk's own machine already had it, with its browser. To build the looks again, install it yourself.",
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}

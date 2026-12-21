@@ -1,0 +1,119 @@
+{
+  "_what_this_is": "The one home of every colour the three looks use. build_looks.py reads the colours from here. check_contrast.py reads the colours and the list of pairs from here, and works out the contrast of each pair. Change a colour here and nowhere else.",
+  "_where_the_colours_come_from": "The dark theme is the Explorer's periwinkle theme. The light theme uses a deeper periwinkle, because the pale one is too faint on white. The PDF is light only, for print.",
+
+  "light": {
+    "ground": "#ecedf7",
+    "page": "#ffffff",
+    "ink": "#14161c",
+    "title": "#14161c",
+    "accent": "#4340b8",
+    "second": "#5064a8",
+    "faint": "#f3f3fd",
+    "line": "#d5d5ec",
+    "muted": "#4d5068",
+    "band": "#14143a",
+    "band_text": "#ffffff",
+    "on_accent": "#ffffff",
+    "page_edge": "#ecedf7"
+  },
+
+  "dark": {
+    "ground": "#0b0e12",
+    "page": "#0e1116",
+    "ink": "#99bab9",
+    "title": "#caf5f2",
+    "accent": "#b6b4ff",
+    "second": "#01a2c5",
+    "faint": "#171d27",
+    "line": "#303a3e",
+    "muted": "#86a3a2",
+    "band": "#171d27",
+    "band_text": "#caf5f2",
+    "on_accent": "#0e1116",
+    "page_edge": "#303a3e"
+  },
+
+  "figure": {
+    "_note": "Figure 1 has the same colours in every look. On the dark web page it sits on a light card, so the note's words 'White dot inside a square' stay true. The two kinds of square differ in lightness, and the lighter kind has an outline in the darker colour, so they can be told apart without colour.",
+    "square": "#3a37a6",
+    "square_after": "#8b88f0",
+    "outline": "#3a37a6",
+    "dot": "#ffffff",
+    "lettering": "#33354a",
+    "card": "#f4f4fb"
+  },
+
+  "paper": {
+    "_note": "The owner, 21 Dec 2026: in the PDF only Figure 1 takes the periwinkle. Lines, links, headings and small lines stay black, as in the first traditional sample.",
+    "page": "#ffffff",
+    "ink": "#000000",
+    "accent": "#000000"
+  },
+
+  "mock": {
+    "mark_ground": "#a00000",
+    "mark_text": "#ffffff"
+  },
+
+  "source_figure_colours": {
+    "_note": "The colours the author's drawing carries, and what each becomes. The builder stops if the drawing holds a colour that is not listed here.",
+    "#00665e": "square",
+    "#bd5730": "square_after",
+    "#354e53": "lettering",
+    "#fff": "dot"
+  },
+
+  "pairs": [
+    {"where": "web, light", "what": "reading text on the page", "fg": "light.ink", "bg": "light.page", "kind": "text"},
+    {"where": "web, light", "what": "reading text in a box", "fg": "light.ink", "bg": "light.faint", "kind": "text"},
+    {"where": "web, light", "what": "small grey text on the page", "fg": "light.muted", "bg": "light.page", "kind": "text"},
+    {"where": "web, light", "what": "small grey text in a box", "fg": "light.muted", "bg": "light.faint", "kind": "text"},
+    {"where": "web, light", "what": "links, small headings and the opening line on the page", "fg": "light.accent", "bg": "light.page", "kind": "text"},
+    {"where": "web, light", "what": "links in a box", "fg": "light.accent", "bg": "light.faint", "kind": "text"},
+    {"where": "web, light", "what": "second colour (quote labels, 'After', a link under the pointer) on the page", "fg": "light.second", "bg": "light.page", "kind": "text"},
+    {"where": "web, light", "what": "second colour in a box", "fg": "light.second", "bg": "light.faint", "kind": "text"},
+    {"where": "web, light", "what": "a pressed button, and the format now shown", "fg": "light.on_accent", "bg": "light.accent", "kind": "text"},
+    {"where": "web, light", "what": "the contents bar", "fg": "light.band_text", "bg": "light.band", "kind": "text"},
+    {"where": "web, light", "what": "the edge of a button", "fg": "light.accent", "bg": "light.page", "kind": "graphic"},
+    {"where": "web, light", "what": "hairlines between rows (decoration only)", "fg": "light.line", "bg": "light.page", "kind": "decoration"},
+    {"where": "web, light", "what": "Figure 1: lettering", "fg": "figure.lettering", "bg": "light.page", "kind": "text"},
+    {"where": "web, light", "what": "Figure 1: a darker square", "fg": "figure.square", "bg": "light.page", "kind": "graphic"},
+    {"where": "web, light", "what": "Figure 1: a lighter square", "fg": "figure.square_after", "bg": "light.page", "kind": "graphic", "outline": "figure.outline"},
+
+    {"where": "web, dark", "what": "reading text on the page", "fg": "dark.ink", "bg": "dark.page", "kind": "text"},
+    {"where": "web, dark", "what": "reading text in a box", "fg": "dark.ink", "bg": "dark.faint", "kind": "text"},
+    {"where": "web, dark", "what": "titles", "fg": "dark.title", "bg": "dark.page", "kind": "text"},
+    {"where": "web, dark", "what": "titles in a box", "fg": "dark.title", "bg": "dark.faint", "kind": "text"},
+    {"where": "web, dark", "what": "small grey text on the page", "fg": "dark.muted", "bg": "dark.page", "kind": "text"},
+    {"where": "web, dark", "what": "small grey text in a box", "fg": "dark.muted", "bg": "dark.faint", "kind": "text"},
+    {"where": "web, dark", "what": "links, small headings and the opening line on the page", "fg": "dark.accent", "bg": "dark.page", "kind": "text"},
+    {"where": "web, dark", "what": "links in a box", "fg": "dark.accent", "bg": "dark.faint", "kind": "text"},
+    {"where": "web, dark", "what": "second colour (quote labels, 'After', a link under the pointer) on the page", "fg": "dark.second", "bg": "dark.page", "kind": "text"},
+    {"where": "web, dark", "what": "second colour in a box", "fg": "dark.second", "bg": "dark.faint", "kind": "text"},
+    {"where": "web, dark", "what": "a pressed button, and the format now shown", "fg": "dark.on_accent", "bg": "dark.accent", "kind": "text"},
+    {"where": "web, dark", "what": "the contents bar", "fg": "dark.band_text", "bg": "dark.band", "kind": "text"},
+    {"where": "web, dark", "what": "the edge of a button", "fg": "dark.accent", "bg": "dark.page", "kind": "graphic"},
+    {"where": "web, dark", "what": "hairlines between rows (decoration only)", "fg": "dark.line", "bg": "dark.page", "kind": "decoration"},
+    {"where": "web, dark", "what": "Figure 1's card: its caption", "fg": "light.muted", "bg": "figure.card", "kind": "text"},
+    {"where": "web, dark", "what": "Figure 1's card: its small heading", "fg": "light.accent", "bg": "figure.card", "kind": "text"},
+    {"where": "web, dark", "what": "Figure 1's card: lettering", "fg": "figure.lettering", "bg": "figure.card", "kind": "text"},
+    {"where": "web, dark", "what": "Figure 1's card: a darker square", "fg": "figure.square", "bg": "figure.card", "kind": "graphic"},
+    {"where": "web, dark", "what": "Figure 1's card: a lighter square", "fg": "figure.square_after", "bg": "figure.card", "kind": "graphic", "outline": "figure.outline"},
+    {"where": "web, dark", "what": "Figure 1's card against the page", "fg": "figure.card", "bg": "dark.page", "kind": "graphic"},
+
+    {"where": "every look", "what": "Figure 1: the two kinds of square against each other", "fg": "figure.square_after", "bg": "figure.square", "kind": "graphic"},
+    {"where": "every look", "what": "Figure 1: the white dot in a darker square", "fg": "figure.dot", "bg": "figure.square", "kind": "graphic"},
+    {"where": "every look", "what": "Figure 1: the white dot in a lighter square", "fg": "figure.dot", "bg": "figure.square_after", "kind": "graphic"},
+
+    {"where": "PDF", "what": "reading text", "fg": "paper.ink", "bg": "paper.page", "kind": "text"},
+    {"where": "PDF", "what": "links, small-capital lines and the Summary heading (black, by the owner's word)", "fg": "paper.accent", "bg": "paper.page", "kind": "text"},
+    {"where": "PDF", "what": "rules and the bar beside a boxed passage (black, by the owner's word)", "fg": "paper.accent", "bg": "paper.page", "kind": "graphic"},
+    {"where": "PDF", "what": "Figure 1: lettering", "fg": "figure.lettering", "bg": "paper.page", "kind": "text"},
+    {"where": "PDF", "what": "Figure 1: a darker square", "fg": "figure.square", "bg": "paper.page", "kind": "graphic"},
+    {"where": "PDF", "what": "Figure 1: a lighter square", "fg": "figure.square_after", "bg": "paper.page", "kind": "graphic", "outline": "figure.outline"},
+
+    {"where": "mock-up only", "what": "the mock-up mark on the web page", "fg": "mock.mark_text", "bg": "mock.mark_ground", "kind": "text"},
+    {"where": "mock-up only", "what": "the mock-up mark on a PDF page", "fg": "mock.mark_ground", "bg": "paper.page", "kind": "text"}
+  ]
+}

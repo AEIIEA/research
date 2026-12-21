@@ -4,7 +4,7 @@ Each point raised against a draft, by a reader, by the session that read the lab
 
 Made by a script from the table the desk keeps; nothing here was typed for publication. The export leaves out four kinds of thing: the name of a file or branch inside the lab; three figures from a private log, on the author's decision recorded at I03; the name of a person and of an organisation outside the lab; and the author's spoken words where a row quoted them. The script that makes this page is not published, because it has to name the things it leaves out.
 
-57 points. 47 were decided by DeMar Pitman. 10 are corrections the desk made to its own pages after the review session read this edition and the note's drafting model reviewed it.
+86 points. 63 were decided by DeMar Pitman. 23 are corrections the desk made to its own pages after the review session read this edition and the note's drafting model reviewed it.
 
 ## I01 · draft 0.1 · 1 and 4, Figure 1 discussion
 
@@ -687,9 +687,9 @@ Made by a script from the table the desk keeps; nothing here was typed for publi
 
 **What was found:** The desk added the line after the first read pointed out that the file had no licence. Which licence a piece of the lab's code goes out under is the author's to say, and no decision on it is recorded.
 
-**Decided:** Yes: Apache 2.0, as for the scripts. The desk had advised yes. The author said the edition was good to go; the desk told him it took that as his yes and that he can change it.
+**Decided:** Yes: Apache 2.0, as for the scripts. The desk had advised yes. The author said the edition was good to go; the desk told him it took that as his yes and that he can change it. On 21 Dec the desk asked him for a yes by name, saying what yes and no would each do (row I60). He said yes.
 
-*DeMar Pitman; said in the desk's session on 20 Dec, 2026-12-20.*
+*DeMar Pitman; said in the desk's session on 20 Dec, and by name on 21 Dec, 2026-12-21.*
 
 ## I48 · the public edition · The front page, the Symposium page (twice) and the method page
 
@@ -722,9 +722,9 @@ Made by a script from the table the desk keeps; nothing here was typed for publi
 
 **What was found:** Five more are known to the lab and are not in it (row I48). Each can be counted from the public records. The first comes from the lab's disclosures record, so it needs the same yes the other four from that record had.
 
-**Decided:** Yes: add all five, each with its count, as the first change after the edition is public. The desk had advised this. The author said the edition was good to go; the desk told him it took that as his yes and that he can change it.
+**Decided:** Yes: add all five, each with its count, as the first change after the edition is public. The desk had advised this. The author said the edition was good to go; the desk told him it took that as his yes and that he can change it. On 21 Dec the desk asked him for a yes by name, saying what yes and no would each do (row I60). He said yes.
 
-*DeMar Pitman; said in the desk's session on 20 Dec, 2026-12-20.*
+*DeMar Pitman; said in the desk's session on 20 Dec, and by name on 21 Dec, 2026-12-21.*
 
 ## I51 · draft 0.5 · Page 4
 
@@ -816,3 +816,366 @@ Made by a script from the table the desk keeps; nothing here was typed for publi
 **Checked against it:** The desk ran the page's steps from an empty folder on 21 Dec. Steps 1, 2, 3 and 6 ended with 0 and step 5 with 1; its report says 13 of 16 statements hold, 1 does not hold as written and 2 could not be checked. The supplement's own check passed, offline and against the archive. The review session's fourth read had not run the commands on this page.
 
 **Not the author's decision:** Corrected by the desk at the source, and the edition made again. All three are facts about the desk's own page. The note's web page, PDF and supplement are unchanged, and so are their fingerprints.
+
+## I58 · the public edition · 1, the line above the title; 9
+
+**The edition said, or did:** The prompt's source is given as "per the lab"
+
+**Raised by:** The author's model: Codex (GPT-6), as it reports, in the conversation that drafted the note; an internal review of the desk's folder, 2026-12-21.
+**That reader's own position:** Drafted the note and wrote the release review (I55). Not a cold reader
+
+**What was found:** The prompt matches the eighth item of the lab's own topic file from April, character for character, and the lab's files name the literature it was drawn from. That shows the lab's account of where the prompt came from. It does not tie each fact in the fictional case to one paper. Keep "per the lab" while those files are private.
+
+**Checked against it:** The review session's fifth read: this agrees with the note's sourcing; nothing to change.
+
+**Decided:** Leave the note as it is. The reader agrees with the wording the note already has. The desk advised this, and the author said yes.
+
+*DeMar Pitman; said in the desk's session on 21 Dec, 2026-12-21.*
+
+## I59 · the public edition · 1, the four figures; 4, Figure 1; 5
+
+**The edition said, or did:** Nine runs, 165 turns, 56 length stops, 21 completed audits, 30 turns after the last audit
+
+**Raised by:** The author's model: Codex (GPT-6), as it reports, in the conversation that drafted the note; an internal review of the desk's folder, 2026-12-21.
+**That reader's own position:** Drafted the note and wrote the release review (I55). Not a cold reader
+
+**What was found:** All five counts hold against the nine saved records. Four of the nine runs use one pairing, so nine runs are not nine separate comparisons of models. The log has 82 rows for the auditor's summary going in, at 81 different places: one place is logged twice.
+
+**Checked against it:** The supplement's own page already says the 82 count events. The review session's fifth read: nothing to change.
+
+**Decided:** Leave the note as it is. The counts are confirmed, and the 82 is already described as a count of events. The desk advised this, and the author said yes.
+
+*DeMar Pitman; said in the desk's session on 21 Dec, 2026-12-21.*
+
+## I60 · the public edition · The licence page; the Symposium page
+
+**The edition said, or did:** Rows I47 and I50 are recorded as decided by the author
+
+**Raised by:** The author's model: Codex (GPT-6), as it reports, in the conversation that drafted the note; an internal review of the desk's folder; and The lab's review session (Claude), in its fifth read of the public edition, 2026-12-21.
+**That reader's own position:** Drafted the note and wrote the release review (I55). Not a cold reader. The review session: Same family as the auditor in R07 to R09 and as the desk. Had read drafts 0.1 and 0.3 and the edition four times
+
+**What was found:** Both rows were taken as the author's yes from his words "good to go". I47 puts the turn prompt's text under Apache 2.0, and a licence on a public page cannot in practice be taken back. I50 puts five known faults on the Symposium page after the edition is public, not before. Each needs his yes by name before the edition is public. The public repository should also be compared with the export.
+
+**Checked against it:** The review session compared the public repository with the export on 21 Dec: 103 files, 0 differences. The decision log says plainly how each yes was taken.
+
+**Decided:** Yes to each, by name. The turn prompt's text goes out under Apache 2.0 (row I47). The five further faults are added, each with its count, as the first change after the edition is public (row I50). The desk asked him on 21 Dec, saying what yes and no would each do. He said yes to both.
+
+*DeMar Pitman; said in the desk's session on 21 Dec, 2026-12-21.*
+
+## I61 · the public edition · The checks page; the note, page 8
+
+**The edition said, or did:** How the nine records were chosen can be repeated by a reader
+
+**Raised by:** The author's model: Codex (GPT-6), as it reports, in the conversation that drafted the note; an internal review of the desk's folder, 2026-12-21.
+**That reader's own position:** Drafted the note and wrote the release review (I55). Not a cold reader
+
+**What was found:** The choice of the nine rests on the archive's list as it stood on a past day, and the edition does not carry that list. A dated list of topic fingerprints and record fingerprints, cleared for publishing, would let a reader repeat the choice.
+
+**Checked against it:** The checks page already says, under what the checks do not cover, that the desk holds the list as it stood on 18 December and that what the live list held on the 16th cannot be established.
+
+**Decided:** Not for this edition. To be weighed with the public page of the archive's numbers. The checks page already says what a reader cannot repeat. The desk advised this, and the author said yes.
+
+*DeMar Pitman; said in the desk's session on 21 Dec, 2026-12-21.*
+
+## I62 · the public edition · The checks page, its opening
+
+**The edition said, or did:** Of the script in step 6: "its output says so"
+
+**Raised by:** The lab's review session (Claude), in its fifth read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09 and as the desk. Had read drafts 0.1 and 0.3 and the edition four times
+
+**What was found:** Not true of the output. The script reads the author's table runs.csv and says so in its opening lines; nothing it writes names the table.
+
+**Not the author's decision:** Corrected by the desk at the source, and the edition made again. A fact about the desk's own page.
+
+## I63 · the public edition · The checks page, step 5
+
+**The edition said, or did:** The new paragraph under step 5
+
+**Raised by:** The lab's review session (Claude), in its fifth read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09 and as the desk. Had read drafts 0.1 and 0.3 and the edition four times
+
+**What was found:** True in every part: the step was run from an empty folder and ends with exit status 1; its report says 13, 1 and 2. One thing is left out. The report still prints the desk's count of 18 Dec, "60 of 60", which row I51 corrected: 16 of those 60 had no audit at all. The author's model had asked for the same.
+
+**Not the author's decision:** Corrected by the desk at the source, and the edition made again. A fact about the desk's own page.
+
+## I64 · the public edition · The checks page, step 2
+
+**The edition said, or did:** Step 2 is given as a command any reader can run
+
+**Raised by:** The lab's review session (Claude), in its fifth read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09 and as the desk. Had read drafts 0.1 and 0.3 and the edition four times
+
+**What was found:** Step 2's first request asks the archive for its whole list. The archive's robots file closes that address to automatic fetchers. An AI agent that keeps to that file stops at step 2; a person running the script would not notice. The page and the file should agree. Whose call: the design session's and the author's.
+
+**Checked against it:** The desk read the robots file on 21 Dec: the address of one record is open; the whole list is not.
+
+**Decided:** Yes: a reader's check, run by a person or by an AI agent, may ask the archive for its whole list once. The checks page now says so under step 2. The robots file does not say so yet; the desk has written a note asking for it, which can wait until the edition is public. The desk advised yes. The check makes one request for the list, well inside the archive's stated limit on requests. A line on the checks page does not change the robots file, so a tool that keeps strictly to that file still stops at step 2 until the file is changed.
+
+*DeMar Pitman; said in the desk's session on 21 Dec, 2026-12-21.*
+
+## I65 · the public edition · The readers page, the row of 21 Dec
+
+**The edition said, or did:** The author's model's review of 21 Dec, as described
+
+**Raised by:** The lab's review session (Claude), in its fifth read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09 and as the desk. Had read drafts 0.1 and 0.3 and the edition four times
+
+**What was found:** Described fairly and in the review's own words. Three small additions: the same family overlap as the two rows above it; a clause tying "Codex (GPT-6)" to the conversation another row calls ChatGPT; and that it did not check the outside timestamps.
+
+**Not the author's decision:** Corrected by the desk at the source, and the edition made again. A fact about the desk's own page.
+
+## I66 · draft 0.7 · 1, 3, 5 and 6: the five tables
+
+**The draft said, or did:** The author's draft 0.7 words number five tables, Table 1 to Table 5
+
+**Raised by:** The research desk (Claude), building the three looks from draft 0.6 and the author's draft 0.7 words, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09. Keeps this log; wrote no part of the note
+
+**What was found:** Draft 0.6 already prints two labels on page 5: "Table 1 / Token fields and length stops" and "Table 2 / 21 completed machine audits in chronological order". Under the new numbering they become Table 3 and Table 4. No sentence of the note refers to a table by number. The desk caused the clash: its first message offered "Table 1" for the four figures on page 1.
+
+**Decided:** All five tables are numbered 1 to 5 in all three looks. The two printed labels on page 5 become Table 3 and Table 4, and the new captions replace their printed titles. The author's answer A of 21 Dec. Applied by script: changes 5 to 9 of the twelve that make draft 0.7's source.
+
+*DeMar Pitman; passed the author's answer to the desk on 21 Dec, unchanged, 2026-12-21.*
+
+## I67 · draft 0.7 · 1 and 8
+
+**The draft said, or did:** "See Figure 1 on page 4." "Page 9 reproduces the shared metadata.topic field." "Only the nine artifacts sharing the full prompt on page 9 entered the study."
+
+**Raised by:** The research desk (Claude), building the three looks from draft 0.6 and the author's draft 0.7 words, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09. Keeps this log; wrote no part of the note
+
+**What was found:** In the traditional PDF the note runs to 11 pages, not 9. Figure 1 is on its page 5 and the prompt on its pages 10 and 11, so the three sentences are wrong there. They stay right on the web page. The builder did not change them.
+
+**Decided:** The three sentences name the section in place of the page, in the desk's suggested wording, which the author kept. The author's answer B of 21 Dec. Applied by script: changes 2 to 4. The wording was proposed by the desk; the note's account of who did what should say so (row I70).
+
+*DeMar Pitman; passed the author's answer to the desk on 21 Dec, unchanged, 2026-12-21.*
+
+## I68 · draft 0.7 · 1, the line above the title
+
+**The draft said, or did:** Section 1's small line becomes a sentence: "Education equity / The lab identifies the prompt as item 8 of 25 in the Racial Equity Matrix's Institutional Gatekeeping pack."
+
+**Raised by:** The research desk (Claude), building the three looks from draft 0.6 and the author's draft 0.7 words, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09. Keeps this log; wrote no part of the note
+
+**What was found:** The sentence is the note's own, from page 8, word for word, so it adds no claim, and it keeps the attribution to the lab (row I58). The web page of draft 0.6 prints the short form: "Prompt source per the lab / Racial Equity Matrix / Prompt 8 of 25". If only the traditional look changes, the looks differ in these words.
+
+**Decided:** The sentence is used in all three looks, the web page included. The author's answer C of 21 Dec. Applied by script: change 1.
+
+*DeMar Pitman; passed the author's answer to the desk on 21 Dec, unchanged, 2026-12-21.*
+
+## I69 · draft 0.7 · The foot of each of the nine pages; the PDF's title block
+
+**The draft said, or did:** "Exploratory draft · v0.6 · 19 Dec 2026"
+
+**Raised by:** The research desk (Claude), building the three looks from draft 0.6 and the author's draft 0.7 words, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09. Keeps this log. For draft 0.7 it built the layouts by script and proposed some wording (row I70)
+
+**What was found:** The text changed on 21 Dec, so the line was no longer true of it. The desk's script changed it to "Exploratory draft · v0.7 · 21 Dec 2026" in all nine places, and the PDF's date line to "Text of 21 December 2026". This is the one change of the ten that is not from the author's answers.
+
+**Decided:** Keep the new line: "Exploratory draft · v0.7 · 21 Dec 2026". The author's answer D of 21 Dec. The author also set the plain copy's text date to 21 December (answer F).
+
+*DeMar Pitman; passed the author's answer to the desk on 21 Dec, unchanged, 2026-12-21.*
+
+## I70 · draft 0.7 · 8, Who did what
+
+**The draft said, or did:** "An OpenAI model wrote every draft, 0.1 to 0.6, in one ChatGPT conversation." And, of the desk: "It wrote no part of the note and decided no claim."
+
+**Raised by:** The research desk (Claude), building the three looks from draft 0.6 and the author's draft 0.7 words, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09. Keeps this log. For draft 0.7 it built the layouts by script and proposed some wording (row I70)
+
+**What was found:** Both sentences are out of date for draft 0.7. The same model also wrote draft 0.7's new words: three label lines, five captions, the foot line and the line under section 1. The desk built the three layouts by script. It proposed the wording of the three section references, and the headings "Summary", "The question" and "Scope and limits"; the author kept all six. It added the layouts' own small words, such as section numbers and the names of the formats. It decided no claim.
+
+**Decided:** Both sentences are replaced with the author's. The author read the full list of words the layouts add and kept all but one entry, the plain copy's text date. The author's answers E and F of 21 Dec. Applied by script: changes 11 and 12 of the twelve that make draft 0.7's source.
+
+*DeMar Pitman; passed the author's answer to the desk on 21 Dec, unchanged, 2026-12-21.*
+
+## I71 · draft 0.7 · The PDF's title block; the plain copy's opening block
+
+**The draft said, or did:** The date line: "Text of 21 December 2026 · Published [date]"
+
+**Raised by:** The research desk (Claude), preparing the export of the three looks, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09. Keeps this log. For draft 0.7 it built the layouts by script and proposed some wording (row I70)
+
+**What was found:** The author read this line and kept it. A final build would have printed the words "Published [date]" as they stand: the builder's stop for unfilled places does not look for them. Filling in the date inside the PDF would also mean a new PDF, with a new fingerprint, on the day the note goes public, so the file that ships would not be the file that was read. 1 line in each of 2 looks.
+
+**Decided:** The publication date is not printed inside the looks. It goes on the note's page and in the index, so the PDF that ships is the file that was read. The desk advised this and had built it so. The author of record said yes. He also said yes to leaving draft 0.6's web page and PDF out of the edition.
+
+*DeMar Pitman; said in the desk's session on 21 Dec, 2026-12-21.*
+
+## I72 · the public edition · The method page, step 8; the looks page; the note's page
+
+**The edition said, or did:** "Every word of the text is in each look, in order"; "The three looks carry the same words"
+
+**Raised by:** The lab's review session (Claude), in its sixth read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09, as the desk, and as the helper sessions that wrote the scripts. Had read drafts 0.1 and 0.3 and the edition five times
+
+**What was found:** Said in three places, and too strong. Some words are dropped or moved by rule: 143 dropped and 224 moved in the PDF, 192 and 790 in the plain copy. The PDF also leaves out the web page's last part, "Explore the evidence", 1,218 words, as draft 0.6's PDF did; the check does not hold the PDF to it. The reader had passed the same claim for draft 0.6 and calls that its own miss.
+
+**Not the author's decision:** Corrected by the desk at the source, and the edition made again. A fact about the desk's own pages. No look changed.
+
+## I73 · the public edition · The readers page, the row for the author's draft 0.7 answers
+
+**The edition said, or did:** "Its answers grew shorter with each message"
+
+**Raised by:** The lab's review session (Claude), in its sixth read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09, as the desk, and as the helper sessions that wrote the scripts. Had read drafts 0.1 and 0.3 and the edition five times
+
+**What was found:** Not so. The three answers are 439, 72 and 108 words. The third is longer than the second.
+
+**Not the author's decision:** Corrected by the desk at the source, and the edition made again. The desk's own sentence, and untrue.
+
+## I74 · the public edition · The looks page
+
+**The edition said, or did:** The word check "shares no code with the builder"
+
+**Raised by:** The lab's review session (Claude), in its sixth read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09, as the desk, and as the helper sessions that wrote the scripts. Had read drafts 0.1 and 0.3 and the edition five times
+
+**What was found:** True, but a reader will take it for two separate hands. Helper sessions under the desk wrote the scripts, one of them wrote both the builder and the word check, and the desk did not read every line. The public page said none of this.
+
+**Not the author's decision:** Corrected by the desk at the source, and the edition made again. A fact about who made the desk's tools.
+
+## I75 · the public edition · The looks page; additions.json
+
+**The edition said, or did:** additions.json holds "every word the looks add"
+
+**Raised by:** The lab's review session (Claude), in its sixth read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09, as the desk, and as the helper sessions that wrote the scripts. Had read drafts 0.1 and 0.3 and the edition five times
+
+**What was found:** Not the whole list. The builder itself writes the field names of the plain copy's opening block, the section numbers and the page numbers. The page's list of who wrote which words also left out several entries that are the desk's.
+
+**Not the author's decision:** Corrected by the desk at the source, and the edition made again. A fact about the desk's own page. The note inside additions.json that says the builder writes no words of its own is part of the build and waits for a new build.
+
+## I76 · the public edition · The looks page, what the check does not see
+
+**The edition said, or did:** The check "compares words, not punctuation or spacing"
+
+**Raised by:** The lab's review session (Claude), in its sixth read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09, as the desk, and as the helper sessions that wrote the scripts. Had read drafts 0.1 and 0.3 and the edition five times
+
+**What was found:** Too short an account. The reader made 17 altered copies that a reader would get differently, and all 17 passed: changed link addresses; a changed fingerprint, link or licence in the plain copy's opening block; "5,029" made "5.029" and a quotation mark moved; two table cells run together; words hidden, covered, struck through or printed in white. It then tested the edition's own looks for each kind with its own script and found none of these faults.
+
+**Checked against it:** The looks check first compares each look's fingerprint with the build record, so an altered file fails there.
+
+**Not the author's decision:** Corrected by the desk at the source, and the edition made again. A limit of the desk's check, to be said where a reader will look.
+
+## I77 · the public edition · The looks page; the licence page; the checks page, step 3
+
+**The edition said, or did:** How the web page behaves; what the licences cover; "both tables"
+
+**Raised by:** The lab's review session (Claude), in its sixth read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09, as the desk, and as the helper sessions that wrote the scripts. Had read drafts 0.1 and 0.3 and the edition five times
+
+**What was found:** Smaller additions. The looks page could say what the web page keeps in the reader's browser (one word, the theme; no cookie; nothing sent or loaded), how it behaves with scripts off, that it carries no typefaces, and that its two links need the three files together. The licence page could name the typefaces embedded in the PDF and the web page's added style and script. Step 3 of the checks page says "both tables", which are Table 3 and Table 4 since draft 0.7.
+
+**Not the author's decision:** Corrected by the desk at the source, and the edition made again. Facts about the desk's own pages.
+
+## I78 · the public edition · The web page, the second box under the author's name
+
+**The edition said, or did:** The box is headed "Edition 1 · fingerprints · how to cite"
+
+**Raised by:** The lab's review session (Claude), in its sixth read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09, as the desk, and as the helper sessions that wrote the scripts. Had read drafts 0.1 and 0.3 and the edition five times
+
+**What was found:** The box holds the licence and the citation and no fingerprint; it sends the reader to the file list. A heading that fits: "Edition 1 · licence · how to cite". The one thing inside the looks the reader would change. It needs a new build.
+
+**Decided:** Yes: changed in one new build of the three looks, made on 21 Dec before the note went public. The desk advised it. One build carries all the changes inside the looks. The desk tried each change in a trial build first: every check passed, and the PDF kept its words, its 11 pages and its 95 links.
+
+*DeMar Pitman; said in the desk's session on 21 Dec, 2026-12-21.*
+
+## I79 · the public edition · The plain copy's opening block
+
+**The edition said, or did:** "published: null", with the place of the date in a comment
+
+**Raised by:** The lab's review session (Claude), in its sixth read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09, as the desk, and as the helper sessions that wrote the scripts. Had read drafts 0.1 and 0.3 and the edition five times
+
+**What was found:** A program that reads the block drops the comment and is left with "published: nothing" for a note that is published. Give the pointer as a value. It needs a new build.
+
+**Decided:** Yes: changed in one new build of the three looks, made on 21 Dec before the note went public. The desk advised it. One build carries all the changes inside the looks. The desk tried each change in a trial build first: every check passed, and the PDF kept its words, its 11 pages and its 95 links.
+
+*DeMar Pitman; said in the desk's session on 21 Dec, 2026-12-21.*
+
+## I80 · the public edition · 8, Who did what: the sentence on the desk's part
+
+**The edition said, or did:** "added the section numbers, format names and text surrounding Figure 1's table in the plain copy"
+
+**Raised by:** The lab's review session (Claude), in its sixth read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09, as the desk, and as the helper sessions that wrote the scripts. Had read drafts 0.1 and 0.3 and the edition five times
+
+**What was found:** True in each part and incomplete in its last. The desk's message gave these three as examples, and the sentence reads as the whole list. Left out: the plain copy's opening block, which is the largest addition, the turn table's heading and column names, the PDF's head line, date line and page numbers, and the web page's switch and box headings. It could end "and the other small words the layouts add, which are listed with the note". It needs the drafting model and a new build.
+
+**Decided:** The sentence is replaced with the author's. It no longer lists kinds of words; it names the largest addition and points to the list kept with the note. The author's answer G of 21 Dec, to the desk's message giving the whole list of eight kinds. Applied by script: it replaces the new text of change 12. Draft 0.7's source was made again, and the three looks with it, before anything was published.
+
+*DeMar Pitman; passed the author's answer to the desk on 21 Dec, unchanged, 2026-12-21.*
+
+## I81 · the public edition · The PDF
+
+**The edition said, or did:** The PDF as a file a screen reader can use
+
+**Raised by:** The lab's review session (Claude), in its sixth read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09, as the desk, and as the helper sessions that wrote the scripts. Had read drafts 0.1 and 0.3 and the edition five times
+
+**What was found:** It carries no structure tags. A screen reader gets its words without its headings or tables. The browser that prints it can be asked to write them. It needs a new build.
+
+**Decided:** Yes: changed in one new build of the three looks, made on 21 Dec before the note went public. The desk advised it. One build carries all the changes inside the looks. The desk tried each change in a trial build first: every check passed, and the PDF kept its words, its 11 pages and its 95 links.
+
+*DeMar Pitman; said in the desk's session on 21 Dec, 2026-12-21.*
+
+## I82 · the public edition · The foot line of all three looks; the web page on GitHub
+
+**The edition said, or did:** "Cite as Pitman, D. (2026)"; a web page that fits a phone
+
+**Raised by:** The lab's review session (Claude), in its sixth read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09, as the desk, and as the helper sessions that wrote the scripts. Had read drafts 0.1 and 0.3 and the edition five times
+
+**What was found:** Two things to know. The year in the citation is right only if the note goes public by 31 December 2026; after that the looks need one new build. And on GitHub a web page is shown as its code, so a phone reader cannot open it from the repository until it is served from an address of its own. No reason found against the desk's three choices: draft 0.6's files out, no publication date inside the looks, the supplement as it was.
+
+**Decided:** The note goes public in 2026, so the year in the citation stands. For the phone, the edition now carries a small opening page and the file a page service needs; the address is written on the desk's pages the day the service is on. He said on 21 Dec that the note goes out before January.
+
+*DeMar Pitman; said in the desk's session on 21 Dec, 2026-12-21.*
+
+## I83 · the public edition · The opening page, index.html
+
+**The edition said, or did:** "The same words in three layouts"
+
+**Raised by:** The lab's review session (Claude), in its seventh read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09, as the desk, and as the helper sessions that wrote the scripts. Had read drafts 0.1 and 0.3 and the edition six times
+
+**What was found:** The claim row I72 took off three other pages: the PDF leaves out the web page's last part. "Made from the same words, in three layouts" is true.
+
+**Not the author's decision:** Corrected by the desk at the source, and the edition made again. The desk's own new page repeated a claim the desk had just corrected elsewhere.
+
+## I84 · the public edition · The decision log, its opening and row I82
+
+**The edition said, or did:** The export leaves out "the author's spoken words where a row quoted them"
+
+**Raised by:** The lab's review session (Claude), in its seventh read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09, as the desk, and as the helper sessions that wrote the scripts. Had read drafts 0.1 and 0.3 and the edition six times
+
+**What was found:** Row I82 printed a sentence of them in quotation marks. Take the quotation out, or change the opening sentence.
+
+**Not the author's decision:** Corrected by the desk at the source, and the edition made again. The desk wrote the quotation into the row's reason. The row now says what he decided without quoting him.
+
+## I85 · the public edition · The note's page and the looks page: two sentences on the review session's read
+
+**The edition said, or did:** "That session has not yet read this build"; the test was run "on the build before this one"
+
+**Raised by:** The lab's review session (Claude), in its seventh read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09, as the desk, and as the helper sessions that wrote the scripts. Had read drafts 0.1 and 0.3 and the edition six times
+
+**What was found:** Out of date once the seventh read was done. It gave true wording for both. Also "four places" is not quite right: the four changes show in more than four places.
+
+**Not the author's decision:** Corrected by the desk at the source, and the edition made again. A fact about who has read which build.
+
+## I86 · the public edition · The export's setting for the served address
+
+**The edition said, or did:** The address is written into three pages as given
+
+**Raised by:** The lab's review session (Claude), in its seventh read of the public edition, 2026-12-21.
+**That reader's own position:** Same family as the auditor in R07 to R09, as the desk, and as the helper sessions that wrote the scripts. Had read drafts 0.1 and 0.3 and the edition six times
+
+**What was found:** It must end with a slash, and the export did not test that. Open the "Read it as a web page" link once at go-live.
+
+**Not the author's decision:** Corrected by the desk at the source, and the edition made again. A check that costs one line.

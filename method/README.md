@@ -11,7 +11,8 @@ This page describes the way the first note was made. It is a first method and ha
 5. **Every objection is written down** and decided by the author, one by one. The list is published with the note, including the objections that were not taken.
 6. **The author's model revises**, from a short packet that says exactly what to change and gives the facts to use. The desk compares the new draft with the old, word by word, and counts again.
 7. **A read against the lab's code.** A second session that can see the lab's private code checks each statement the note marks "the lab says", and checks that nothing private leaves with the note.
-8. **The author decides** whether to publish.
+8. **Three looks from one set of words.** (Added on 21 December 2026, for the first note.) A script lays the final text out as a PDF, a web page and a plain copy for AI agents. A second script, which shares no code with the first, checks that every word of the text is in each look, or is dropped or moved by a named rule, and names every word a look adds. Its report gives the counts. Both are published with the note.
+9. **The author decides** whether to publish.
 
 ## What this does and does not give a reader
 
